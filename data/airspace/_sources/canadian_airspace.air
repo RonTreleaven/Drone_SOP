@@ -1,6 +1,6 @@
 *                              Canadian Airspace                               *
 *                                                                              *
-*                       Created Wed Aug  5 10:56:29 2026                       *
+*                       Created Fri Oct 30 13:45:19 2026                       *
 *           Extracted from the Canadian Designated Airspace Handbook           *
 *                   In Open Air Special Use Airspace Format                    *
 *                      Using the parsing program cdah.py                       *
@@ -23,9 +23,9 @@
 *                                                                              *
 
 * Source: Canadian Designated Airspace Handbook
-* Issue: 322
-* Valid: 09 JULY 2026 to 03 SEPTEMBER 2026
-* Created: Wed Aug  5 10:56:27 2026
+* Issue: 324
+* Valid: 29 OCTOBER 2026 to 24 DECEMBER 2026
+* Created: Fri Oct 30 13:45:18 2026
 
 
 AC E
@@ -6428,7 +6428,7 @@ AC C
 AN Winnipeg/James Armstrong Richardson Intl, MB [CZ]
 AL SFC
 AH 3000MSL
-* CDAH section: 3.3.4-4
+* CDAH section: 3.3.4-5
 * Transponder required
 * Canadian airspace type: Control Zone [CZ]
 * (2200ft AAE)
@@ -6442,7 +6442,7 @@ AC D
 AN Moose Jaw, SK [CZ]
 AL SFC
 AH 8000MSL
-* CDAH section: 3.3.4-7
+* CDAH section: 3.3.4-8
 * Canadian airspace type: Control Zone [CZ]
 * (6100ft AAE)
 * Altitudes: SFC to 8000ft (6100ft AAE)
@@ -6465,7 +6465,7 @@ AC D
 AN Regina Intl, SK [CZ]
 AL SFC
 AH 5000MSL
-* CDAH section: 3.3.4-9
+* CDAH section: 3.3.4-10
 * Canadian airspace type: Control Zone [CZ]
 * (3100ft AAE)
 * Altitudes: SFC to 5000ft (3100ft AAE)
@@ -6478,7 +6478,7 @@ AC D
 AN Southport, MB [CZ]
 AL SFC
 AH 4000MSL
-* CDAH section: 3.3.4-11
+* CDAH section: 3.3.4-12
 * Transponder required (3.3.5-10)
 * Canadian airspace type: Control Zone [CZ]
 * (3100ft AAE)
@@ -6496,7 +6496,7 @@ AC D
 AN St. Andrews, MB [CZ]
 AL SFC
 AH 3000MSL
-* CDAH section: 3.3.4-13
+* CDAH section: 3.3.4-14
 * Canadian airspace type: Control Zone [CZ]
 * (2200ft AAE)
 * Altitudes: SFC to 3000ft (2200ft AAE)
@@ -6522,7 +6522,7 @@ AC D
 AN Thunder Bay, ON [CZ]
 AL SFC
 AH 4000MSL
-* CDAH section: 3.3.4-15
+* CDAH section: 3.3.4-16
 * Canadian airspace type: Control Zone [CZ]
 * (3300ft AAE)
 * Altitudes: SFC to 4000ft (3300ft AAE)
@@ -6535,7 +6535,7 @@ AC E
 AN Brandon Muni, MB [CZ]
 AL SFC
 AH 4000MSL
-* CDAH section: 3.3.4-18
+* CDAH section: 3.3.4-19
 * Canadian airspace type: Control Zone [CZ]
 * (2700ft AAE)
 * Altitudes: SFC to 4000ft (2700ft AAE)
@@ -6548,7 +6548,7 @@ AC E
 AN Churchill, MB [CZ]
 AL SFC
 AH 3000MSL
-* CDAH section: 3.3.4-20
+* CDAH section: 3.3.4-21
 * Canadian airspace type: Control Zone [CZ]
 * (2900ft AAE)
 * Altitudes: SFC to 3000ft (2900ft AAE)
@@ -6561,7 +6561,7 @@ AC E
 AN Dauphin, MB [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-22
+* CDAH section: 3.3.4-23
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 51:06:03.0N 100:03:09.0W
@@ -6573,7 +6573,7 @@ AC E
 AN Dryden Regional, ON [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-24
+* CDAH section: 3.3.4-25
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 49:49:54.0N 92:44:39.0W
@@ -6585,7 +6585,7 @@ AC E
 AN Flin Flon, MB [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-26
+* CDAH section: 3.3.4-27
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 54:40:41.0N 101:40:54.0W
@@ -6597,7 +6597,7 @@ AC E
 AN Geraldton (Greenstone Regional), ON [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-28
+* CDAH section: 3.3.4-29
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 49:46:42.0N 86:56:22.0W
@@ -6609,7 +6609,7 @@ AC E
 AN Gillam, MB [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-30
+* CDAH section: 3.3.4-31
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 56:21:27.0N 94:42:38.0W
@@ -6621,7 +6621,7 @@ AC E
 AN Kenora, ON [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-32
+* CDAH section: 3.3.4-33
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 49:47:18.0N 94:21:47.0W
@@ -6633,7 +6633,7 @@ AC E
 AN La Ronge (Barber Field), SK [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-34
+* CDAH section: 3.3.4-35
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 55:09:05.0N 105:15:43.0W
@@ -6645,7 +6645,7 @@ AC E
 AN Lynn Lake, MB [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-36
+* CDAH section: 3.3.4-37
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 56:51:50.0N 101:04:34.0W
@@ -6657,7 +6657,7 @@ AC E
 AN North Battleford (Cameron McIntosh), SK [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-38
+* CDAH section: 3.3.4-39
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 52:46:09.0N 108:14:37.0W
@@ -6669,7 +6669,7 @@ AC E
 AN Norway House, MB [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-40
+* CDAH section: 3.3.4-41
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 53:57:30.0N 97:50:39.0W
@@ -6681,7 +6681,7 @@ AC E
 AN Prince Albert (Glass Field), SK [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-42
+* CDAH section: 3.3.4-43
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 53:12:51.0N 105:40:22.0W
@@ -6693,7 +6693,7 @@ AC E
 AN Red Lake, ON [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-44
+* CDAH section: 3.3.4-45
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 51:03:40.0N 93:47:05.0W
@@ -6705,7 +6705,7 @@ AC E
 AN Sioux Lookout, ON a) [CZ]
 AL SFC
 AH 700AGL
-* CDAH section: 3.3.4-46
+* CDAH section: 3.3.4-47
 * Transponder required (3.3.5-17)
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 700ft AGL
@@ -6722,7 +6722,7 @@ AC E
 AN Sioux Lookout, ON b) [CZ]
 AL 700AGL
 AH 3000AGL
-* CDAH section: 3.3.4-47
+* CDAH section: 3.3.4-48
 * Transponder required (3.3.5-17)
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: 700ft AGL to 3000ft AGL
@@ -6735,7 +6735,7 @@ AC E
 AN Swift Current, SK [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-49
+* CDAH section: 3.3.4-50
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 50:17:31.0N 107:41:26.0W
@@ -6747,7 +6747,7 @@ AC E
 AN The Pas, MB [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-51
+* CDAH section: 3.3.4-52
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 53:58:17.0N 101:05:28.0W
@@ -6759,7 +6759,7 @@ AC E
 AN Thompson, MB [CZ]
 AL SFC
 AH 4000MSL
-* CDAH section: 3.3.4-53
+* CDAH section: 3.3.4-54
 * Canadian airspace type: Control Zone [CZ]
 * (3300ft AAE)
 * Altitudes: SFC to 4000ft (3300ft AAE)
@@ -6772,7 +6772,7 @@ AC E
 AN Yorkton Muni, SK [CZ]
 AL SFC
 AH 3000AGL
-* CDAH section: 3.3.4-55
+* CDAH section: 3.3.4-56
 * Canadian airspace type: Control Zone [CZ]
 * Altitudes: SFC to 3000ft AGL
 V X= 51:15:53.0N 102:27:42.0W
@@ -6784,7 +6784,7 @@ AC E
 AN Falls Intl, MN c) [CZ]
 AL SFC
 AH 14500MSL
-* CDAH section: 3.3.4-59
+* CDAH section: 3.3.4-60
 * Canadian airspace type: Control Zone [CZ]
 * CLASS=B above 12500ft
 * Altitudes: SFC to 14500ft
@@ -18086,15 +18086,15 @@ AH 18000MSL
 * Airway Path: Timmins, ON VOR to Moosonee, ON VOR
 DP 48:35:01.2N 81:28:08.3W
 DP 49:25:02.0N 81:14:45.8W
-DP 49:57:05.9N 81:09:55.9W
-DP 50:28:15.6N 80:57:10.8W
+DP 49:57:06.6N 81:09:55.9W
+DP 50:28:17.0N 80:57:10.5W
 V D=+
-V X= 51:17:29.0N 80:36:26.0W
-DB 51:18:12.6N 80:42:43.1W, 51:16:45.0N 80:30:09.1W
+V X= 51:17:30.4N 80:36:25.8W
+DB 51:18:14.0N 80:42:42.9W, 51:16:46.4N 80:30:08.9W
 * Radius = 4.0
-DP 50:26:49.6N 80:44:49.8W
-DP 49:54:46.8N 80:49:59.4W
-DP 49:23:37.8N 81:02:40.3W
+DP 50:26:51.0N 80:44:49.5W
+DP 49:54:47.5N 80:49:59.2W
+DP 49:23:37.8N 81:02:40.4W
 V D=+
 V X= 48:34:20.0N 81:22:11.3W
 DB 48:33:38.4N 81:16:14.5W, 48:35:01.2N 81:28:08.3W
@@ -18561,15 +18561,15 @@ V X= 48:53:58.9N 54:32:05.6W
 DB 48:51:27.8N 54:36:48.6W, 48:52:32.4N 54:37:45.7W
 * Radius = 4.0
 DP 49:39:49.8N 55:06:06.1W
-DP 50:06:36.8N 55:26:31.6W
-DP 50:35:05.8N 55:40:30.4W
+DP 50:06:37.3N 55:26:31.8W
+DP 50:35:06.6N 55:40:30.8W
 V D=+
-V X= 51:23:38.1N 56:05:01.5W
-DB 51:22:07.0N 56:10:56.8W, 51:25:08.9N 55:59:05.8W
+V X= 51:23:39.0N 56:05:01.8W
+DB 51:22:07.9N 56:10:57.1W, 51:25:09.8N 55:59:06.1W
 * Radius = 4.0
-DP 50:38:04.6N 55:28:49.4W
-DP 50:11:18.0N 55:08:09.2W
-DP 49:42:45.2N 54:54:36.3W
+DP 50:38:05.5N 55:28:49.7W
+DP 50:11:18.4N 55:08:09.3W
+DP 49:42:45.3N 54:54:36.3W
 DP 48:56:00.4N 54:26:45.8W
 DP 48:16:51.8N 53:39:21.8W
 DP 48:14:22.9N 53:35:54.3W
@@ -18815,10 +18815,10 @@ AH 18000MSL
 * Altitudes: 2200ft AGL to 18000ft
 * CLASS=B above 12500ft or MEA whichever is higher
 * Airway Path: Whitehorse, YT VOR to Watson Lake, YT VOR to Fort Nelson, BC VOR to Fort St. John, BC VOR to Grande Prairie, AB VOR
-DP 60:41:06.0N 135:07:20.5W
-DP 60:34:15.5N 133:24:45.5W
-DP 60:30:42.8N 131:55:48.3W
-DP 60:19:25.8N 130:29:52.5W
+DP 60:41:05.0N 135:07:22.0W
+DP 60:34:14.9N 133:24:47.0W
+DP 60:30:42.4N 131:55:49.2W
+DP 60:19:25.5N 130:29:52.6W
 V D=+
 V X= 60:05:11.5N 128:51:27.3W
 DB 60:09:05.6N 128:49:43.5W, 60:08:57.6N 128:48:47.3W
@@ -18850,12 +18850,12 @@ DP 59:10:19.6N 124:34:24.0W
 DP 59:24:18.4N 125:58:38.3W
 DP 59:44:00.6N 127:19:03.7W
 DP 60:01:20.5N 128:53:39.2W
-DP 60:11:35.1N 130:32:56.9W
-DP 60:16:03.1N 132:00:53.1W
-DP 60:26:21.2N 133:27:08.9W
+DP 60:11:34.8N 130:32:57.0W
+DP 60:16:02.6N 132:00:53.8W
+DP 60:26:20.6N 133:27:10.3W
 V D=+
-V X= 60:37:08.0N 135:08:20.0W
-DB 60:33:10.0N 135:09:19.3W, 60:41:06.0N 135:07:20.5W
+V X= 60:37:07.0N 135:08:21.5W
+DB 60:33:09.0N 135:09:20.7W, 60:41:05.0N 135:07:22.0W
 * Radius = 4.0
 
 
@@ -19439,16 +19439,16 @@ AH 18000MSL
 * CLASS=B above 12500ft or MEA whichever is higher
 * Airway Path: Deer Lake, NL VOR to St. Anthony, NL VOR
 DP 49:15:11.0N 57:18:36.2W
-DP 50:03:26.9N 56:54:14.3W
-DP 50:20:34.3N 56:47:40.0W
-DP 50:36:48.8N 56:36:53.1W
+DP 50:03:26.9N 56:54:14.5W
+DP 50:20:34.8N 56:47:40.2W
+DP 50:36:49.6N 56:36:53.2W
 V D=+
-V X= 51:23:38.1N 56:05:01.5W
-DB 51:24:55.6N 56:11:05.2W, 51:22:20.3N 55:58:58.1W
+V X= 51:23:39.0N 56:05:01.8W
+DB 51:24:56.4N 56:11:05.6W, 51:22:21.2N 55:58:58.4W
 * Radius = 4.0
-DP 50:34:16.2N 56:24:57.0W
-DP 50:17:10.1N 56:31:41.4W
-DP 50:00:56.1N 56:42:25.6W
+DP 50:34:17.1N 56:24:57.1W
+DP 50:17:10.5N 56:31:41.5W
+DP 50:00:56.1N 56:42:25.8W
 V D=+
 V X= 49:13:57.0N 57:12:46.9W
 DB 49:12:42.7N 57:06:57.9W, 49:15:11.0N 57:18:36.2W
@@ -19649,13 +19649,13 @@ AH 18000MSL
 DP 59:43:22.5N 135:36:28.0W
 V D=+
 V X= 60:27:19.0N 135:10:27.0W
-DB 60:27:59.7N 135:30:40.0W, 60:28:20.5N 135:30:36.5W
+DB 60:27:59.7N 135:30:40.0W, 60:28:19.9N 135:30:36.7W
 * Radius = 10.0
 V D=+
-V X= 60:37:08.0N 135:08:20.0W
-DB 60:38:09.9N 135:28:35.6W, 60:36:03.1N 134:48:05.7W
+V X= 60:37:07.0N 135:08:21.5W
+DB 60:38:08.2N 135:28:37.2W, 60:36:02.7N 134:48:07.1W
 * Radius = 10.0
-DP 60:26:24.8N 134:50:16.5W
+DP 60:26:25.1N 134:50:16.4W
 V D=+
 V X= 59:42:42.7N 135:16:41.9W
 DB 59:41:59.9N 134:56:56.6W, 59:43:22.5N 135:36:28.0W
@@ -20167,11 +20167,11 @@ DP 45:56:41.0N 72:27:16.4W
 DP 45:47:17.9N 72:43:56.4W
 V D=+
 V X= 45:41:41.0N 73:16:06.0W
-DB 45:34:00.2N 73:06:57.7W, 45:31:48.7N 73:13:53.9W
+DB 45:34:00.2N 73:06:57.7W, 45:31:48.8N 73:13:53.8W
 * Radius = 10.0
 V D=+
-V X= 45:36:56.7N 73:58:15.3W
-DB 45:27:05.3N 73:55:55.9W, 45:27:01.3N 73:56:36.2W
+V X= 45:36:56.5N 73:58:15.2W
+DB 45:27:05.1N 73:55:55.7W, 45:27:01.1N 73:56:36.1W
 * Radius = 10.0
 DP 45:16:37.5N 75:51:42.2W
 DP 45:14:23.8N 76:11:24.2W
@@ -20220,10 +20220,10 @@ DB 45:33:37.9N 76:19:10.9W, 45:33:59.5N 76:17:04.0W
 * Radius = 10.0
 V D=+
 V X= 45:26:30.3N 75:53:48.7W
-DB 45:36:22.3N 75:56:03.3W, 45:36:23.8N 75:55:48.5W
+DB 45:36:22.3N 75:56:03.3W, 45:36:23.8N 75:55:48.4W
 * Radius = 10.0
-DP 45:46:50.4N 74:00:15.3W
-DP 45:51:07.5N 73:22:14.2W
+DP 45:46:50.2N 74:00:15.2W
+DP 45:51:07.4N 73:22:14.3W
 V D=+
 V X= 45:55:01.8N 72:53:01.5W
 DB 46:02:43.7N 73:02:11.4W, 46:02:46.2N 73:02:07.0W
@@ -20965,10 +20965,10 @@ AH 18000MSL
 * Altitudes: 2200ft AGL to 18000ft
 * CLASS=B above 12500ft or MEA whichever is higher
 * Airway Path: Montreal, QC VOR to Maire, QC Intxn to Okopo, QC Intxn to Muvka, QC Intxn to Silvi, QC Intxn to Vikbu, QC Intxn to Ilero, QC Intxn to Odbos, QC Intxn to Depri, ME USA Intxn
-DP 45:46:48.4N 74:00:32.7W
+DP 45:46:48.2N 74:00:32.7W
 V D=+
 V X= 45:42:30.3N 73:07:25.4W
-DB 45:52:23.0N 73:09:34.0W, 45:52:23.0N 73:09:33.9W
+DB 45:52:23.0N 73:09:34.1W, 45:52:23.0N 73:09:33.9W
 * Radius = 10.0
 DP 45:53:24.5N 72:59:46.3W
 DP 45:54:38.8N 72:47:45.4W
@@ -21003,8 +21003,8 @@ DB 45:33:38.7N 72:55:33.4W, 45:33:38.7N 72:55:33.5W
 * Radius = 10.0
 DP 45:32:37.6N 73:05:17.6W
 V D=+
-V X= 45:36:56.7N 73:58:15.3W
-DB 45:27:05.0N 73:55:58.7W, 45:46:48.4N 74:00:32.7W
+V X= 45:36:56.5N 73:58:15.2W
+DB 45:27:04.8N 73:55:58.5W, 45:46:48.2N 74:00:32.7W
 * Radius = 10.0
 
 
@@ -21644,10 +21644,10 @@ AH 18000MSL
 * Altitudes: 2200ft AGL to 18000ft
 * CLASS=B above 12500ft or MEA whichever is higher
 * Airway Path: Montreal, QC VOR to Sinro, QC Intxn to Lokbu, QC Intxn to Novid, QC Intxn to Berut, QC Intxn to Igsas, QC Intxn to Iptal, QC Intxn to Kisuv, QC Intxn to Wopac, QC Intxn to Ubtev, QC Intxn to Gaspe, QC VOR
-DP 45:44:03.9N 74:08:17.1W
+DP 45:44:03.7N 74:08:17.0W
 V D=+
 V X= 45:53:55.8N 73:33:20.3W
-DB 46:01:05.2N 73:43:21.9W, 46:01:09.8N 73:43:15.2W
+DB 46:01:05.1N 73:43:22.0W, 46:01:09.8N 73:43:15.2W
 * Radius = 10.0
 DP 46:10:54.3N 73:28:29.5W
 V D=+
@@ -21690,10 +21690,10 @@ V D=+
 V X= 46:06:11.9N 73:14:41.6W
 DB 46:05:09.1N 73:00:22.0W, 45:58:55.5N 73:04:49.6W
 * Radius = 10.0
-DP 45:46:43.2N 73:23:24.7W
+DP 45:46:43.3N 73:23:24.6W
 V D=+
-V X= 45:36:56.7N 73:58:15.3W
-DB 45:29:48.6N 73:48:16.1W, 45:44:03.9N 74:08:17.1W
+V X= 45:36:56.5N 73:58:15.2W
+DB 45:29:48.5N 73:48:15.9W, 45:44:03.7N 74:08:17.0W
 * Radius = 10.0
 
 
@@ -23208,19 +23208,19 @@ AH 18000MSL
 * Altitudes: 2200ft AGL to 18000ft
 * CLASS=B above 12500ft or MEA whichever is higher
 * Airway Path: Whitehorse, YT VOR to Omvan, YT Intxn to Watson Lake, YT VOR
-DP 60:46:32.6N 135:01:28.5W
-DP 60:20:20.7N 132:40:29.5W
+DP 60:46:31.6N 135:01:30.3W
+DP 60:20:20.7N 132:40:29.6W
 V D=+
 V X= 60:05:11.5N 128:51:27.3W
 DB 60:15:09.3N 128:49:57.9W, 59:55:13.7N 128:52:55.8W
 * Radius = 10.0
 V D=+
 V X= 60:10:23.1N 132:44:30.2W
-DB 60:00:23.7N 132:44:48.5W, 60:01:05.8N 132:51:53.1W
+DB 60:00:23.7N 132:44:48.5W, 60:01:05.8N 132:51:52.8W
 * Radius = 10.0
 V D=+
-V X= 60:37:08.0N 135:08:20.0W
-DB 60:27:43.1N 135:15:07.6W, 60:46:32.6N 135:01:28.5W
+V X= 60:37:07.0N 135:08:21.5W
+DB 60:27:42.0N 135:15:08.7W, 60:46:31.6N 135:01:30.3W
 * Radius = 10.0
 
 
@@ -25303,8 +25303,8 @@ AH FL600
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to unlimited
 * Time of Designation - Cont
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake Terminal (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 54:46:00.0N 108:40:00.0W
 *  thence westerly along latitude N54°46'00.00"
@@ -25381,8 +25381,8 @@ AH FL600
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to unlimited
 * Time of Designation - Cont 14Z Mon - 01Z Sat, O/T by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake ATC (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 54:45:00.0N 111:56:00.0W
 DP 55:19:00.0N 111:41:00.0W
@@ -25403,8 +25403,8 @@ AH FL600
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 18000ft to unlimited
 * Time of Designation - Cont 14Z Mon - 01Z Sat O/T by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake ATC (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 56:04:00.0N 111:04:00.0W
 DP 56:30:00.0N 110:18:00.0W
@@ -25432,8 +25432,8 @@ AH 18000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to 18000ft
 * Time of Designation - Ocsl by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake ATC (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 56:04:00.0N 111:04:00.0W
 DP 56:30:00.0N 110:18:00.0W
@@ -25461,8 +25461,8 @@ AH FL290
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 12500ft to FL290
 * Time of Designation - Ocsl by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake ATC (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 54:12:00.0N 108:37:36.0W
 DP 54:12:00.0N 107:00:00.0W
@@ -25485,8 +25485,8 @@ AH FL290
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 18000ft to FL290
 * Time of Designation - Ocsl by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake ATC (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 56:30:00.0N 107:55:00.0W
 DP 57:30:00.0N 105:40:00.0W
@@ -25697,8 +25697,8 @@ AH FL260
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to FL260
 * Time of Designation - 15-01Z (DT 14-2359Z) Mon - Fri. O/T Ocsl by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake Terminal Control (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 53:32:35.0N 110:45:35.0W
 DP 53:31:09.0N 109:57:04.0W
@@ -25716,8 +25716,8 @@ AH FL260
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to FL260
 * Time of Designation - 15-01Z (DT 14-2359Z) Mon - Fri. O/T Ocsl by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake Terminal Control (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 54:11:50.0N 108:46:28.0W
 DP 54:40:17.0N 108:46:58.0W
@@ -25733,8 +25733,8 @@ AH FL260
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to FL260
 * Time of Designation - 15-01Z (DT 14-2359Z) Mon - Fri. O/T Ocsl by NOTAM
-* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 8595, (CSN) 690-8595
-* Controlling Agency - Cold Lake Terminal Control (780) 840-8594, (CSN) 690-8594
+* User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
+* Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 54:31:33.4N 111:51:13.9W
 DP 54:28:30.4N 111:08:40.4W
@@ -26723,7 +26723,7 @@ AH 6000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 6000ft
 * Time of Designation - Ocsl by NOTAM, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Bagotville Military Terminal Control (418) 677-4000 Ext 661-7407, (CSN) 661-7407
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 48:33:00.4N 71:45:02.4W
@@ -26741,7 +26741,7 @@ AH 12500MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 3500ft to 12500ft
 * Time of Designation - Ocsl by NOTAM, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Bagotville Military Terminal Control (418) 677-4000 Ext 661-7407, (CSN) 661-7407
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 48:27:57.1N 71:40:42.2W
@@ -26758,7 +26758,7 @@ AH 8000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 2000ft to 8000ft
 * Time of Designation - Ocsl by NOTAM, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Bagotville Military Terminal Control (418) 677-4000 Ext 661-7407, (CSN) 661-7407
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 48:36:50.8N 71:58:03.0W
@@ -26779,7 +26779,7 @@ AH 2000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 2000ft
 * Time of Designation - Ocsl by NOTAM, September 1 to May 31, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Bagotville Military Terminal Control (418) 677-4000 Ext 661-7407, (CSN) 661-7407
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 48:36:50.8N 71:58:03.0W
@@ -26802,7 +26802,7 @@ AH 2000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 2000ft
 * Time of Designation - Ocsl by NOTAM, September 1 to May 31, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Bagotville Military Terminal Control (418) 677-4000 Ext 661-7407, (CSN) 661-7407
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 48:33:44.2N 71:47:30.0W
@@ -26825,7 +26825,7 @@ AH 2000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 2000ft
 * Time of Designation - Ocsl by NOTAM June 1 to August 31 - Tuesday, Wednesday, Thursday, O/T Ocsl by NOTAM, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Bagotville Military Terminal Control (418) 677-4000 Ext 661-7407, (CSN) 661-7407
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 V D=-
@@ -26845,7 +26845,7 @@ AH 18000MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 4000ft to 18000ft
 * Time of Designation - Ocsl by NOTAM, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Montréal ACC 1 (800) 633-1353
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 V D=-
@@ -26866,7 +26866,7 @@ AH FL280
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - FL180 to FL280
 * Time of Designation - Ocsl by NOTAM, 48 hrs prior notice
-* User Agency - Alma UAS Centre of Excellence - (418) 669-5129 info@cedalma.com
+* User Agency - UAS Centre of Excellence - (418) 321-3930 info@cedquebec.ca
 * Controlling Agency - Montréal ACC 1 (800) 633-1353
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 V D=-
@@ -27657,11 +27657,11 @@ AH 6000MSL
 * Designated Altitude - Surface to 6000ft
 * Time of Designation - Cont daylight
 * Operating Procedures - The rules for Class G airspace apply when the area is active. When not active, the rules for the applicable surrounding airspace apply.
-DP 48:58:45.0N 124:08:39.0W
+DP 48:58:45.0N 124:08:42.8W
 DP 48:48:46.0N 124:05:43.0W
 DP 48:55:46.0N 124:31:05.0W
 DP 48:58:45.0N 124:31:05.0W
-DP 48:58:45.0N 124:08:39.0W
+DP 48:58:45.0N 124:08:42.8W
 
 
 AC F
@@ -28986,28 +28986,20 @@ AH 1100MSL
 * Designated Altitude - Surface to 1100ft
 * Time of Designation - Cont
 * User Agency - CFB Esquimalt Base Operations (250) 363-1930 / esqbaseops@forces.gc.ca
-V X= 48:25:47.0N 123:25:50.0W
-DC 0.5
+DP 48:27:08.9N 123:27:36.5W
+DP 48:26:21.5N 123:27:21.5W
+DP 48:25:29.9N 123:26:04.1W
+DP 48:26:00.5N 123:25:18.0W
+DP 48:26:21.5N 123:26:39.3W
+DP 48:27:08.9N 123:26:58.7W
+DP 48:27:08.9N 123:27:36.5W
 
 
 AC F
-AN CYR 6.1.0-2 CFB ESQUIMALT, BC
-AL SFC
-AH 1100MSL
-* CDAH section: 6.1.0-2
-* Canadian airspace type: Restricted Area [CYR]
-* Designated Altitude - Surface to 1100ft
-* Time of Designation - Cont
-* User Agency - CFB Esquimalt Base Operations (250) 363-1930 / esqbaseops@forces.gc.ca
-V X= 48:26:19.0N 123:27:10.0W
-DC 0.5
-
-
-AC F
-AN CYR 6.1.0-3 ALOUETTE CORRECTIONAL CENTRE FOR WOMEN, BC
+AN CYR 6.1.0-2 ALOUETTE CORRECTIONAL CENTRE FOR WOMEN, BC
 AL SFC
 AH 1300MSL
-* CDAH section: 6.1.0-3
+* CDAH section: 6.1.0-2
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1300ft
 * Time of Designation - Cont
@@ -29018,10 +29010,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-4 FORD MOUNTAIN CORRECTIONAL CENTRE, BC
+AN CYR 6.1.0-3 FORD MOUNTAIN CORRECTIONAL CENTRE, BC
 AL SFC
 AH 2200MSL
-* CDAH section: 6.1.0-4
+* CDAH section: 6.1.0-3
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 2200ft
 * Time of Designation - Cont
@@ -29031,10 +29023,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-5 FRASER REGIONAL CORRECTIONAL CENTRE, BC
+AN CYR 6.1.0-4 FRASER REGIONAL CORRECTIONAL CENTRE, BC
 AL SFC
 AH 1600MSL
-* CDAH section: 6.1.0-5
+* CDAH section: 6.1.0-4
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1600ft
 * Time of Designation - Cont
@@ -29044,10 +29036,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-6 KAMLOOPS REGIONAL CORRECTIONAL CENTRE, BC
+AN CYR 6.1.0-5 KAMLOOPS REGIONAL CORRECTIONAL CENTRE, BC
 AL SFC
 AH 3300MSL
-* CDAH section: 6.1.0-6
+* CDAH section: 6.1.0-5
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 3300ft
 * Time of Designation - Cont
@@ -29057,10 +29049,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-7 NANAIMO CORRECTIONAL CENTRE, BC
+AN CYR 6.1.0-6 NANAIMO CORRECTIONAL CENTRE, BC
 AL SFC
 AH 1300MSL
-* CDAH section: 6.1.0-7
+* CDAH section: 6.1.0-6
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1300ft
 * Time of Designation - Cont
@@ -29070,10 +29062,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-8 NORTH FRASER PRE-TRIAL CENTRE, BC
+AN CYR 6.1.0-7 NORTH FRASER PRE-TRIAL CENTRE, BC
 AL SFC
 AH 1000MSL
-* CDAH section: 6.1.0-8
+* CDAH section: 6.1.0-7
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1000ft
 * Time of Designation - Cont
@@ -29083,10 +29075,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-9 OKANAGAN CORRECTIONAL CENTRE, BC
+AN CYR 6.1.0-8 OKANAGAN CORRECTIONAL CENTRE, BC
 AL SFC
 AH 2100MSL
-* CDAH section: 6.1.0-9
+* CDAH section: 6.1.0-8
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 2100ft
 * Time of Designation - Cont
@@ -29096,10 +29088,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-10 PRINCE GEORGE REGIONAL CORRECTIONAL CENTRE, BC
+AN CYR 6.1.0-9 PRINCE GEORGE REGIONAL CORRECTIONAL CENTRE, BC
 AL SFC
 AH 3100MSL
-* CDAH section: 6.1.0-10
+* CDAH section: 6.1.0-9
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 3100ft
 * Time of Designation - Cont
@@ -29109,10 +29101,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.1.0-11 SURREY PRE-TRIAL SERVICES CENTRE, BC
+AN CYR 6.1.0-10 SURREY PRE-TRIAL SERVICES CENTRE, BC
 AL SFC
 AH 1300MSL
-* CDAH section: 6.1.0-11
+* CDAH section: 6.1.0-10
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1300ft
 * Time of Designation - Cont
@@ -29249,6 +29241,84 @@ AH 1300MSL
 * User Agency - Security (418) 644-2783 Ext 1 planificationsecurite@assnat.qc.ca
 V X= 46:48:30.7N 71:12:50.8W
 DC 0.1
+
+
+AC F
+AN CYR 6.3.0-7 LEITRIM, ON
+AL SFC
+AH 1300MSL
+* CDAH section: 6.3.0-7
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1300ft
+* Time of Designation - Cont
+* User Agency - Duty Officer, DND (613) 945-5469
+V X= 45:20:10.8N 75:35:11.6W
+DC 0.5
+
+
+AC F
+AN CYR 6.3.0-8 STARTOP, ON
+AL SFC
+AH 1200MSL
+* CDAH section: 6.3.0-8
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1200ft
+* Time of Designation - Cont
+* User Agency - Duty Officer, DND (613) 998-4816
+V X= 45:24:48.6N 75:36:56.4W
+DC 0.5
+
+
+AC F
+AN CYR 6.3.0-9 CARLING CAMPUS, ON
+AL SFC
+AH 1200MSL
+* CDAH section: 6.3.0-9
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1200ft
+* Time of Designation - Cont
+* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+V X= 45:21:03.0N 75:51:03.0W
+DC 1
+
+
+AC F
+AN CYR 6.3.0-10 PEARKES, ON
+AL SFC
+AH 1200MSL
+* CDAH section: 6.3.0-10
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1200ft
+* Time of Designation - Cont
+* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+V X= 45:25:27.0N 75:41:23.4W
+DC 0.5
+
+
+AC F
+AN CYR 6.3.0-11 COVENTRY, ON
+AL SFC
+AH 1200MSL
+* CDAH section: 6.3.0-11
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1200ft
+* Time of Designation - Cont
+* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+V X= 45:25:19.4N 75:39:11.5W
+DC 0.5
+
+
+AC F
+AN CYR 6.3.0-12 SHIRLEY’S BAY, ON
+AL SFC
+AH 1300MSL
+* CDAH section: 6.3.0-12
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1300ft
+* Time of Designation - Cont
+* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+V X= 45:20:49.2N 75:53:09.0W
+DC 0.5
 
 
 AC F
