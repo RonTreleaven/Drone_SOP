@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(V1596/26 NOTAMR V1078/26\nQ) CZQM/QOLAS/IV/M/AE/000/011/4439N06339W005\nA) CHQE B) 2611290428 C) 2702262100\nE) OBST LGT U/S TOWER 443903N 0633928W (APRX 3.1NM WNW AD) 629FT \nAGL, 1073FT AMSL.)",
+    "startValidity": "2026-11-29T04:28:00",
+    "endValidity": "2027-02-26T21:00:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "44.650833, -63.657778"
+    ]
+  },
+  {
     "raw": "(V1577/26 NOTAMR V1564/26\nQ) CZQM/QOLAS/IV/M/AE/000/007/4504N06327W005\nA) CXXX B) 2611262217 C) 2612032300EST\nE) CSU4 SHUBENACADIE (HELI)\nOBST LGT U/S TOWER 450424N 0632633W (APRX 2.3NM WSW AD) 400FT \nAGL, 610FT AMSL.)",
     "startValidity": "2026-11-26T22:17:00",
     "endValidity": null,
@@ -27,21 +36,21 @@
     ]
   },
   {
-    "raw": "(V1559/26 NOTAMR V1047/26\nQ) CZQM/QOLAS/IV/M/AE/000/005/4540N06125W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453935N 0612515W (APRX 2.2NM WNW AD) 391FT \nAGL, 426FT AMSL.)",
-    "startValidity": "2026-11-24T13:56:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.659722, -61.420833"
-    ]
-  },
-  {
     "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
     "startValidity": "2026-11-24T13:56:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.647222, -61.455000"
+    ]
+  },
+  {
+    "raw": "(V1559/26 NOTAMR V1047/26\nQ) CZQM/QOLAS/IV/M/AE/000/005/4540N06125W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453935N 0612515W (APRX 2.2NM WNW AD) 391FT \nAGL, 426FT AMSL.)",
+    "startValidity": "2026-11-24T13:56:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.659722, -61.420833"
     ]
   },
   {
@@ -171,21 +180,21 @@
     ]
   },
   {
-    "raw": "(V1445/26 NOTAMR V0930/26\nQ) CZQM/QOLAS/IV/M/AE/000/003/4618N06307W005\nA) CYYG B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 461752N 0630711W (APRX 2861FT NNE AD) 39FT \nAGL, 206FT AMSL.)",
-    "startValidity": "2026-10-30T13:15:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "46.297778, -63.119722"
-    ]
-  },
-  {
     "raw": "(V1444/26 NOTAMR V0931/26\nQ) CZQM/QOLAS/IV/M/AE/000/001/4552N06632W005\nA) CYFC B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 455152N 0663213W (APRX 1620FT SSW AD) 33FT \nAGL, 94FT AMSL.)",
     "startValidity": "2026-10-30T13:15:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.864444, -66.536944"
+    ]
+  },
+  {
+    "raw": "(V1445/26 NOTAMR V0930/26\nQ) CZQM/QOLAS/IV/M/AE/000/003/4618N06307W005\nA) CYYG B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 461752N 0630711W (APRX 2861FT NNE AD) 39FT \nAGL, 206FT AMSL.)",
+    "startValidity": "2026-10-30T13:15:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "46.297778, -63.119722"
     ]
   },
   {
@@ -330,15 +339,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "46.212222, -63.342222"
-    ]
-  },
-  {
-    "raw": "(V1078/26 NOTAMR V0642/26\nQ) CZQM/QOLAS/IV/M/AE/000/011/4439N06339W005\nA) CHQE B) 2608300522 C) 2611292100\nE) OBST LGT U/S TOWER 443903N 0633928W (APRX 3.1NM WNW AD) 629FT \nAGL, 1073FT AMSL.)",
-    "startValidity": "2026-08-30T05:22:00",
-    "endValidity": "2026-11-29T21:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "44.650833, -63.657778"
     ]
   },
   {

@@ -1,11 +1,11 @@
 [
   {
-    "raw": "(U2017/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/E/000/021/4526N07718W002\nA) CZYZ B) 2611280316 C) 2701110300EST\nE) OBST LGT U/S TOWER 452549N 0771819W (APRX 13NM E \nCOMBERMERE/NEGEEK LAKE (WATER) AD (CCN3)) 350FT AGL, 2057FT AMSL.)",
-    "startValidity": "2026-11-28T03:16:00",
+    "raw": "(U2016/26 NOTAMR U1652/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4828N08127W002\nA) CZYZ B) 2611272349 C) 2701312359EST\nE) OBST LGT U/S TOWER 482756N 0812653W (APRX 6NM W TIMMINS (TIMMINS \nAND  DISTRICT HOSP) (HELI) AD (CTM6)) 355FT AGL, 1331FT AMSL.)",
+    "startValidity": "2026-11-27T23:49:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
-      "45.430278, -77.305278"
+      "48.465556, -81.448056"
     ]
   },
   {
@@ -15,15 +15,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "43.962500, -79.214722"
-    ]
-  },
-  {
-    "raw": "(U2016/26 NOTAMR U1652/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4828N08127W002\nA) CZYZ B) 2611272349 C) 2701312359EST\nE) OBST LGT U/S TOWER 482756N 0812653W (APRX 6NM W TIMMINS (TIMMINS \nAND  DISTRICT HOSP) (HELI) AD (CTM6)) 355FT AGL, 1331FT AMSL.)",
-    "startValidity": "2026-11-27T23:49:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "48.465556, -81.448056"
     ]
   },
   {
@@ -96,15 +87,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.844722, -80.591389"
-    ]
-  },
-  {
-    "raw": "(U2006/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/018/4529N07744W005\nA) CXXX B) 2611271101 C) 2611292100\nE) CPV6 BARRY'S BAY (ST. FRANCIS MEMORIAL HOSPITAL) (HELI)\nOBST LGT U/S TOWER 452923N 0774333W (APRX 1.36NM WNW AD) 403FT \nAGL, 1703FT AMSL.)",
-    "startValidity": "2026-11-27T11:01:00",
-    "endValidity": "2026-11-29T21:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.489722, -77.725833"
     ]
   },
   {
@@ -630,21 +612,21 @@
     ]
   },
   {
-    "raw": "(U1870/26 NOTAMR U1356/26\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4454N07922W005\nA) CXXX B) 2611021534 C) 2702011600EST\nE) CYN6 MUSKOKA BAY/GRAVENHURST (WATER)\nOBST LGT U/S TOWER 445426N 0792217W (APRX 2.6NM SSE AD) 230FT \nAGL, 1093FT AMSL.)",
-    "startValidity": "2026-11-02T15:34:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "44.907222, -79.371389"
-    ]
-  },
-  {
     "raw": "(U1869/26 NOTAMR U1355/26\nQ) CZYZ/QOLAS/IV/M/AE/000/015/4454N07844W005\nA) CXXX B) 2611021534 C) 2702011600EST\nE) CMI2 MINDEN (HOSPITAL) (HELI)\nOBST LGT U/S TOWER 445424N 0784353W (APRX 1.09NM SSW AD) 362FT \nAGL, 1425FT AMSL.)",
     "startValidity": "2026-11-02T15:34:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "44.906667, -78.731389"
+    ]
+  },
+  {
+    "raw": "(U1870/26 NOTAMR U1356/26\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4454N07922W005\nA) CXXX B) 2611021534 C) 2702011600EST\nE) CYN6 MUSKOKA BAY/GRAVENHURST (WATER)\nOBST LGT U/S TOWER 445426N 0792217W (APRX 2.6NM SSE AD) 230FT \nAGL, 1093FT AMSL.)",
+    "startValidity": "2026-11-02T15:34:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "44.907222, -79.371389"
     ]
   },
   {
