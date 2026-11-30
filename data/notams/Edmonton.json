@@ -9,30 +9,12 @@
     ]
   },
   {
-    "raw": "(R1134/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/AE/000/007/6121N11739W005\nA) CYJP B) 2611281925 C) 2611302100\nE) OBST LGT U/S TOWER 612104N 1173846W (APRX 2.2NM NW AD) 99FT AGL, \n601FT AMSL.)",
-    "startValidity": "2026-11-28T19:25:00",
-    "endValidity": "2026-11-30T21:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "61.351111, -117.646111"
-    ]
-  },
-  {
     "raw": "(R1128/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/025/5521N11556W002\nA) CZEG B) 2611280620 C) 2702252359\nE) OBST LGT U/S TOWER 552047N 1155533W (APRX 19NM E HIGH PRAIRIE AD \n(CZHP)) 350FT AGL, 2450FT AMSL.)",
     "startValidity": "2026-11-28T06:20:00",
     "endValidity": "2027-02-25T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "55.346389, -115.925833"
-    ]
-  },
-  {
-    "raw": "(C5814/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/025/5318N11334W005\nA) CYEG B) 2611261658 C) 2611292300\nD) NOV 26 1658-2300, NOV 27-29 1300-2300\nE) CRANE 531825N 1133335W APRX 4860FT BEYOND THR 30 AND 5720FT NE \nRCL. 100FT AGL 2462FT AMSL. NOT LGTD, NOT PAINTED.)",
-    "startValidity": "2026-11-26T16:58:00",
-    "endValidity": "2026-11-29T23:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "53.306944, -113.559722"
     ]
   },
   {
@@ -348,15 +330,6 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "52.966389, -114.716944"
-    ]
-  },
-  {
-    "raw": "(C5524/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/025/5318N11334W005\nA) CYEG B) 2611051300 C) 2611300200\nD) DAILY 1300-0200\nE) CRANE 531802N 1133414W APRX 4880FT BEYOND THR 30 AND 2400FT NE \nRCL. 84FT AGL 2450FT AMSL. NOT LGTD, NOT PAINTED.)",
-    "startValidity": "2026-11-03T14:57:22.926",
-    "endValidity": "2026-11-30T02:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "53.300556, -113.570556"
     ]
   },
   {
@@ -1203,24 +1176,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "64.030556, -139.147778"
-    ]
-  },
-  {
-    "raw": "(R0820/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/036/4956N11249W002\nA) CZEG B) 2609010850 C) 2611292359\nE) OBST LGT U/S TOWER 495556N 1124927W (APRX 12NM NNW LETHBRIDGE (J3 \nAIRFIELD) AD (CLJ3)) 300FT AGL, 3510FT AMSL.)",
-    "startValidity": "2026-09-01T08:50:00",
-    "endValidity": "2026-11-29T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.932222, -112.824167"
-    ]
-  },
-  {
-    "raw": "(R0819/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/041/5125N11400W002\nA) CZEG B) 2609010849 C) 2611292359\nE) OBST LGT U/S TOWER 512506N 1140018W (APRX 10NM NNW AIRDRIE AD \n(CEF4)) 400FT AGL, 4070FT AMSL.)",
-    "startValidity": "2026-09-01T08:49:00",
-    "endValidity": "2026-11-29T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "51.418333, -114.005000"
     ]
   },
   {
