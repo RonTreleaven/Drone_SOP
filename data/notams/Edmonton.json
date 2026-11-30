@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(R1138/26 NOTAMR R1115/26\nQ) CZEG/QOLAS/IV/M/E/000/029/6117N13850W002\nA) CZEG B) 2611301950 C) 2612182000EST\nE) OBST LGT U/S WIND TURBINE 611715N 1385023W (APRX 8NM ESE BURWASH \nAD (CYDB)) 253FT AGL, 2890FT AMSL.)",
+    "startValidity": "2026-11-30T19:50:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "61.287500, -138.839722"
+    ]
+  },
+  {
     "raw": "(R1135/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/013/5700N11129W002\nA) CZEG B) 2611282314 C) 2612182359\nE) OBST LGT U/S SMOKE STACK 570011N 1112837W (APRX 13NM S FORT \nMACKAY/ALBIAN AD (CAL4)) 450FT AGL, 1232FT AMSL.)",
     "startValidity": "2026-11-28T23:14:00",
     "endValidity": "2026-12-18T23:59:00",
@@ -24,15 +33,6 @@
     "q_code": "QOBTT",
     "coordinates_dd": [
       "53.750000, -113.133333"
-    ]
-  },
-  {
-    "raw": "(R1115/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/029/6117N13850W002\nA) CZEG B) 2611251536 C) 2612012000EST\nE) OBST LGT U/S WIND TURBINE 611715N 1385023W (APRX 8NM ESE BURWASH \nAD (CYDB)) 253FT AGL, 2890FT AMSL.)",
-    "startValidity": "2026-11-25T15:36:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "61.287500, -138.839722"
     ]
   },
   {
@@ -411,15 +411,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "51.424722, -110.476389"
-    ]
-  },
-  {
-    "raw": "(R1021/26 NOTAMR R0977/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5327N11426W002\nA) CZEG B) 2610261705 C) 2611301800\nE) OBST LGT U/S SMOKE STACK 532656N 1142600W (APRX 12NM WNW \nHUGGETT/GOODWOOD FIELD AD (CGF5)) 453FT AGL, 2920FT AMSL.)",
-    "startValidity": "2026-10-26T17:05:00",
-    "endValidity": "2026-11-30T18:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.448889, -114.433333"
     ]
   },
   {
@@ -1149,15 +1140,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "57.334167, -118.959444"
-    ]
-  },
-  {
-    "raw": "(R0823/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/E/000/015/5812N11714W002\nA) CZEG B) 2609012028 C) 2611301800\nE) TOWER 581222N 1171413W (APRX 19NM S HIGH LEVEL (MONASHEE \nHELICOPTERS) (HELI) AD (CHL5)). 355FT AGL 1451FT AMSL.)",
-    "startValidity": "2026-09-01T20:28:00",
-    "endValidity": "2026-11-30T18:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "58.206111, -117.236944"
     ]
   },
   {
