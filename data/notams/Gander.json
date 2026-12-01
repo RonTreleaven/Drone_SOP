@@ -52,14 +52,5 @@
     "coordinates_dd": [
       "48.820000, -56.720833"
     ]
-  },
-  {
-    "raw": "(V1167/26 NOTAMN\nQ) CZQX/QOLAS/IV/M/E/000/009/4909N05537W002\nA) CZQX B) 2609101713 C) 2611302359EST\nE) OBST LGT U/S TOWER 490855N 0553652W (APRX 9NM NNW EXPLOITS VALLEY \n(BOTWOOD) AD (CCP2)) 394FT AGL, 896FT AMSL.)",
-    "startValidity": "2026-09-10T17:13:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.148611, -55.614444"
-    ]
   }
 ]
