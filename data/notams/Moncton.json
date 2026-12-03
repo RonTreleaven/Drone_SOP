@@ -18,15 +18,6 @@
     ]
   },
   {
-    "raw": "(K4241/26 NOTAMN\nQ) CZQM/QOBCE/IV/M/AE/000/004/4440N06332W005\nA) CYAW B) 2612021130 C) 2612032000\nE) CRANE 443935N 0633202W (APRX 1.92NM NNW AD (CYAW)). 175FT AGL \n375FT AMSL. LGTD, PAINTED.)",
-    "startValidity": "2026-12-01T21:22:43.729",
-    "endValidity": "2026-12-03T20:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "44.659722, -63.533889"
-    ]
-  },
-  {
     "raw": "(V1610/26 NOTAMR V1606/26\nQ) CZQM/QOLAS/IV/M/E/000/007/4731N06517W002\nA) CZQM B) 2612011206 C) 2703011800EST\nE) OBST LGT U/S TOWER 473121N 0651703W (APRX 20NM SE BATHURST AD \n(CZBF)) 400FT AGL, 666FT AMSL.\n\nFR:\nOBST LGT U/S TOUR 473121N 0651703W (APRX 20NM SE AD BATHURST \n(CZBF)) 400FT AGL, 666FT AMSL.)",
     "startValidity": "2026-12-01T12:06:00",
     "endValidity": null,
@@ -72,21 +63,21 @@
     ]
   },
   {
-    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
-    "startValidity": "2026-11-24T13:56:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.647222, -61.455000"
-    ]
-  },
-  {
     "raw": "(V1559/26 NOTAMR V1047/26\nQ) CZQM/QOLAS/IV/M/AE/000/005/4540N06125W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453935N 0612515W (APRX 2.2NM WNW AD) 391FT \nAGL, 426FT AMSL.)",
     "startValidity": "2026-11-24T13:56:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.659722, -61.420833"
+    ]
+  },
+  {
+    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
+    "startValidity": "2026-11-24T13:56:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.647222, -61.455000"
     ]
   },
   {
