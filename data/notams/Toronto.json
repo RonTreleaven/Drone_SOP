@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(U2037/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/009/4423N07646W005\nA) CXXX B) 2612030050 C) 2703030046\nE) CVL3 CAMDEN EAST/VARTY LAKE \nOBST LGT U/S TOWER 442247N 0764531W (APRX 2.7NM SE AD) 340FT AGL, \n875FT AMSL.)",
+    "startValidity": "2026-12-03T00:50:00",
+    "endValidity": "2027-03-03T00:46:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "44.379722, -76.758611"
+    ]
+  },
+  {
     "raw": "(U2035/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/E/000/015/4317N08021W002\nA) CZYZ B) 2612041200 C) 2612141500EST\nE) OBST LGT U/S TOWER 431725N 0802109W (APRX 6NM ESE AYR/EAGLE \nVALLEY PRIVATE AIRFIELD AD (CAY5)) 430FT AGL, 1431FT AMSL.)",
     "startValidity": "2026-12-02T14:19:12.832",
     "endValidity": null,
@@ -72,21 +81,21 @@
     ]
   },
   {
-    "raw": "(U2015/26 NOTAMR U1653/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4358N07913W005\nA) CXXX B) 2611272349 C) 2701312359EST\nE) CNU8 TORONTO/MARKHAM \nOBST LGT U/S TOWER 435745N 0791253W (APRX 2.6NM ENE AD) 122FT \nAGL, 983FT AMSL.)",
-    "startValidity": "2026-11-27T23:49:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "43.962500, -79.214722"
-    ]
-  },
-  {
     "raw": "(U2016/26 NOTAMR U1652/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4828N08127W002\nA) CZYZ B) 2611272349 C) 2701312359EST\nE) OBST LGT U/S TOWER 482756N 0812653W (APRX 6NM W TIMMINS (TIMMINS \nAND  DISTRICT HOSP) (HELI) AD (CTM6)) 355FT AGL, 1331FT AMSL.)",
     "startValidity": "2026-11-27T23:49:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "48.465556, -81.448056"
+    ]
+  },
+  {
+    "raw": "(U2015/26 NOTAMR U1653/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4358N07913W005\nA) CXXX B) 2611272349 C) 2701312359EST\nE) CNU8 TORONTO/MARKHAM \nOBST LGT U/S TOWER 435745N 0791253W (APRX 2.6NM ENE AD) 122FT \nAGL, 983FT AMSL.)",
+    "startValidity": "2026-11-27T23:49:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "43.962500, -79.214722"
     ]
   },
   {
@@ -222,15 +231,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "43.450000, -80.602222"
-    ]
-  },
-  {
-    "raw": "(U1993/26 NOTAMR U1641/26\nQ) CZYZ/QOLAS/IV/M/AE/000/008/4414N07823W005\nA) CYPQ B) 2611252113 C) 2612022359EST\nE) OBST LGT U/S TOWER 441353N 0782326W (APRX 1.18NM WNW AD) 122FT \nAGL, 775FT AMSL.)",
-    "startValidity": "2026-11-25T21:13:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "44.231389, -78.390556"
     ]
   },
   {
@@ -915,15 +915,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "44.593056, -75.729444"
-    ]
-  },
-  {
-    "raw": "(J7414/26 NOTAMR J7412/26\nQ) CZYZ/QOBCE/IV/M/AE/000/006/4355N07855W005\nA) CYOO B) 2610222012 C) 2612192200\nD) OCT 22 2012-2200, OCT 23-OCT 31 1100-2200, NOV 01-DEC 19 \n1200-2300\nE) MOBILE CRANE WITHIN 100FT RADIUS CENTRED ON 435527N 0785516W APRX \n4200FT BFR DTHR 12 AND 1720FT SW EXTENDED RCL. 120FT AGL 583FT \nAMSL. NOT LGTD, NOT PAINTED.)",
-    "startValidity": "2026-10-22T20:12:00",
-    "endValidity": "2026-12-19T22:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "43.924167, -78.921111"
     ]
   },
   {
