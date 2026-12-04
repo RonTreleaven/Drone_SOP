@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(R1152/26 NOTAMR R1096/26\nQ) CZEG/QOLAS/IV/M/AE/000/024/5340N11351W005\nA) CZVL B) 2612041833 C) 2612182359\nE) OBST LGT U/S TOWER 534023N 1135036W (APRX 2612FT NE AD) 50FT AGL, \n2301FT AMSL.)",
+    "startValidity": "2026-12-04T18:33:00",
+    "endValidity": "2026-12-18T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.673056, -113.843333"
+    ]
+  },
+  {
     "raw": "(U2039/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/023/5305N10918W005\nA) CXXX B) 2612032325 C) 2703031900EST\nE) CJH3 MAIDSTONE \nOBST LGT U/S GRAIN ELEVATOR 530453N 1091803W (APRX 1.42NM SE AD)\n280FT AGL, 2223FT AMSL)",
     "startValidity": "2026-12-03T23:25:00",
     "endValidity": null,
@@ -141,15 +150,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "54.412222, -111.972778"
-    ]
-  },
-  {
-    "raw": "(R1096/26 NOTAMR R1006/26\nQ) CZEG/QOLAS/IV/M/AE/000/024/5340N11351W005\nA) CZVL B) 2611192103 C) 2612042359\nE) OBST LGT U/S TOWER 534023N 1135036W (APRX 2612FT NE AD) 50FT AGL, \n2301FT AMSL.)",
-    "startValidity": "2026-11-19T21:03:00",
-    "endValidity": "2026-12-04T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.673056, -113.843333"
     ]
   },
   {
@@ -963,21 +963,21 @@
     ]
   },
   {
-    "raw": "(R0880/26 NOTAMR R0559/26\nQ) CZEG/QOLAS/IV/M/E/000/024/5512N11226W002\nA) CZEG B) 2609141703 C) 2612132359\nE) OBST LGT U/S TOWER 551153N 1122551W (APRX 29NM E CALLING LAKE AD \n(CFK4)) 400FT AGL, 2367FT AMSL.)",
-    "startValidity": "2026-09-14T17:03:00",
-    "endValidity": "2026-12-13T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "55.198056, -112.430833"
-    ]
-  },
-  {
     "raw": "(R0881/26 NOTAMR R0560/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5335N11425W002\nA) CZEG B) 2609141703 C) 2612132359\nE) OBST LGT U/S TOWER 533503N 1142516W (APRX 13NM W STONY PLAIN \n(STONY FIELD) AD (CSP3)) 404FT AGL, 2926FT AMSL.)",
     "startValidity": "2026-09-14T17:03:00",
     "endValidity": "2026-12-13T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "53.584167, -114.421111"
+    ]
+  },
+  {
+    "raw": "(R0880/26 NOTAMR R0559/26\nQ) CZEG/QOLAS/IV/M/E/000/024/5512N11226W002\nA) CZEG B) 2609141703 C) 2612132359\nE) OBST LGT U/S TOWER 551153N 1122551W (APRX 29NM E CALLING LAKE AD \n(CFK4)) 400FT AGL, 2367FT AMSL.)",
+    "startValidity": "2026-09-14T17:03:00",
+    "endValidity": "2026-12-13T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "55.198056, -112.430833"
     ]
   },
   {
