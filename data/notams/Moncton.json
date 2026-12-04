@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(V1632/26 NOTAMR V1631/26\nQ) CZQM/QOLAS/IV/M/AE/000/007/4504N06327W005\nA) CXXX B) 2612040000 C) 2703032300EST\nE) CSU4 SHUBENACADIE (HELI)\nOBST LGT U/S TOWER 450424N 0632633W (APRX 2.3NM WSW AD) 400FT \nAGL, 610FT AMSL.)",
+    "startValidity": "2026-12-04T00:00:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.073333, -63.442500"
+    ]
+  },
+  {
     "raw": "(V1624/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/E/000/010/4519N06129W002\nA) CZQM B) 2612031415 C) 2703031400EST\nE) OBST LGT U/S TOWER 451906N 0612832W (APRX 21NM SSW PORT \nHAWKESBURY AD (CYPD)) 210FT AGL, 981FT AMSL.)",
     "startValidity": "2026-12-03T14:15:00",
     "endValidity": null,
@@ -33,15 +42,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "44.650833, -63.657778"
-    ]
-  },
-  {
-    "raw": "(V1577/26 NOTAMR V1564/26\nQ) CZQM/QOLAS/IV/M/AE/000/007/4504N06327W005\nA) CXXX B) 2611262217 C) 2612032300EST\nE) CSU4 SHUBENACADIE (HELI)\nOBST LGT U/S TOWER 450424N 0632633W (APRX 2.3NM WSW AD) 400FT \nAGL, 610FT AMSL.)",
-    "startValidity": "2026-11-26T22:17:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.073333, -63.442500"
     ]
   },
   {

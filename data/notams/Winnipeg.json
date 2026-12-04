@@ -1,5 +1,23 @@
 [
   {
+    "raw": "(U2039/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/023/5305N10918W005\nA) CXXX B) 2612032325 C) 2703031900EST\nE) CJH3 MAIDSTONE \nOBST LGT U/S GRAIN ELEVATOR 530453N 1091803W (APRX 1.42NM SE AD)\n280FT AGL, 2223FT AMSL)",
+    "startValidity": "2026-12-03T23:25:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.081389, -109.300833"
+    ]
+  },
+  {
+    "raw": "(U2038/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/022/5154N10443W002\nA) CZWG B) 2612032200 C) 2612041200\nE) OBST LGT U/S BUILDING 515357N 1044301W (APRX 19NM SW QUILL LAKE \nAD (CKE2)) 344FT AGL, 2129FT AMSL.)",
+    "startValidity": "2026-12-03T21:02:39.965",
+    "endValidity": "2026-12-04T12:00:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "51.899167, -104.716944"
+    ]
+  },
+  {
     "raw": "(J8460/26 NOTAMN\nQ) CZWG/QOBCE/IV/M/AE/000/020/5027N10442W005\nA) CYQR B) 2612041200 C) 2612060001\nD) DAILY 1200-0001\nE) MOBILE CRANES WITHIN RADIUS 489FT CENTRE 502714N 1044229W APRX \n1.5NM BFR THR 13 AND 2830FT SW EXTENDED RCL. 105FT AGL 1991FT \nAMSL. LGTD, NOT PAINTED.)",
     "startValidity": "2026-12-02T20:05:18.471",
     "endValidity": "2026-12-06T00:01:00",
@@ -15,15 +33,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "51.080556, -97.648611"
-    ]
-  },
-  {
-    "raw": "(U2027/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/023/4912N10211W005\nA) CXXX B) 2611302318 C) 2702281800\nE) CJW2 OXBOW \nOBST LGT U/S TOWER 491206N 1021103W (APRX 2NM SW AD) 370FT AGL, \n2245FT AMSL.)",
-    "startValidity": "2026-11-30T23:18:00",
-    "endValidity": "2027-02-28T18:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.201667, -102.184167"
     ]
   },
   {
@@ -63,21 +72,21 @@
     ]
   },
   {
-    "raw": "(U1992/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/014/5048N09929W005\nA) CXXX B) 2611252001 C) 2702251945\nE) CJR8 MCCREARY \nOBST LGT U/S TOWER 504741N 0992904W (APRX 1.88NM N AD) 338FT AGL, \n1315FT AMSL.)",
-    "startValidity": "2026-11-25T20:01:00",
-    "endValidity": "2027-02-25T19:45:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.794722, -99.484444"
-    ]
-  },
-  {
     "raw": "(U1991/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/022/5031N10102W002\nA) CZWG B) 2611252001 C) 2702251945\nE) OBST LGT U/S TOWER 503118N 1010214W (APRX 17NM W SHOAL LAKE AD \n(CKL5)) 377FT AGL, 2170FT AMSL.)",
     "startValidity": "2026-11-25T20:01:00",
     "endValidity": "2027-02-25T19:45:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "50.521667, -101.037222"
+    ]
+  },
+  {
+    "raw": "(U1992/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/014/5048N09929W005\nA) CXXX B) 2611252001 C) 2702251945\nE) CJR8 MCCREARY \nOBST LGT U/S TOWER 504741N 0992904W (APRX 1.88NM N AD) 338FT AGL, \n1315FT AMSL.)",
+    "startValidity": "2026-11-25T20:01:00",
+    "endValidity": "2027-02-25T19:45:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.794722, -99.484444"
     ]
   },
   {
@@ -324,21 +333,21 @@
     ]
   },
   {
-    "raw": "(U1829/26 NOTAMR U1315/26\nQ) CZWG/QOLAS/IV/M/E/000/017/4948N09403W002\nA) CZWG B) 2610261723 C) 2701252359EST\nE) OBST LGT U/S TOWER 494739N 0940241W (APRX 12NM E KENORA AD \n(CYQK)) 290FT AGL, 1698FT AMSL.)",
-    "startValidity": "2026-10-26T17:23:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.794167, -94.044722"
-    ]
-  },
-  {
     "raw": "(U1828/26 NOTAMR U1314/26\nQ) CZWG/QOLAS/IV/M/E/000/018/5008N09315W002\nA) CZWG B) 2610261723 C) 2701251800EST\nE) OBST LGT U/S TOWER 500759N 0931432W (APRX 16NM NNE VERMILION BAY \n(WATER) AD (CKH6)) 351FT AGL, 1792FT AMSL.)",
     "startValidity": "2026-10-26T17:23:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "50.133056, -93.242222"
+    ]
+  },
+  {
+    "raw": "(U1829/26 NOTAMR U1315/26\nQ) CZWG/QOLAS/IV/M/E/000/017/4948N09403W002\nA) CZWG B) 2610261723 C) 2701252359EST\nE) OBST LGT U/S TOWER 494739N 0940241W (APRX 12NM E KENORA AD \n(CYQK)) 290FT AGL, 1698FT AMSL.)",
+    "startValidity": "2026-10-26T17:23:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "49.794167, -94.044722"
     ]
   },
   {
@@ -582,15 +591,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "48.653333, -93.295556"
-    ]
-  },
-  {
-    "raw": "(U1696/26 NOTAMR U1382/26\nQ) CZWG/QOLAS/IV/M/E/000/014/4958N09655W002\nA) CZWG B) 2610030542 C) 2612032359\nE) OBST LGT U/S TOWER 495817N 0965446W (APRX 7NM SE WINNIPEG/ST. \nANDREWS AD (CYAV)) 501FT AGL, 1327FT AMSL.)",
-    "startValidity": "2026-10-03T05:42:00",
-    "endValidity": "2026-12-03T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.971389, -96.912778"
     ]
   },
   {
