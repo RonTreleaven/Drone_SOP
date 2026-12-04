@@ -1,5 +1,32 @@
 [
   {
+    "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
+    "startValidity": "2026-12-04T15:55:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "46.541667, -67.675556"
+    ]
+  },
+  {
+    "raw": "(V1637/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/002/4558N06652W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCG3 KESWICK/WEYMAN AIRPARK \nOBST LGT U/S TOWER 455732N 0665153W (APRX 4.7NM SSW AD) 80FT AGL, \n156FT AMSL.)",
+    "startValidity": "2026-12-04T15:55:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.958889, -66.864722"
+    ]
+  },
+  {
+    "raw": "(V1635/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/003/4633N06740W005\nA) CXXX B) 2612041551 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463243N 0674019W (APRX 3.2NM SSE AD) 125FT \nAGL, 262FT AMSL.)",
+    "startValidity": "2026-12-04T15:51:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "46.545278, -67.671944"
+    ]
+  },
+  {
     "raw": "(V1632/26 NOTAMR V1631/26\nQ) CZQM/QOLAS/IV/M/AE/000/007/4504N06327W005\nA) CXXX B) 2612040000 C) 2703032300EST\nE) CSU4 SHUBENACADIE (HELI)\nOBST LGT U/S TOWER 450424N 0632633W (APRX 2.3NM WSW AD) 400FT \nAGL, 610FT AMSL.)",
     "startValidity": "2026-12-04T00:00:00",
     "endValidity": null,
@@ -15,15 +42,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.318333, -61.475556"
-    ]
-  },
-  {
-    "raw": "(E7626/26 NOTAMN\nQ) CZQM/QOBCE/IV/M/AE/000/007/4453N06331W005\nA) CYHZ B) 2612041300 C) 2612041800\nE) MOBILE CRANE WITHIN RADIUS 95FT CENTRE 445311N 0633055W APRX \n2000FT BEYOND THR 14 AND 1870FT SW RCL. 190FT AGL 633FT AMSL. \nLGTD, NOT PAINTED.)",
-    "startValidity": "2026-12-02T12:28:05.494",
-    "endValidity": "2026-12-04T18:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "44.886389, -63.515278"
     ]
   },
   {
