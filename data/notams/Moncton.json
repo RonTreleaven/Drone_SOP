@@ -9,21 +9,21 @@
     ]
   },
   {
-    "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
-    "startValidity": "2026-12-04T15:55:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "46.541667, -67.675556"
-    ]
-  },
-  {
     "raw": "(V1637/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/002/4558N06652W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCG3 KESWICK/WEYMAN AIRPARK \nOBST LGT U/S TOWER 455732N 0665153W (APRX 4.7NM SSW AD) 80FT AGL, \n156FT AMSL.)",
     "startValidity": "2026-12-04T15:55:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.958889, -66.864722"
+    ]
+  },
+  {
+    "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
+    "startValidity": "2026-12-04T15:55:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "46.541667, -67.675556"
     ]
   },
   {
