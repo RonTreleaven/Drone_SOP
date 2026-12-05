@@ -1,11 +1,11 @@
 [
   {
-    "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
-    "startValidity": "2026-12-04T15:55:00",
+    "raw": "(V1644/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/003/4437N06329W005\nA) CYAW B) 2612042112 C) 2702212359EST\nE) OBST LGT U/S TOWER 443718N 0632848W (APRX 1.33NM SSE AD) 120FT \nAGL, 233FT AMSL.)",
+    "startValidity": "2026-12-04T21:12:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
-      "46.541667, -67.675556"
+      "44.621667, -63.480000"
     ]
   },
   {
@@ -15,6 +15,15 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.958889, -66.864722"
+    ]
+  },
+  {
+    "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
+    "startValidity": "2026-12-04T15:55:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "46.541667, -67.675556"
     ]
   },
   {
@@ -216,21 +225,21 @@
     ]
   },
   {
-    "raw": "(V1444/26 NOTAMR V0931/26\nQ) CZQM/QOLAS/IV/M/AE/000/001/4552N06632W005\nA) CYFC B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 455152N 0663213W (APRX 1620FT SSW AD) 33FT \nAGL, 94FT AMSL.)",
-    "startValidity": "2026-10-30T13:15:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.864444, -66.536944"
-    ]
-  },
-  {
     "raw": "(V1445/26 NOTAMR V0930/26\nQ) CZQM/QOLAS/IV/M/AE/000/003/4618N06307W005\nA) CYYG B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 461752N 0630711W (APRX 2861FT NNE AD) 39FT \nAGL, 206FT AMSL.)",
     "startValidity": "2026-10-30T13:15:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "46.297778, -63.119722"
+    ]
+  },
+  {
+    "raw": "(V1444/26 NOTAMR V0931/26\nQ) CZQM/QOLAS/IV/M/AE/000/001/4552N06632W005\nA) CYFC B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 455152N 0663213W (APRX 1620FT SSW AD) 33FT \nAGL, 94FT AMSL.)",
+    "startValidity": "2026-10-30T13:15:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.864444, -66.536944"
     ]
   },
   {
