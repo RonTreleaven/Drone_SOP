@@ -1,11 +1,11 @@
 [
   {
-    "raw": "(V1511/26 NOTAMN\nQ) CZQX/QOLAS/IV/M/E/000/008/5121N05534W002\nA) CZQX B) 2611111326 C) 2611132100\nE) OBST LGT U/S TOWER 512114N 0553400W (APRX 20NM ESE ST. ANTHONY AD \n(CYAY)) 350FT AGL, 800FT AMSL.)",
-    "startValidity": "2026-11-11T13:26:00",
-    "endValidity": "2026-11-13T21:00:00",
+    "raw": "(V1528/26 NOTAMR V1019/26\nQ) CZQX/QOLAS/IV/M/E/000/011/4730N05343W002\nA) CZQX B) 2611171315 C) 2702151400EST\nE) OBST LGT U/S TOWER 473028N 0534329W (APRX 22NM WSW HARBOUR GRACE \nAD (CHG2)) 300FT AGL, 1100FT AMSL.)",
+    "startValidity": "2026-11-17T13:15:00",
+    "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
-      "51.353889, -55.566667"
+      "47.507778, -53.724722"
     ]
   },
   {
@@ -51,24 +51,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "48.820000, -56.720833"
-    ]
-  },
-  {
-    "raw": "(V1167/26 NOTAMN\nQ) CZQX/QOLAS/IV/M/E/000/009/4909N05537W002\nA) CZQX B) 2609101713 C) 2611302359EST\nE) OBST LGT U/S TOWER 490855N 0553652W (APRX 9NM NNW EXPLOITS VALLEY \n(BOTWOOD) AD (CCP2)) 394FT AGL, 896FT AMSL.)",
-    "startValidity": "2026-09-10T17:13:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.148611, -55.614444"
-    ]
-  },
-  {
-    "raw": "(V1019/26 NOTAMR V1012/26\nQ) CZQX/QOLAS/IV/M/E/000/011/4730N05343W002\nA) CZQX B) 2608181345 C) 2611171400EST\nE) OBST LGT U/S TOWER 473028N 0534329W (APRX 22NM WSW HARBOUR GRACE \nAD (CHG2)) 300FT AGL, 1100FT AMSL.)",
-    "startValidity": "2026-08-18T13:45:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "47.507778, -53.724722"
     ]
   }
 ]
