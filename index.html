@@ -140,20 +140,17 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    .intro-card .waiver-note {
-      margin: 0;
-      font-size: 0.82rem;
-      color: #5a6a79;
-    }
     .waiver-accept {
-      margin-top: 0.45rem;
+      display: block;
+      width: 100%;
+      min-height: 44px;
+      margin-top: 0.875rem;
       border: 1px solid #0f6d5a;
       background: #0f6d5a;
       color: #ffffff;
       border-radius: 999px;
       padding: 0.45rem 0.9rem;
-      font-size: 0.84rem;
-      font-weight: 700;
+      font: 700 1rem / 1.25 'Montserrat', sans-serif;
       cursor: pointer;
     }
     .waiver-accept:hover {
@@ -213,10 +210,47 @@
     }
     .loc-init {
       margin: 0.9rem 0 1.2rem;
+      display: grid;
+      justify-items: start;
+      gap: 0.6rem;
+    }
+    .loc-choices {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 0.6rem;
+    }
+    .loc-choices .mini-btn {
+      min-height: 44px;
+    }
+    .loc-help, .planned-location-form {
+      margin: 0;
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+    .planned-location-form {
+      width: 100%;
+    }
+    .planned-location-form label {
+      display: block;
+      font-weight: 600;
+    }
+    .planned-location-form input {
+      display: block;
+      width: 100%;
+      min-height: 44px;
+      margin: 0.25rem 0;
+      padding: 0.5rem;
+      border: 1px solid #7ba7c8;
+      border-radius: 6px;
+      font: inherit;
+      font-size: 1rem;
+    }
+    .planned-location-form .mini-btn {
+      min-height: 44px;
+      margin-top: 0.5rem;
     }
     .mini-btn {
       border: 1px solid #7ba7c8;
@@ -254,7 +288,6 @@
       color: var(--muted);
     }
     .loc-airspace-status {
-      flex-basis: 100%;
       margin-top: 0.1rem;
       font-size: 0.82rem;
       color: #5b6b7a;
@@ -406,11 +439,6 @@
     body.terms-gate-active .intro-card {
       box-shadow: 0 0 0 3px rgba(15, 109, 90, 0.22);
     }
-    body.terms-gate-active .waiver-note,
-    body.terms-gate-active .waiver-ack,
-    body.terms-gate-active .waiver-list {
-      color: #193b57;
-    }
     .disclaimer-panel {
       margin-top: 0.75rem;
       border: 1px solid #f0c040;
@@ -423,10 +451,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0.55rem 0.75rem;
+      gap: 0.5rem;
+      padding: 0.875rem 1rem 0.75rem;
       cursor: pointer;
-      font-size: 0.9rem;
+      font-size: 1.125rem;
       font-weight: 700;
+      line-height: 1.25;
       color: #7a5200;
       list-style: none;
       -webkit-user-select: none;
@@ -443,7 +473,41 @@
       transform: rotate(90deg);
     }
     .disclaimer-body {
-      padding: 0 0.75rem 0.75rem;
+      max-width: 42rem;
+      padding: 0 1rem 1rem;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .disclaimer-copy {
+      display: grid;
+      gap: 0.875rem;
+    }
+    .intro-card .disclaimer-copy p {
+      margin: 0;
+      font: inherit;
+      color: #193b57;
+    }
+    .intro-card .disclaimer-copy .waiver-note {
+      font-size: 0.875rem;
+      color: #40576a;
+    }
+    .disclaimer-copy ul {
+      display: grid;
+      gap: 0.375rem;
+      margin: 0.5rem 0 0;
+      padding-inline-start: 1.25rem;
+      color: #193b57;
+    }
+    @media (min-width: 600px) {
+      .waiver-accept { width: auto; }
+    }
+    @media (max-width: 520px) {
+      .shell { padding: 0.75rem; }
+      .hero { padding: 0.75rem; }
+      .brand, .brand-row { gap: 0.5rem; }
+      .brand img { width: 3rem; }
+      .header-controls { gap: 0.25rem; }
+      .intro-card { padding: 0.625rem; }
     }
   </style>
 </head>
@@ -523,37 +587,44 @@
             <span>⚠&#xA0; Disclaimer &amp; User Acknowledgement</span>
           </summary>
           <div class="disclaimer-body">
-            <p class="waiver-note">
-              The <strong>Drone Mission Hub</strong> is provided as a planning and decision-support tool for remotely piloted aircraft (RPAS) operations. It is intended to assist with pre-flight planning and site survey activities but does <strong>not</strong> replace official aeronautical information, regulatory publications, or operational approvals.
-            </p>
-            <p class="waiver-note">
-              Before every flight, pilots are responsible for obtaining and verifying current information from the appropriate official sources, including NAV CANADA, Transport Canada, and any other applicable authorities.
-            </p>
-            <p class="waiver-ack">By selecting <strong>I Acknowledge &amp; Continue</strong>, you acknowledge that:</p>
-            <ul class="waiver-list">
-              <li>You understand this site is an informational planning tool and is not an official aviation information service.</li>
-              <li>You are responsible for verifying all operational information using official and current sources before commencing a flight.</li>
-              <li>You are responsible for complying with the Canadian Aviation Regulations (CARs) and any other applicable federal, provincial, municipal, or local requirements.</li>
-              <li>You are responsible for conducting an appropriate pre-flight assessment and site survey for your planned operation.</li>
-              <li>You assume full responsibility for the safe and lawful conduct of your RPAS operation.</li>
-            </ul>
-            <p class="waiver-note">
-              Your acknowledgement is stored locally in your browser so that this introduction is not displayed each time you return. No personal information is collected as part of this acknowledgement.
-            </p>
-            <button class="waiver-accept">I Acknowledge &amp; Continue</button>
+            <div class="disclaimer-copy">
+              <p>The <strong>Drone SOP Mission Hub</strong> supports pre-flight planning and site surveys. Official aeronautical information, regulatory publications, and operational approvals must come from the appropriate authorities.</p>
+              <p>By selecting <strong>Acknowledge &amp; Continue</strong>, <strong>you</strong> accept full responsibility for flying safely and lawfully.</p>
+              <div>
+                <p><strong>Before each flight:</strong></p>
+                <ul>
+                  <li>Obtain and verify current operational information from NAV CANADA, Transport Canada, and other applicable official sources.</li>
+                  <li><strong>Microdrone (under 250 g).</strong> Assess the site and identify hazards before takeoff.</li>
+                  <li><strong>Basic, Advanced or Level 1 Complex (BVLOS).</strong> For drones weighing 250 g or more, complete a pre-flight assessment, confirm through a site survey that the operational volume is suitable, and use the checklist for your operation.</li>
+                  <li>Follow applicable Canadian Aviation Regulations (CARs) and all applicable federal, provincial, municipal or local requirements.</li>
+                </ul>
+              </div>
+              <p class="waiver-note">Your browser saves this acknowledgement so you can skip this step the next time you use Mission Hub tools and features. No personal information is collected as part of this acknowledgement.</p>
+            </div>
+            <button class="waiver-accept" type="button">Acknowledge &amp; Continue</button>
           </div>
         </details>
       </section>
 
-      <section class="start-flow" aria-label="Start flow guidance">
+      <section class="start-flow" aria-label="Start flow guidance" inert>
         <p class="sub">
-          Start by setting your current Pilot Location. Then use Tools for weather, NOTAM, and survey checks, Procedures for the right SOP checklist, Flight Log to record the mission, and Flight Summary to review and save your records.
+          Choose where you’ll operate the drone. Then use Tools for weather, NOTAM, and survey checks, Procedures for the right SOP checklist, Flight Log to record the mission, and Flight Summary to review and save your records.
         </p>
         <p id="profile-setup-nudge" class="profile-setup-nudge" hidden>Tip: open My Profile first to reuse pilot details and speed up repeat mission setup.</p>
         <div class="loc-init">
-          <button id="init-pilot-location" class="mini-btn" type="button">Set Pilot Location</button>
-          <span id="pilot-location-status" class="loc-status">No pilot location set yet.</span>
-          <span id="pilot-airspace-status" class="loc-airspace-status is-dim">Airspace status will appear after pilot location is set.</span>
+          <p id="pilot-location-help" class="loc-help">Use your current location when you’re at the site. It comes from this device and requires browser location permission. For a future flight or if location access is unavailable, enter the coordinates where you plan to operate.</p>
+          <div class="loc-choices" role="group" aria-label="Pilot location options" aria-describedby="pilot-location-help">
+            <button id="init-pilot-location" class="mini-btn" type="button">Use Current Location</button>
+            <button id="show-planned-location" class="mini-btn" type="button" aria-expanded="false" aria-controls="planned-location-form">Enter Planned Location</button>
+          </div>
+          <form id="planned-location-form" class="planned-location-form" hidden>
+            <label for="planned-location-coordinates">Planned pilot location (latitude, longitude)</label>
+            <input id="planned-location-coordinates" type="text" required spellcheck="false" autocapitalize="characters" autocomplete="off" aria-describedby="planned-location-formats">
+            <p id="planned-location-formats" class="loc-help">Use decimal degrees (DD), e.g. 43.608239, -79.547500, or degrees, minutes, and seconds (DMS), e.g. 43° 36′ 29.66″ N, 79° 32′ 51″ W.</p>
+            <button class="mini-btn" type="submit">Save Planned Location</button>
+          </form>
+          <span id="pilot-location-status" class="loc-status" role="status">No pilot location set yet.</span>
+          <span id="pilot-airspace-status" class="loc-airspace-status is-dim">Airspace status will appear after you set a location.</span>
         </div>
         <p id="profile-quick-summary" class="profile-quick-summary" hidden></p>
       </section>
@@ -2168,11 +2239,10 @@
     }
 
     function toDMS(deg, isLat) {
-      const abs = Math.abs(deg);
-      const d = Math.floor(abs);
-      const mFloat = (abs - d) * 60;
-      const m = Math.floor(mFloat);
-      const s = ((mFloat - m) * 60).toFixed(1);
+      const tenths = Math.round(Math.abs(deg) * 36000);
+      const d = Math.floor(tenths / 36000);
+      const m = Math.floor((tenths % 36000) / 600);
+      const s = ((tenths % 600) / 10).toFixed(1);
       const dir = isLat ? (deg >= 0 ? 'N' : 'S') : (deg >= 0 ? 'E' : 'W');
       return `${d}\u00B0${m}'${s}"${dir}`;
     }
@@ -2370,29 +2440,44 @@
         const zoneLabel = zoneClass ? `${zoneNameWithCode} (Class ${zoneClass})` : zoneNameWithCode;
         setAirspaceStatus(`Inside controlled airspace: ${zoneLabel}`, 'warn');
       } else {
-        setAirspaceStatus('No controlled airspace detected for current pilot location.', 'ok');
+        setAirspaceStatus('No controlled airspace detected at the selected pilot location.', 'ok');
       }
     }
 
-    function getStoredPilotCoordinates() {
-      const latRaw = localStorage.getItem('pilotLatitude');
-      const lonRaw = localStorage.getItem('pilotLongitude');
-      if (latRaw && lonRaw) {
-        const latNum = Number(latRaw);
-        const lonNum = Number(lonRaw);
-        if (Number.isFinite(latNum) && Number.isFinite(lonNum)) {
-          return { lat: latNum, lon: lonNum };
-        }
+    function parsePilotCoordinatePair(value) {
+      const decimal = value.trim().match(/^([+-]?(?:\d+(?:\.\d+)?|\.\d+))\s*,\s*([+-]?(?:\d+(?:\.\d+)?|\.\d+))$/);
+      if (decimal) {
+        const lat = Number(decimal[1]);
+        const lon = Number(decimal[2]);
+        return Math.abs(lat) <= 90 && Math.abs(lon) <= 180 ? { lat, lon } : null;
       }
 
-      const dd = localStorage.getItem('pilotLocationDD');
-      if (!dd) return null;
-      const parts = dd.split(',').map((part) => part.trim());
-      if (parts.length !== 2) return null;
-      const latNum = Number(parts[0]);
-      const lonNum = Number(parts[1]);
-      if (!Number.isFinite(latNum) || !Number.isFinite(lonNum)) return null;
-      return { lat: latNum, lon: lonNum };
+      const normalized = value.toUpperCase().replace(/[°º′’'″”"]/g, ' ').replace(/\s+/g, ' ').trim();
+      const dms = normalized.match(/^(\d{1,2}) (\d{1,2}) (\d{1,2}(?:\.\d+)?)\s*([NS])\s*,?\s*(\d{1,3}) (\d{1,2}) (\d{1,2}(?:\.\d+)?)\s*([EW])$/)
+        || normalized.match(/^(\d{2})(\d{2})(\d{2})([NS])\s*,?\s*(\d{3})(\d{2})(\d{2})([EW])$/);
+      if (!dms) return null;
+
+      function fromDMS(degrees, minutes, seconds, hemisphere, limit) {
+        const deg = Number(degrees);
+        const min = Number(minutes);
+        const sec = Number(seconds);
+        if (deg > limit || min >= 60 || sec >= 60 || (deg === limit && (min || sec))) return NaN;
+        const sign = hemisphere === 'S' || hemisphere === 'W' ? -1 : 1;
+        return sign * (deg + min / 60 + sec / 3600);
+      }
+
+      const lat = fromDMS(dms[1], dms[2], dms[3], dms[4], 90);
+      const lon = fromDMS(dms[5], dms[6], dms[7], dms[8], 180);
+      return Number.isFinite(lat) && Number.isFinite(lon) ? { lat, lon } : null;
+    }
+
+    function getStoredPilotCoordinates() {
+      const coords = parsePilotCoordinatePair(localStorage.getItem('pilotLocationDD') || '');
+      if (coords) return coords;
+
+      const latRaw = localStorage.getItem('pilotLatitude');
+      const lonRaw = localStorage.getItem('pilotLongitude');
+      return latRaw && lonRaw ? parsePilotCoordinatePair(latRaw + ',' + lonRaw) : null;
     }
 
     fetch('./data/canadian_airspace.geojson')
@@ -2414,7 +2499,7 @@
         if (coords) {
           checkAirspace(coords.lat, coords.lon);
         } else {
-          setAirspaceStatus('Airspace status will appear after pilot location is set.', 'dim');
+          setAirspaceStatus('Airspace status will appear after you set a location.', 'dim');
         }
       })
       .catch((err) => {
@@ -2447,24 +2532,29 @@
       localStorage.setItem('pilotLatitude', latShort);
       localStorage.setItem('pilotLongitude', lonShort);
       localStorage.setItem('pilotLocationSource', source);
-
-      return { latShort, lonShort };
     }
 
     function updateStatusFromStorage() {
       const status = document.getElementById('pilot-location-status');
       if (!status) return false;
-      const dd = localStorage.getItem('pilotLocationDD');
-      if (dd) {
-        status.textContent = `Pilot location ready: ${dd}`;
-        const coords = getStoredPilotCoordinates();
-        if (coords) {
-          checkAirspace(coords.lat, coords.lon);
-        }
-        return true;
+      const coords = getStoredPilotCoordinates();
+      if (!coords) {
+        status.textContent = 'No pilot location set yet.';
+        setAirspaceStatus('Airspace status will appear after you set a location.', 'dim');
+        return false;
       }
-      setAirspaceStatus('Airspace status will appear after pilot location is set.', 'dim');
-      return false;
+
+      const lat = coords.lat.toFixed(6);
+      const lon = coords.lon.toFixed(6);
+      const matchesSource = localStorage.getItem('pilotLatitude') === lat
+        && localStorage.getItem('pilotLongitude') === lon;
+      const source = matchesSource ? localStorage.getItem('pilotLocationSource') : null;
+      let label = 'Saved pilot location';
+      if (source === 'index-planned') label = 'Planned pilot location';
+      if (source === 'index-hub') label = 'Saved device location';
+      status.textContent = label + ' — ' + lat + ', ' + lon;
+      checkAirspace(coords.lat, coords.lon);
+      return true;
     }
 
     function updateHighlightState(hasPilotLocation) {
@@ -2578,6 +2668,7 @@
 
     function setTermsGateActive(active) {
       document.body.classList.toggle('terms-gate-active', active);
+      document.querySelector('.start-flow').inert = active;
     }
 
     function syncTermsGateState() {
@@ -2595,7 +2686,7 @@
         if (disclaimer) disclaimer.removeAttribute('open');
       } else {
         acceptBtn.classList.remove('is-complete');
-        acceptBtn.textContent = 'I Acknowledge & Continue';
+        acceptBtn.textContent = 'Acknowledge & Continue';
         acceptBtn.disabled = false;
         acceptBtn.removeAttribute('aria-disabled');
         if (disclaimer) disclaimer.setAttribute('open', '');
@@ -2644,6 +2735,9 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       const btn = document.getElementById('init-pilot-location');
+      const plannedLocationBtn = document.getElementById('show-planned-location');
+      const plannedLocationForm = document.getElementById('planned-location-form');
+      const plannedLocationInput = document.getElementById('planned-location-coordinates');
       const clearBtn = document.getElementById('clear-all-data');
       const fullResetBtn = document.getElementById('full-reset-data');
       const status = document.getElementById('pilot-location-status');
@@ -3053,29 +3147,61 @@
       updateHighlightState(hasPilotLocation);
       updateClearDataVisibility();
 
-      btn.addEventListener('click', () => {
-        if (!navigator.geolocation) {
-          status.textContent = 'Geolocation is not supported by this browser.';
+      let locationRequestId = 0;
+
+      function saveSelectedLocation(lat, lon, source) {
+        setPilotLocation(lat, lon, source);
+        updateHighlightState(updateStatusFromStorage());
+        updateClearDataVisibility();
+      }
+
+      plannedLocationBtn.addEventListener('click', () => {
+        const showForm = plannedLocationForm.hidden;
+        plannedLocationForm.hidden = !showForm;
+        plannedLocationBtn.setAttribute('aria-expanded', String(showForm));
+        if (showForm) plannedLocationInput.focus();
+      });
+
+      plannedLocationInput.addEventListener('input', () => {
+        plannedLocationInput.setCustomValidity('');
+      });
+
+      plannedLocationForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const coords = parsePilotCoordinatePair(plannedLocationInput.value);
+        if (!coords) {
+          plannedLocationInput.setCustomValidity('Enter a valid latitude and longitude in DD or DMS.');
+          plannedLocationInput.reportValidity();
           return;
         }
 
-        status.textContent = 'Getting location...';
+        locationRequestId += 1;
+        saveSelectedLocation(coords.lat, coords.lon, 'index-planned');
+        plannedLocationForm.hidden = true;
+        plannedLocationBtn.setAttribute('aria-expanded', 'false');
+        plannedLocationBtn.focus();
+      });
+
+      btn.addEventListener('click', () => {
+        if (!navigator.geolocation) {
+          status.textContent = 'Device location is unavailable in this browser. Enter a planned location instead.';
+          return;
+        }
+
+        const requestId = ++locationRequestId;
+        status.textContent = 'Getting this device’s location…';
         navigator.geolocation.getCurrentPosition(
           (position) => {
-            const saved = setPilotLocation(
-              position.coords.latitude,
-              position.coords.longitude,
-              'index-hub'
-            );
-            status.textContent = `Pilot location ready: ${saved.latShort}, ${saved.lonShort}`;
-            checkAirspace(position.coords.latitude, position.coords.longitude);
-            updateHighlightState(true);
-            updateClearDataVisibility();
+            if (requestId !== locationRequestId) return;
+            saveSelectedLocation(position.coords.latitude, position.coords.longitude, 'index-hub');
           },
-          () => {
-            status.textContent = 'Unable to fetch location. Check browser permissions and try again.';
+          (error) => {
+            if (requestId !== locationRequestId) return;
+            status.textContent = error.code === 1
+              ? 'Browser location permission was denied. Enter a planned location instead.'
+              : 'Could not get this device’s location. Enter a planned location or try again.';
           },
-          { enableHighAccuracy: true, timeout: 12000, maximumAge: 300000 }
+          { enableHighAccuracy: true, timeout: 12000, maximumAge: 0 }
         );
       });
 
