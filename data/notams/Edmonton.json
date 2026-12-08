@@ -1,20 +1,29 @@
 [
   {
+    "raw": "(R1164/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/AE/000/026/5347N11336W005\nA) CXXX B) 2612101730 C) 2612102100\nE) CMN6 EDMONTON/MORINVILLE (MIKE'S FIELD) \nOBST LGT U/S TOWER 534704N 1133558W (APRX 3.4NM S AD) 247FT AGL, \n2562FT AMSL.)",
+    "startValidity": "2026-12-08T18:16:34.041",
+    "endValidity": "2026-12-10T21:00:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.784444, -113.599444"
+    ]
+  },
+  {
+    "raw": "(C5973/26 NOTAMR C5931/26\nQ) CZEG/QOBCE/IV/M/AE/000/019/5424N11017W005\nA) CYOD B) 2612081613 C) 2612130100\nE) DRILLING RIG WITHIN RADIUS 300FT CENTRE 542346N 1102040W APRX \n1800FT BEYOND THR 13R AND 1.7NM SW RCL. 85FT AGL 1845FT AMSL. \nLGTD, NOT PAINTED.)",
+    "startValidity": "2026-12-08T16:13:00",
+    "endValidity": "2026-12-13T01:00:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "54.396111, -110.344444"
+    ]
+  },
+  {
     "raw": "(R1162/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/AE/000/013/5721N11138W005\nA) CYNR B) 2612081534 C) 2612130200\nE) OBST LGT U/S TOWER 572127N 1113816W (APRX 2.5NM ESE AD) 349FT \nAGL, 1286FT AMSL.)",
     "startValidity": "2026-12-08T15:34:00",
     "endValidity": "2026-12-13T02:00:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "57.357500, -111.637778"
-    ]
-  },
-  {
-    "raw": "(C5972/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/024/5319N11335W005\nA) CYEG B) 2612081600 C) 2612081800\nE) CRANE 531903N 1133431W APRX 5290FT BEYOND THR 02 AND 1940FT EAST \nRCL. 40FT AGL 2389FT AMSL. NOT LGTD, NOT PAINTED.)",
-    "startValidity": "2026-12-08T14:18:34.026",
-    "endValidity": "2026-12-08T18:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "53.317500, -113.575278"
     ]
   },
   {
@@ -51,15 +60,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "53.659167, -113.675000"
-    ]
-  },
-  {
-    "raw": "(C5931/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/019/5424N11017W005\nA) CYOD B) 2612042200 C) 2612090100\nE) DRILLING RIG WITHIN RADIUS 300FT CENTRE 542346N 1102040W APRX \n1800FT BEYOND THR 13R AND 1.7NM SW RCL. 85FT AGL 1845FT AMSL. \nLGTD, NOT PAINTED.)",
-    "startValidity": "2026-12-04T20:35:44.420",
-    "endValidity": "2026-12-09T01:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "54.396111, -110.344444"
     ]
   },
   {
@@ -549,21 +549,21 @@
     ]
   },
   {
-    "raw": "(U1791/26 NOTAMR U1273/26\nQ) CZWG/QOLAS/IV/M/AE/000/026/5129N10912W005\nA) CYKY B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 512851N 1091139W (APRX 2.1NM S AD) 351FT AGL, \n2575FT AMSL.)",
-    "startValidity": "2026-10-20T14:51:00",
-    "endValidity": "2027-01-18T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "51.480833, -109.194167"
-    ]
-  },
-  {
     "raw": "(R1000/26 NOTAMR R0695/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5623N11116W002\nA) CZEG B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 562310N 1111622W (APRX 11NM WSW ANZAC (LONG \nLAKE) (HELI) AD (CNZ2)) 415FT AGL, 2902FT AMSL.)",
     "startValidity": "2026-10-20T14:51:00",
     "endValidity": "2027-01-18T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "56.386111, -111.272778"
+    ]
+  },
+  {
+    "raw": "(U1791/26 NOTAMR U1273/26\nQ) CZWG/QOLAS/IV/M/AE/000/026/5129N10912W005\nA) CYKY B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 512851N 1091139W (APRX 2.1NM S AD) 351FT AGL, \n2575FT AMSL.)",
+    "startValidity": "2026-10-20T14:51:00",
+    "endValidity": "2027-01-18T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "51.480833, -109.194167"
     ]
   },
   {

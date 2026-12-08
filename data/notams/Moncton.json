@@ -18,21 +18,21 @@
     ]
   },
   {
-    "raw": "(V1637/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/002/4558N06652W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCG3 KESWICK/WEYMAN AIRPARK \nOBST LGT U/S TOWER 455732N 0665153W (APRX 4.7NM SSW AD) 80FT AGL, \n156FT AMSL.)",
-    "startValidity": "2026-12-04T15:55:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.958889, -66.864722"
-    ]
-  },
-  {
     "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
     "startValidity": "2026-12-04T15:55:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "46.541667, -67.675556"
+    ]
+  },
+  {
+    "raw": "(V1637/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/002/4558N06652W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCG3 KESWICK/WEYMAN AIRPARK \nOBST LGT U/S TOWER 455732N 0665153W (APRX 4.7NM SSW AD) 80FT AGL, \n156FT AMSL.)",
+    "startValidity": "2026-12-04T15:55:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.958889, -66.864722"
     ]
   },
   {
@@ -99,21 +99,21 @@
     ]
   },
   {
-    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
-    "startValidity": "2026-11-24T13:56:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.647222, -61.455000"
-    ]
-  },
-  {
     "raw": "(V1559/26 NOTAMR V1047/26\nQ) CZQM/QOLAS/IV/M/AE/000/005/4540N06125W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453935N 0612515W (APRX 2.2NM WNW AD) 391FT \nAGL, 426FT AMSL.)",
     "startValidity": "2026-11-24T13:56:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.659722, -61.420833"
+    ]
+  },
+  {
+    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
+    "startValidity": "2026-11-24T13:56:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.647222, -61.455000"
     ]
   },
   {
