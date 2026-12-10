@@ -15,7 +15,7 @@
     "matched_query": "rpas pilot",
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot, rpas; drone terms: drone, lidar, photogrammetry, rpas; job terms: job, pilot, survey; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "Remote Operations UAV Pilot",
@@ -51,7 +51,7 @@
     "matched_query": "drone pilot",
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot; drone terms: aerial, drone, photogrammetry; job terms: apply, hiring, pilot, survey; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "Solutions Engineer Drones & UAV (DJI Enterprise)",
@@ -87,7 +87,7 @@
     "matched_query": "remote pilot",
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot, rpas, uav; drone terms: drone, rpas, uav; job terms: hiring, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "Remote Operations UAV Pilot",
@@ -123,7 +123,7 @@
     "matched_query": "uav operator",
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot, rpas, uav; drone terms: drone, rpas, uav; job terms: hiring, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "Solutions Engineer Drones & UAV (DJI Enterprise)",
@@ -177,7 +177,7 @@
     "matched_query": "drone pilot",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, rpas, uav; drone terms: aerial, drone, rpas, uav; job terms: job, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "UAV Modeling & Simulation Engineer",
@@ -249,7 +249,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, rpas; drone terms: drone, lidar, rpas; job terms: operator, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "UAV Modeling & Simulation Engineer",
@@ -321,7 +321,7 @@
     "matched_query": "drone pilot",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, uav; drone terms: drone, lidar, uav; job terms: apply, career, job, pilot, survey; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "UAV Flight Controls Engineer (ArduPilot)",
@@ -537,7 +537,7 @@
     "matched_query": "remote pilot",
     "confidence": 0.95,
     "match_reason": "job-like URL; family terms: flight, operator, pilot, uas; drone terms: drone, uas; job terms: apply, career, hiring, operator, pilot; source=greenhouse; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   },
   {
     "title": "MQ-9B RPAS Aircraft Maintenance Engineer (Evergreen)",
@@ -555,6 +555,6 @@
     "matched_query": "rpas pilot",
     "confidence": 0.8,
     "match_reason": "family terms: flight, pilot, rpas; drone terms: rpas; job terms: career, job, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/09/2026"
+    "last_seen": "12/10/2026"
   }
 ]
