@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(K4346/26 NOTAMN\nQ) CZQM/QOBCE/IV/M/AE/000/002/4615N06306W005\nA) CXXX B) 2612121100 C) 2612132100\nD) DAILY 1100-2100\nE) CDV3 CHARLOTTETOWN (QUEEN ELIZABETH HOSPITAL) (HELI)\nMOBILE CRANE WITHIN RADIUS 65FT CENTRE 461522N 0630558W (APRX \n247FT NNW AD (CDV3)). 160FT AGL 180FT AMSL. LGTD, NOT PAINTED.)",
+    "startValidity": "2026-12-10T13:21:54.181",
+    "endValidity": "2026-12-13T21:00:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "46.256111, -63.099444"
+    ]
+  },
+  {
     "raw": "(V1666/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/E/000/009/4650N06047W002\nA) CZQM B) 2612091521 C) 2701091600\nE) OBST LGT U/S TOWER 464934N 0604707W (APRX 40NM NNE BADDECK \n(GUNEDEN) AD (CDW2)) 360FT AGL, 805FT AMSL.)",
     "startValidity": "2026-12-09T15:21:00",
     "endValidity": "2027-01-09T16:00:00",
@@ -18,21 +27,21 @@
     ]
   },
   {
-    "raw": "(V1637/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/002/4558N06652W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCG3 KESWICK/WEYMAN AIRPARK \nOBST LGT U/S TOWER 455732N 0665153W (APRX 4.7NM SSW AD) 80FT AGL, \n156FT AMSL.)",
-    "startValidity": "2026-12-04T15:55:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.958889, -66.864722"
-    ]
-  },
-  {
     "raw": "(V1636/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/004/4633N06741W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCH2 UPPER KENT \nOBST LGT U/S TOWER 463230N 0674032W (APRX 3.3NM SSE AD) 53FT AGL, \n316FT AMSL.)",
     "startValidity": "2026-12-04T15:55:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "46.541667, -67.675556"
+    ]
+  },
+  {
+    "raw": "(V1637/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/002/4558N06652W005\nA) CXXX B) 2612041555 C) 2703021700EST\nE) CCG3 KESWICK/WEYMAN AIRPARK \nOBST LGT U/S TOWER 455732N 0665153W (APRX 4.7NM SSW AD) 80FT AGL, \n156FT AMSL.)",
+    "startValidity": "2026-12-04T15:55:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.958889, -66.864722"
     ]
   },
   {
@@ -234,21 +243,21 @@
     ]
   },
   {
-    "raw": "(V1444/26 NOTAMR V0931/26\nQ) CZQM/QOLAS/IV/M/AE/000/001/4552N06632W005\nA) CYFC B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 455152N 0663213W (APRX 1620FT SSW AD) 33FT \nAGL, 94FT AMSL.)",
-    "startValidity": "2026-10-30T13:15:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.864444, -66.536944"
-    ]
-  },
-  {
     "raw": "(V1445/26 NOTAMR V0930/26\nQ) CZQM/QOLAS/IV/M/AE/000/003/4618N06307W005\nA) CYYG B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 461752N 0630711W (APRX 2861FT NNE AD) 39FT \nAGL, 206FT AMSL.)",
     "startValidity": "2026-10-30T13:15:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "46.297778, -63.119722"
+    ]
+  },
+  {
+    "raw": "(V1444/26 NOTAMR V0931/26\nQ) CZQM/QOLAS/IV/M/AE/000/001/4552N06632W005\nA) CYFC B) 2610301315 C) 2701292359EST\nE) OBST LGT U/S ANTENNA 455152N 0663213W (APRX 1620FT SSW AD) 33FT \nAGL, 94FT AMSL.)",
+    "startValidity": "2026-10-30T13:15:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.864444, -66.536944"
     ]
   },
   {
