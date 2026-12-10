@@ -1,5 +1,23 @@
 [
   {
+    "raw": "(R1172/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/025/5555N11949W002\nA) CZEG B) 2612101949 C) 2703092359\nE) OBST LGT U/S TOWER 555447N 1194855W (APRX 16NM NE DAWSON CREEK AD \n(CYDQ)) 350FT AGL, 2500FT AMSL.)",
+    "startValidity": "2026-12-10T19:49:00",
+    "endValidity": "2027-03-09T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "55.913056, -119.815278"
+    ]
+  },
+  {
+    "raw": "(R1171/26 NOTAMR R1135/26\nQ) CZEG/QOLAS/IV/M/E/000/013/5700N11129W002\nA) CZEG B) 2612101608 C) 2701142000\nE) OBST LGT U/S SMOKE STACK 570011N 1112837W (APRX 13NM S FORT \nMACKAY/ALBIAN AD (CAL4)) 450FT AGL, 1232FT AMSL.)",
+    "startValidity": "2026-12-10T16:08:00",
+    "endValidity": "2027-01-14T20:00:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "57.003056, -111.476944"
+    ]
+  },
+  {
     "raw": "(I6899/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/024/5409N11351W005\nA) CXXX B) 2612101520 C) 2612242359\nE) CAA3 WESTLOCK (HEALTHCARE CENTRE) (HELI)\nDRILL RIG WITHIN RADIUS 230FT CENTRE 540851N 1135114W (APRX 386FT \nNNE AD (CAA3)). 120FT AGL 2335FT AMSL. LGTD.)",
     "startValidity": "2026-12-10T15:20:00",
     "endValidity": "2026-12-24T23:59:00",
@@ -15,15 +33,6 @@
     "q_code": "QOBTT",
     "coordinates_dd": [
       "51.116667, -114.016667"
-    ]
-  },
-  {
-    "raw": "(I6892/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/025/5001N11044W005\nA) CYXH B) 2612101600 C) 2612101800\nE) CRANE 500040N 1104347W APRX 1020FT BFR THR 03 AND 470FT SE \nEXTENDED RCL. 101FT AGL 2450FT AMSL.)",
-    "startValidity": "2026-12-09T22:00:16.847",
-    "endValidity": "2026-12-10T18:00:00",
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "50.011111, -110.729722"
     ]
   },
   {
@@ -159,15 +168,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "61.287500, -138.839722"
-    ]
-  },
-  {
-    "raw": "(R1135/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/013/5700N11129W002\nA) CZEG B) 2611282314 C) 2612182359\nE) OBST LGT U/S SMOKE STACK 570011N 1112837W (APRX 13NM S FORT \nMACKAY/ALBIAN AD (CAL4)) 450FT AGL, 1232FT AMSL.)",
-    "startValidity": "2026-11-28T23:14:00",
-    "endValidity": "2026-12-18T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "57.003056, -111.476944"
     ]
   },
   {

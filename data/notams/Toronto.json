@@ -1,5 +1,23 @@
 [
   {
+    "raw": "(D5581/26 NOTAMN\nQ) CZYZ/QOBCE/IV/M/AE/000/012/4301N08109W005\nA) CYXU B) 2612121130 C) 2612122330\nE) CRANE 430123N 0810914W APRX 2530FT BEYOND THR 33 AND 3400FT SW \nRCL. 200FT AGL 1116FT AMSL. NOT LGTD, NOT PAINTED.)",
+    "startValidity": "2026-12-10T18:29:59.535",
+    "endValidity": "2026-12-12T23:30:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "43.023056, -81.153889"
+    ]
+  },
+  {
+    "raw": "(U2087/26 NOTAMR U1909/26\nQ) CZYZ/QOLAS/IV/M/AE/000/008/4406N07705W005\nA) CXXX B) 2612101828 C) 2612111914EST\nE) CPU6 TYENDINAGA (MOHAWK) \nOBST LGT U/S TOWER 440617N 0770515W (APRX 4.9NM S AD) 310FT AGL, \n712FT AMSL.)",
+    "startValidity": "2026-12-10T18:28:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "44.104722, -77.087500"
+    ]
+  },
+  {
     "raw": "(U2084/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/E/000/011/4541N07706W002\nA) CZYZ B) 2612101508 C) 2703102100\nE) OBST LGT U/S TOWER 454053N 0770547W (APRX 8NM S PEMBROKE \n(REGIONAL HOSPITAL) (HELI) AD (CNG5)) 562FT AGL, 1097FT AMSL.)",
     "startValidity": "2026-12-10T15:08:00",
     "endValidity": "2027-03-10T21:00:00",
@@ -360,21 +378,21 @@
     ]
   },
   {
-    "raw": "(U2016/26 NOTAMR U1652/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4828N08127W002\nA) CZYZ B) 2611272349 C) 2701312359EST\nE) OBST LGT U/S TOWER 482756N 0812653W (APRX 6NM W TIMMINS (TIMMINS \nAND  DISTRICT HOSP) (HELI) AD (CTM6)) 355FT AGL, 1331FT AMSL.)",
-    "startValidity": "2026-11-27T23:49:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "48.465556, -81.448056"
-    ]
-  },
-  {
     "raw": "(U2015/26 NOTAMR U1653/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4358N07913W005\nA) CXXX B) 2611272349 C) 2701312359EST\nE) CNU8 TORONTO/MARKHAM \nOBST LGT U/S TOWER 435745N 0791253W (APRX 2.6NM ENE AD) 122FT \nAGL, 983FT AMSL.)",
     "startValidity": "2026-11-27T23:49:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "43.962500, -79.214722"
+    ]
+  },
+  {
+    "raw": "(U2016/26 NOTAMR U1652/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4828N08127W002\nA) CZYZ B) 2611272349 C) 2701312359EST\nE) OBST LGT U/S TOWER 482756N 0812653W (APRX 6NM W TIMMINS (TIMMINS \nAND  DISTRICT HOSP) (HELI) AD (CTM6)) 355FT AGL, 1331FT AMSL.)",
+    "startValidity": "2026-11-27T23:49:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "48.465556, -81.448056"
     ]
   },
   {
@@ -744,15 +762,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.419444, -75.704722"
-    ]
-  },
-  {
-    "raw": "(U1909/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/008/4406N07705W005\nA) CXXX B) 2611101939 C) 2612101914EST\nE) CPU6 TYENDINAGA (MOHAWK) \nOBST LGT U/S TOWER 440617N 0770515W (APRX 4.9NM S AD) 310FT AGL, \n712FT AMSL.)",
-    "startValidity": "2026-11-10T19:39:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "44.104722, -77.087500"
     ]
   },
   {
@@ -1458,21 +1467,21 @@
     ]
   },
   {
-    "raw": "(U1690/26 NOTAMR U1190/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4259N07943W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CAF2 CAYUGA EAST \nOBST LGT U/S TOWER 425841N 0794259W (APRX 3.3NM E AD) 295FT AGL, \n906FT AMSL.)",
-    "startValidity": "2026-10-02T17:18:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "42.978056, -79.716389"
-    ]
-  },
-  {
     "raw": "(U1689/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4537N08023W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CPB6 POINTE AU BARIL STATION (WATER)\nOBST LGT U/S TOWER 453655N 0802315W (APRX 4.5NM N AD) 361FT AGL, \n1017FT AMSL.)",
     "startValidity": "2026-10-02T17:18:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.615278, -80.387500"
+    ]
+  },
+  {
+    "raw": "(U1690/26 NOTAMR U1190/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4259N07943W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CAF2 CAYUGA EAST \nOBST LGT U/S TOWER 425841N 0794259W (APRX 3.3NM E AD) 295FT AGL, \n906FT AMSL.)",
+    "startValidity": "2026-10-02T17:18:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "42.978056, -79.716389"
     ]
   },
   {
@@ -1527,15 +1536,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "43.985000, -78.295833"
-    ]
-  },
-  {
-    "raw": "(U1639/26 NOTAMR U1301/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4501N07645W002\nA) CZYZ B) 2609241719 C) 2612231800EST\nE) OBST LGT U/S TOWER 450127N 0764445W (APRX 10NM ENE PLEVNA/TOMVALE \nAD (CNA9)) 310FT AGL, 1320FT AMSL.)",
-    "startValidity": "2026-09-24T17:19:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.024167, -76.745833"
     ]
   },
   {
@@ -1629,21 +1629,21 @@
     ]
   },
   {
-    "raw": "(P3102/26 NOTAMR P2044/26\nQ) CZYZ/QOBCE/IV/M/AE/000/008/4327N07946W005\nA) CXXX B) 2609141447 C) 2612142000EST\nE) CTM9 OAKVILLE (TRAFALGAR MEM HOSP) (HELI)\nCRANE 432658N 0794605W \n(APRX 1200FT WNW OAKVILLE (TRAFALGAR MEM HOSP) (HELI) (CTM9)). \n222FT AGL 747FT AMSL. LGTD.)",
-    "startValidity": "2026-09-14T14:47:00",
-    "endValidity": null,
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "43.449444, -79.768056"
-    ]
-  },
-  {
     "raw": "(P3103/26 NOTAMR P2043/26\nQ) CZYZ/QOBCE/IV/M/AE/000/008/4327N07946W005\nA) CXXX B) 2609141447 C) 2612142000EST\nE) CTM9 OAKVILLE (TRAFALGAR MEM HOSP) (HELI)\nCRANE 432655N 0794607W \n(APRX 1200FT W OAKVILLE (TRAFALGAR MEM HOSP) (HELI) (CTM9)\n182FT AGL 707FT AMSL. LGTD.)",
     "startValidity": "2026-09-14T14:47:00",
     "endValidity": null,
     "q_code": "QOBCE",
     "coordinates_dd": [
       "43.448611, -79.768611"
+    ]
+  },
+  {
+    "raw": "(P3102/26 NOTAMR P2044/26\nQ) CZYZ/QOBCE/IV/M/AE/000/008/4327N07946W005\nA) CXXX B) 2609141447 C) 2612142000EST\nE) CTM9 OAKVILLE (TRAFALGAR MEM HOSP) (HELI)\nCRANE 432658N 0794605W \n(APRX 1200FT WNW OAKVILLE (TRAFALGAR MEM HOSP) (HELI) (CTM9)). \n222FT AGL 747FT AMSL. LGTD.)",
+    "startValidity": "2026-09-14T14:47:00",
+    "endValidity": null,
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "43.449444, -79.768056"
     ]
   },
   {
