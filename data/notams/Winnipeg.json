@@ -162,21 +162,21 @@
     ]
   },
   {
-    "raw": "(U1992/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/014/5048N09929W005\nA) CXXX B) 2611252001 C) 2702251945\nE) CJR8 MCCREARY \nOBST LGT U/S TOWER 504741N 0992904W (APRX 1.88NM N AD) 338FT AGL, \n1315FT AMSL.)",
-    "startValidity": "2026-11-25T20:01:00",
-    "endValidity": "2027-02-25T19:45:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.794722, -99.484444"
-    ]
-  },
-  {
     "raw": "(U1991/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/022/5031N10102W002\nA) CZWG B) 2611252001 C) 2702251945\nE) OBST LGT U/S TOWER 503118N 1010214W (APRX 17NM W SHOAL LAKE AD \n(CKL5)) 377FT AGL, 2170FT AMSL.)",
     "startValidity": "2026-11-25T20:01:00",
     "endValidity": "2027-02-25T19:45:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "50.521667, -101.037222"
+    ]
+  },
+  {
+    "raw": "(U1992/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/014/5048N09929W005\nA) CXXX B) 2611252001 C) 2702251945\nE) CJR8 MCCREARY \nOBST LGT U/S TOWER 504741N 0992904W (APRX 1.88NM N AD) 338FT AGL, \n1315FT AMSL.)",
+    "startValidity": "2026-11-25T20:01:00",
+    "endValidity": "2027-02-25T19:45:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.794722, -99.484444"
     ]
   },
   {
