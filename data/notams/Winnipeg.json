@@ -1,5 +1,32 @@
 [
   {
+    "raw": "(J8807/26 NOTAMN\nQ) CZWG/QOBCE/IV/M/AE/000/007/4822N08919W005\nA) CYQT B) 2612141730 C) 2612172230\nD) DEC 14 1730-2230, DEC 15-17 1300-2230\nE) DRILL RIG 482205N 0891903W APRX 240FT BFR THR 30 AND 520FT NE \nEXTENDED RCL. 33FT AGL 670FT AMSL.)",
+    "startValidity": "2026-12-14T17:14:00.170",
+    "endValidity": "2026-12-17T22:30:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "48.368056, -89.317500"
+    ]
+  },
+  {
+    "raw": "(J8806/26 NOTAMN\nQ) CZWG/QOBCE/IV/M/AE/000/007/4823N08919W005\nA) CYQT B) 2612141730 C) 2612172230\nD) DEC 14 1730-2230, DEC 15-17 1300-2230\nE) DRILL RIG 482235N 0891851W APRX 2060FT BEYOND THR 25 AND 570FT \nNORTH RCL. 33FT AGL 667FT AMSL.)",
+    "startValidity": "2026-12-14T17:09:31.912",
+    "endValidity": "2026-12-17T22:30:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "48.376389, -89.314167"
+    ]
+  },
+  {
+    "raw": "(J8805/26 NOTAMN\nQ) CZWG/QOBCE/IV/M/AE/000/007/4822N08920W005\nA) CYQT B) 2612141730 C) 2612172230\nD) DEC 14 1730-2230, DEC 15-17 1300-2230\nE) DRILL RIG 482228N 0891959W APRX 1090FT BEYOND THR 12 AND 530FT NE \nRCL. 33FT AGL 680FT AMSL.)",
+    "startValidity": "2026-12-14T17:06:47.131",
+    "endValidity": "2026-12-17T22:30:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "48.374444, -89.333056"
+    ]
+  },
+  {
     "raw": "(U2095/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/021/5331N10653W005\nA) CXXX B) 2612132201 C) 2703121800\nE) CKH3 DEBDEN \nOBST LGT U/S TOWER 533113N 1065306W (APRX 4267FT S AD) 293FT AGL, \n2009FT AMSL.)",
     "startValidity": "2026-12-13T22:01:00",
     "endValidity": "2027-03-12T18:00:00",
@@ -414,21 +441,21 @@
     ]
   },
   {
-    "raw": "(U1829/26 NOTAMR U1315/26\nQ) CZWG/QOLAS/IV/M/E/000/017/4948N09403W002\nA) CZWG B) 2610261723 C) 2701252359EST\nE) OBST LGT U/S TOWER 494739N 0940241W (APRX 12NM E KENORA AD \n(CYQK)) 290FT AGL, 1698FT AMSL.)",
-    "startValidity": "2026-10-26T17:23:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "49.794167, -94.044722"
-    ]
-  },
-  {
     "raw": "(U1828/26 NOTAMR U1314/26\nQ) CZWG/QOLAS/IV/M/E/000/018/5008N09315W002\nA) CZWG B) 2610261723 C) 2701251800EST\nE) OBST LGT U/S TOWER 500759N 0931432W (APRX 16NM NNE VERMILION BAY \n(WATER) AD (CKH6)) 351FT AGL, 1792FT AMSL.)",
     "startValidity": "2026-10-26T17:23:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "50.133056, -93.242222"
+    ]
+  },
+  {
+    "raw": "(U1829/26 NOTAMR U1315/26\nQ) CZWG/QOLAS/IV/M/E/000/017/4948N09403W002\nA) CZWG B) 2610261723 C) 2701252359EST\nE) OBST LGT U/S TOWER 494739N 0940241W (APRX 12NM E KENORA AD \n(CYQK)) 290FT AGL, 1698FT AMSL.)",
+    "startValidity": "2026-10-26T17:23:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "49.794167, -94.044722"
     ]
   },
   {
@@ -504,21 +531,21 @@
     ]
   },
   {
-    "raw": "(U1788/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/011/5011N09657W005\nA) CXXX B) 2610191652 C) 2701191640\nE) CKL2 SELKIRK \nOBST LGT U/S TOWER 501124N 0965729W (APRX 3.5NM WNW AD) 351FT \nAGL, 1099FT AMSL.)",
-    "startValidity": "2026-10-19T16:52:00",
-    "endValidity": "2027-01-19T16:40:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.190000, -96.958056"
-    ]
-  },
-  {
     "raw": "(U1787/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/012/4959N09719W002\nA) CZWG B) 2610191652 C) 2701191640\nE) OBST LGT U/S TOWER 495910N 0971911W (APRX 6NM NW WINNIPEG/JAMES \nARMSTRONG RICHARDSON INTL AD (CYWG)) 352FT AGL, 1139FT AMSL.)",
     "startValidity": "2026-10-19T16:52:00",
     "endValidity": "2027-01-19T16:40:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "49.986111, -97.319722"
+    ]
+  },
+  {
+    "raw": "(U1788/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/011/5011N09657W005\nA) CXXX B) 2610191652 C) 2701191640\nE) CKL2 SELKIRK \nOBST LGT U/S TOWER 501124N 0965729W (APRX 3.5NM WNW AD) 351FT \nAGL, 1099FT AMSL.)",
+    "startValidity": "2026-10-19T16:52:00",
+    "endValidity": "2027-01-19T16:40:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.190000, -96.958056"
     ]
   },
   {
@@ -558,15 +585,6 @@
     ]
   },
   {
-    "raw": "(U1754/26 NOTAMR U1747/26\nQ) CZWG/QOLAS/IV/M/AE/000/015/5126N09015W005\nA) CYPL B) 2610131317 C) 2701101400EST\nE) OBST LGT U/S TOWER 512531N 0901500W (APRX 1.87NM SW AD) 104FT \nAGL, 1410FT AMSL.)",
-    "startValidity": "2026-10-13T13:17:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "51.425278, -90.250000"
-    ]
-  },
-  {
     "raw": "(U1753/26 NOTAMR U1746/26\nQ) CZWG/QOLAS/IV/M/AE/000/012/5258N09118W005\nA) CZRJ B) 2610131317 C) 2701101400EST\nE) OBST LGT U/S MULTIPLE TOWERS WITHIN 464FT RADIUS CENTRED ON \n525733N 0911814W (APRX 5992FT NNE AD (CZRJ)). 113FT AGL 1119FT \nAMSL.)",
     "startValidity": "2026-10-13T13:17:00",
     "endValidity": null,
@@ -582,6 +600,15 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "52.467222, -92.960833"
+    ]
+  },
+  {
+    "raw": "(U1754/26 NOTAMR U1747/26\nQ) CZWG/QOLAS/IV/M/AE/000/015/5126N09015W005\nA) CYPL B) 2610131317 C) 2701101400EST\nE) OBST LGT U/S TOWER 512531N 0901500W (APRX 1.87NM SW AD) 104FT \nAGL, 1410FT AMSL.)",
+    "startValidity": "2026-10-13T13:17:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "51.425278, -90.250000"
     ]
   },
   {
@@ -744,15 +771,6 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "50.600000, -104.600000"
-    ]
-  },
-  {
-    "raw": "(U1594/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/027/5334N10844W002\nA) CZWG B) 2609160516 C) 2612141800\nE) OBST LGT U/S TOWER 533428N 1084352W (APRX 18NM WNW GLASLYN AD \n(CJE5)) 458FT AGL, 2683FT AMSL.)",
-    "startValidity": "2026-09-16T05:16:00",
-    "endValidity": "2026-12-14T18:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.574444, -108.731111"
     ]
   },
   {
