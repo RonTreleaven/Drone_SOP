@@ -1,5 +1,23 @@
 [
   {
+    "raw": "(C6088/26 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/008/6228N11427W005\nA) CYZF B) 2612181400 C) 2612182359\nE) DRILL RIG 622802N 1142645W APRX 1820FT BEYOND THR 10 AND 710FT \nSOUTH RCL. 26FT AGL 711FT AMSL. NOT LGTD, NOT PAINTED.)",
+    "startValidity": "2026-12-17T17:01:47.350",
+    "endValidity": "2026-12-18T23:59:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "62.467222, -114.445833"
+    ]
+  },
+  {
+    "raw": "(R1223/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/031/5306N11359W002\nA) CZEG B) 2612171607 C) 2703172359\nE) OBST LGT U/S TOWER 530622N 1135924W (APRX 8NM WSW CALMAR/WIZARD \nLAKE AD (CWL3)) 305FT AGL, 3018FT AMSL.)",
+    "startValidity": "2026-12-17T16:07:00",
+    "endValidity": "2027-03-17T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.106111, -113.990000"
+    ]
+  },
+  {
     "raw": "(R1221/26 NOTAMR R0904/26\nQ) CZEG/QOLAS/IV/M/AE/000/038/4905N11202W005\nA) CXXX B) 2612170854 C) 2703172100\nE) CEW5 MILK RIVER \nOBST LGT U/S TOWER 490434N 1120140W (APRX 3.5NM SSE AD) 240FT \nAGL, 3790FT AMSL.)",
     "startValidity": "2026-12-17T08:54:00",
     "endValidity": "2027-03-17T21:00:00",
@@ -180,21 +198,21 @@
     ]
   },
   {
-    "raw": "(R1180/26 NOTAMR R0881/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5335N11425W002\nA) CZEG B) 2612111351 C) 2703112359\nE) OBST LGT U/S TOWER 533503N 1142516W (APRX 13NM W STONY PLAIN \n(STONY FIELD) AD (CSP3)) 404FT AGL, 2926FT AMSL.)",
-    "startValidity": "2026-12-11T13:51:00",
-    "endValidity": "2027-03-11T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.584167, -114.421111"
-    ]
-  },
-  {
     "raw": "(R1181/26 NOTAMR R0880/26\nQ) CZEG/QOLAS/IV/M/E/000/024/5512N11226W002\nA) CZEG B) 2612111351 C) 2703112359\nE) OBST LGT U/S TOWER 551153N 1122551W (APRX 29NM E CALLING LAKE AD \n(CFK4)) 400FT AGL, 2367FT AMSL.)",
     "startValidity": "2026-12-11T13:51:00",
     "endValidity": "2027-03-11T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "55.198056, -112.430833"
+    ]
+  },
+  {
+    "raw": "(R1180/26 NOTAMR R0881/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5335N11425W002\nA) CZEG B) 2612111351 C) 2703112359\nE) OBST LGT U/S TOWER 533503N 1142516W (APRX 13NM W STONY PLAIN \n(STONY FIELD) AD (CSP3)) 404FT AGL, 2926FT AMSL.)",
+    "startValidity": "2026-12-11T13:51:00",
+    "endValidity": "2027-03-11T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.584167, -114.421111"
     ]
   },
   {
@@ -285,15 +303,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "53.673056, -113.843333"
-    ]
-  },
-  {
-    "raw": "(U2039/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/023/5305N10918W005\nA) CXXX B) 2612032325 C) 2703031900EST\nE) CJH3 MAIDSTONE \nOBST LGT U/S GRAIN ELEVATOR 530453N 1091803W (APRX 1.42NM SE AD)\n280FT AGL, 2223FT AMSL)",
-    "startValidity": "2026-12-03T23:25:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.081389, -109.300833"
     ]
   },
   {
@@ -1014,15 +1023,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "52.185556, -113.180833"
-    ]
-  },
-  {
-    "raw": "(R0902/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/E/000/024/5414N11145W002\nA) CZEG B) 2609181830 C) 2612172000\nE) OBST LGT U/S TOWER 541413N 1114456W (APRX 20NM NW ST. PAUL AD \n(CEW3)) 349FT AGL, 2389FT AMSL.)",
-    "startValidity": "2026-09-18T18:30:00",
-    "endValidity": "2026-12-17T20:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "54.236944, -111.748889"
     ]
   },
   {
