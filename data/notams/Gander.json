@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(V1739/26 NOTAMR V1252/26\nQ) CZQX/QOLAS/IV/M/E/000/016/4849N05643W002\nA) CZQX B) 2612211506 C) 2703222359EST\nE) OBST LGT U/S TOWER 484912N 0564315W (APRX 35NM SSE DEER LAKE AD \n(CYDF)) 413FT AGL, 1528FT AMSL.)",
+    "startValidity": "2026-12-21T15:06:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "48.820000, -56.720833"
+    ]
+  },
+  {
     "raw": "(V1528/26 NOTAMR V1019/26\nQ) CZQX/QOLAS/IV/M/E/000/011/4730N05343W002\nA) CZQX B) 2611171315 C) 2702151400EST\nE) OBST LGT U/S TOWER 473028N 0534329W (APRX 22NM WSW HARBOUR GRACE \nAD (CHG2)) 300FT AGL, 1100FT AMSL.)",
     "startValidity": "2026-11-17T13:15:00",
     "endValidity": null,
@@ -33,15 +42,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "48.950278, -54.559167"
-    ]
-  },
-  {
-    "raw": "(V1252/26 NOTAMR V0778/26\nQ) CZQX/QOLAS/IV/M/E/000/016/4849N05643W002\nA) CZQX B) 2609281240 C) 2612282359EST\nE) OBST LGT U/S TOWER 484912N 0564315W (APRX 35NM SSE DEER LAKE AD \n(CYDF)) 413FT AGL, 1528FT AMSL.)",
-    "startValidity": "2026-09-28T12:40:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "48.820000, -56.720833"
     ]
   }
 ]

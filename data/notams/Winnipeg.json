@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(U2130/26 NOTAMR U1680/26\nQ) CZWG/QOLAS/IV/M/E/000/022/5247N10515W002\nA) CZWG B) 2612211432 C) 2702241800\nE) OBST LGT U/S TOWER 524650N 1051437W (APRX 15NM SE BIRCH HILLS AD \n(CJD3)) 350FT AGL, 2185FT AMSL.)",
+    "startValidity": "2026-12-21T14:32:00",
+    "endValidity": "2027-02-24T18:00:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "52.780556, -105.243611"
+    ]
+  },
+  {
     "raw": "(U2128/26 NOTAMR U1772/26\nQ) CZWG/QOLAS/IV/M/AE/000/024/4940N10351W005\nA) CXXX B) 2612202139 C) 2703191800\nE) CJE3 WEYBURN \nOBST LGT U/S TOWER 493957N 1035120W (APRX 2.9NM SW AD) 466FT AGL, \n2366FT AMSL.)",
     "startValidity": "2026-12-20T21:39:00",
     "endValidity": "2027-03-19T18:00:00",
@@ -24,15 +33,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "49.738056, -96.683611"
-    ]
-  },
-  {
-    "raw": "(U2121/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/012/5106N10004W005\nA) CYDN B) 2612181836 C) 2703192359\nE) OBST LGT U/S TOWER 510551N 1000339W (APRX 2230FT SW AD) 124FT \nAGL, 1122FT AMSL.)",
-    "startValidity": "2026-12-18T18:36:00",
-    "endValidity": "2027-03-19T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "51.097500, -100.060833"
     ]
   },
   {
@@ -459,21 +459,21 @@
     ]
   },
   {
-    "raw": "(U1828/26 NOTAMR U1314/26\nQ) CZWG/QOLAS/IV/M/E/000/018/5008N09315W002\nA) CZWG B) 2610261723 C) 2701251800EST\nE) OBST LGT U/S TOWER 500759N 0931432W (APRX 16NM NNE VERMILION BAY \n(WATER) AD (CKH6)) 351FT AGL, 1792FT AMSL.)",
-    "startValidity": "2026-10-26T17:23:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.133056, -93.242222"
-    ]
-  },
-  {
     "raw": "(U1829/26 NOTAMR U1315/26\nQ) CZWG/QOLAS/IV/M/E/000/017/4948N09403W002\nA) CZWG B) 2610261723 C) 2701252359EST\nE) OBST LGT U/S TOWER 494739N 0940241W (APRX 12NM E KENORA AD \n(CYQK)) 290FT AGL, 1698FT AMSL.)",
     "startValidity": "2026-10-26T17:23:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "49.794167, -94.044722"
+    ]
+  },
+  {
+    "raw": "(U1828/26 NOTAMR U1314/26\nQ) CZWG/QOLAS/IV/M/E/000/018/5008N09315W002\nA) CZWG B) 2610261723 C) 2701251800EST\nE) OBST LGT U/S TOWER 500759N 0931432W (APRX 16NM NNE VERMILION BAY \n(WATER) AD (CKH6)) 351FT AGL, 1792FT AMSL.)",
+    "startValidity": "2026-10-26T17:23:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.133056, -93.242222"
     ]
   },
   {
@@ -603,21 +603,21 @@
     ]
   },
   {
-    "raw": "(U1753/26 NOTAMR U1746/26\nQ) CZWG/QOLAS/IV/M/AE/000/012/5258N09118W005\nA) CZRJ B) 2610131317 C) 2701101400EST\nE) OBST LGT U/S MULTIPLE TOWERS WITHIN 464FT RADIUS CENTRED ON \n525733N 0911814W (APRX 5992FT NNE AD (CZRJ)). 113FT AGL 1119FT \nAMSL.)",
-    "startValidity": "2026-10-13T13:17:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "52.959167, -91.303889"
-    ]
-  },
-  {
     "raw": "(J7109/26 NOTAMR J7092/26\nQ) CZWG/QOBCE/IV/M/AE/000/013/5228N09258W005\nA) CXXX B) 2610131317 C) 2701101400EST\nE) CKQ3 NORTH SPIRIT LAKE \nTOWER 522802N 0925739W APRX 5260FT BFR THR 31 AND 5000FT SW \nEXTENDED RCL. 117FT AGL 1230FT AMSL. NOT LGTD, NOT PAINTED.)",
     "startValidity": "2026-10-13T13:17:00",
     "endValidity": null,
     "q_code": "QOBCE",
     "coordinates_dd": [
       "52.467222, -92.960833"
+    ]
+  },
+  {
+    "raw": "(U1753/26 NOTAMR U1746/26\nQ) CZWG/QOLAS/IV/M/AE/000/012/5258N09118W005\nA) CZRJ B) 2610131317 C) 2701101400EST\nE) OBST LGT U/S MULTIPLE TOWERS WITHIN 464FT RADIUS CENTRED ON \n525733N 0911814W (APRX 5992FT NNE AD (CZRJ)). 113FT AGL 1119FT \nAMSL.)",
+    "startValidity": "2026-10-13T13:17:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "52.959167, -91.303889"
     ]
   },
   {
@@ -708,15 +708,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "49.828611, -101.757222"
-    ]
-  },
-  {
-    "raw": "(U1680/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/022/5247N10515W002\nA) CZWG B) 2610010209 C) 2612291800\nE) OBST LGT U/S TOWER 524650N 1051437W (APRX 15NM SE BIRCH HILLS AD \n(CJD3)) 350FT AGL, 2185FT AMSL.)",
-    "startValidity": "2026-10-01T02:09:00",
-    "endValidity": "2026-12-29T18:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "52.780556, -105.243611"
     ]
   },
   {
