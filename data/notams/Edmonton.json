@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(R1242/26 NOTAMR R0921/26\nQ) CZEG/QOLAS/IV/M/AE/000/999/5825N13002W005\nA) CYDL B) 2612231621 C) 2703231700EST\nE) ALL HBN U/S)",
+    "startValidity": "2026-12-23T16:21:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "58.416667, -130.033333"
+    ]
+  },
+  {
     "raw": "(R1241/26 NOTAMR R0963/26\nQ) CZEG/QOLAS/IV/M/E/000/013/5703N11137W002\nA) CZEG B) 2612231557 C) 2703232359\nE) OBST LGT U/S SMOKE STACK 570251N 1113706W (APRX 12NM SSW FORT \nMACKAY/ALBIAN AD (CAL4)) 286FT AGL, 1293FT AMSL.)",
     "startValidity": "2026-12-23T15:57:00",
     "endValidity": "2027-03-23T23:59:00",
@@ -906,15 +915,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "55.669167, -121.580000"
-    ]
-  },
-  {
-    "raw": "(R0921/26 NOTAMR R0609/26\nQ) CZEG/QOLAS/IV/M/AE/000/999/5825N13002W005\nA) CYDL B) 2609231823 C) 2612231700EST\nE) ALL HBN U/S)",
-    "startValidity": "2026-09-23T18:23:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "58.416667, -130.033333"
     ]
   },
   {
