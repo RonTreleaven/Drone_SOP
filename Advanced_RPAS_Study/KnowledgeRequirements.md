@@ -571,5 +571,5 @@ Source documents copied into the repo for local use now and GitHub Pages links l
 - [TP15263 Knowledge Requirements - Basic and Advanced](docs/TP15263_E_Knowledge-Requirements-Basic-Advanced.pdf): `docs/TP15263_E_Knowledge-Requirements-Basic-Advanced.pdf`
 - [Canadian Aviation Regulations - Part IX English Extract](CARs_Part_IX_English.html): `CARs_Part_IX_English.html`
 - [Aeronautics Act](docs/Aeronautics%20Act%20R.S.C._A-2.pdf): `docs/Aeronautics Act R.S.C._A-2.pdf`
-- [Designated Airspace Handbook](docs/NAVCANADA_DAH_current_20260709.pdf): `docs/NAVCANADA_DAH_current_20260709.pdf`
+- [Designated Airspace Handbook](docs/NAVCANADA_DAH_current.pdf): `docs/NAVCANADA_DAH_current.pdf`
 - [NAV CANADA VFR Phraseology](docs/NAVCANADA_VFR-Phraseology.pdf): `docs/NAVCANADA_VFR-Phraseology.pdf`

@@ -758,7 +758,7 @@
 
     <aside class="side">
       <h1>DAH Gold Airspace</h1>
-      <p class="sub">Transport Canada DAH parser output, refreshed on each 56-day cycle.</p>
+      <p class="sub">Approximate airspace data, refreshed on each 56-day cycle. Verify boundaries and NOTAMs with current official sources.</p>
 
       <div class="drawer-global-actions">
         <button id="toggleAllGroupsBtn" class="drawer-global-btn" type="button">Hide All</button>
@@ -807,6 +807,8 @@
           <label><input type="checkbox" class="type-filter" value="DANGER" checked> CYD Danger</label>
           <label><input type="checkbox" class="type-filter" value="ADVISORY" checked> CYA Advisory</label>
           <label><input type="checkbox" class="type-filter" value="CONTROL_ZONE" checked> Control Zone</label>
+          <label><input type="checkbox" class="type-filter" value="TERMINAL_CONTROL_AREA" checked> Terminal Control Area</label>
+          <label><input type="checkbox" class="type-filter" value="TRANSITION_AREA" checked> Transition Area</label>
           <label><input type="checkbox" class="type-filter" value="MOA" checked> MOA</label>
           <label><input type="checkbox" class="type-filter" value="ADIZ" checked> ADIZ</label>
           <label><input type="checkbox" class="type-filter" value="OTHER" checked> Other</label>
@@ -1021,7 +1023,8 @@
           "Lower: " + (p.lower || "") + "<br>" +
           "Upper: " + (p.upper || "") + "<br>" +
           "Active: " + (p.active || "") + "<br>" +
-          "Section: " + (p.section || "")
+          "Section: " + (p.section || "") +
+          (p.boundary_approximation ? "<br>Boundary: Approximate; may overstate or omit actual airspace. Verify official sources." : "")
         );
 
         layer.bindTooltip(quickLabel, {
@@ -2640,7 +2643,8 @@
 
       const line1 = classText ? ("Class " + classText + ", " + typeText) : typeText;
       const line2 = idText || nameText || "Unnamed airspace";
-      return line1 + "\n" + line2;
+      return line1 + "\n" + line2 +
+        (p.boundary_approximation ? "\nBoundary is approximate; verify with official sources." : "");
     }
 
     function findHits(lat, lon) {
@@ -2740,8 +2744,11 @@
       }
 
       const primaryFeature = cz || preferredHit(filteredHits);
-      const airspaceSummary = formatAirspaceSummary(primaryFeature, controlZoneSummary);
       const primaryProps = (primaryFeature && primaryFeature.properties) || {};
+      let airspaceSummary = formatAirspaceSummary(primaryFeature, controlZoneSummary);
+      if (!primaryProps.boundary_approximation && filteredHits.some((f) => (f.properties || {}).boundary_approximation)) {
+        airspaceSummary += "\nAnother matching boundary is approximate; verify with official sources.";
+      }
       const primaryClass = String(primaryProps.class || "").toUpperCase() || null;
       const primaryType = primaryFeature ? featureType(primaryProps) : null;
 

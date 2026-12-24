@@ -1,41 +1,50 @@
+import argparse
 import json
 import re
+from pathlib import Path
+
 from pypdf import PdfReader
 
-PDF_PATH = "NAVCANADA_DAH_current_20260709.pdf"
-OUT_PATH = "DAH_area_index.json"
 
-reader = PdfReader(PDF_PATH)
-code_re = re.compile(r"\bCY[RADG]\d{2,4}[A-Z]?\b")
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Build a DAH area-code lookup index")
+    parser.add_argument("--pdf", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--source-url", required=True)
+    parser.add_argument("--effective-date", required=True)
+    args = parser.parse_args()
 
-index = {}
-for page_num, page in enumerate(reader.pages, start=1):
-    try:
+    reader = PdfReader(args.pdf)
+    code_re = re.compile(r"\bCY[RADG]\d{2,4}[A-Z]?\b")
+    index = {}
+    for page_num, page in enumerate(reader.pages, start=1):
         text = page.extract_text() or ""
-    except Exception:
-        text = ""
-    for m in code_re.finditer(text):
-        code = m.group(0)
-        if code not in index:
-            start = max(0, m.start() - 20)
-            end = min(len(text), m.end() + 200)
-            snippet = " ".join(text[start:end].split())
-            index[code] = {"code": code, "firstPage": page_num, "snippet": snippet}
+        for match in code_re.finditer(text):
+            code = match.group(0)
+            if code not in index:
+                start = max(0, match.start() - 20)
+                end = min(len(text), match.end() + 200)
+                index[code] = {
+                    "code": code,
+                    "firstPage": page_num,
+                    "snippet": " ".join(text[start:end].split()),
+                }
 
-meta = {
-    "sourceFile": PDF_PATH,
-    "sourceUrl": "https://www.navcanada.ca/en/dah20260709.pdf",
-    "effectiveDate": "2026-07-09",
-    "pageCount": len(reader.pages),
-    "uniqueAreaCodesFound": len(index),
-}
+    if not index:
+        raise SystemExit("No DAH area codes found; refusing to write an empty index.")
+    meta = {
+        "sourceFile": args.pdf.name,
+        "sourceUrl": args.source_url,
+        "effectiveDate": args.effective_date,
+        "pageCount": len(reader.pages),
+        "uniqueAreaCodesFound": len(index),
+    }
+    args.output.write_text(
+        json.dumps({"metadata": meta, "areas": index}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(json.dumps(meta, indent=2))
 
-with open(OUT_PATH, "w", encoding="utf-8") as f:
-    json.dump({"metadata": meta, "areas": index}, f, ensure_ascii=False, indent=2)
 
-print(json.dumps(meta, indent=2))
-print("Sample entries:")
-for i, (k, v) in enumerate(index.items()):
-    if i >= 5:
-        break
-    print(k, "-> page", v["firstPage"], ":", v["snippet"][:120])
+if __name__ == "__main__":
+    main()

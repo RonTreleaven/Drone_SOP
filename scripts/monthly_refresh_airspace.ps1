@@ -1,3 +1,7 @@
+param(
+  [switch]$RequireFreshSources
+)
+
 $ErrorActionPreference = "Stop"
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
@@ -9,7 +13,10 @@ Set-Location $repoRoot
 # staleness surfaces instead of silently shipping outdated airspace data.
 $maxCaAspAgeDays = 45
 
-$pythonExe = "C:/Program Files/Python312/python.exe"
+$pythonExe = Join-Path $repoRoot ".venv\Scripts\python.exe"
+if (-not (Test-Path -LiteralPath $pythonExe -PathType Leaf)) {
+  throw "Repository Python interpreter not found: $pythonExe"
+}
 $sourceDir = "data/airspace/_sources"
 $reportDir = "data/airspace/reports"
 $openAipExportsUrl = "https://www.openaip.net/data/exports?page=1&limit=50&sortBy=createdAt&sortDesc=true&format=geojson&contentType=airspace%2Cairport&country=CA&failed=false"
@@ -74,7 +81,8 @@ $cmd = @(
   "--download-airports-csv",
   "--discover-latest-dah-url",
   "--download-dah-pdf",
-  "--extract-dah-special-zones"
+  "--extract-dah-special-zones",
+  "--update-dah-references"
 )
 
 $envCaAspUrl = $env:OPENAIP_CA_ASP_URL
@@ -102,6 +110,12 @@ if ($caAspUrl) {
 
 "Monthly refresh started: $(Get-Date -Format s)" | Tee-Object -FilePath $logPath
 "Working directory: $repoRoot" | Tee-Object -FilePath $logPath -Append
+if ($RequireFreshSources -and (-not $caAspUrl -or -not $caAptUrl)) {
+  $failMsg = "Fresh OpenAIP airspace and airport URLs are required; discovery failed or returned incomplete results. $caResolutionError"
+  "Monthly refresh failed: $failMsg" | Tee-Object -FilePath $logPath -Append
+  Write-Status -Status "failed" -Message $failMsg
+  exit 1
+}
 if ($caAspUrl) {
   if ($caUrlSource -eq "openaip") {
     "CA source URLs: discovered from OpenAIP exports page." | Tee-Object -FilePath $logPath -Append
@@ -134,7 +148,7 @@ else {
     }
   }
 }
-"Command: $pythonExe $($cmd -join ' ')" | Tee-Object -FilePath $logPath -Append
+"Running repository Python airspace refresh (signed download URLs omitted from log)." | Tee-Object -FilePath $logPath -Append
 
 & $pythonExe @cmd 2>&1 | Tee-Object -FilePath $logPath -Append
 if ($LASTEXITCODE -ne 0) {

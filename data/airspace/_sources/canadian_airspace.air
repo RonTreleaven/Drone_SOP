@@ -1,6 +1,6 @@
 *                              Canadian Airspace                               *
 *                                                                              *
-*                       Created Fri Oct 30 13:45:19 2026                       *
+*                       Created Wed Dec 16 07:43:11 2026                       *
 *           Extracted from the Canadian Designated Airspace Handbook           *
 *                   In Open Air Special Use Airspace Format                    *
 *                      Using the parsing program cdah.py                       *
@@ -23,9 +23,9 @@
 *                                                                              *
 
 * Source: Canadian Designated Airspace Handbook
-* Issue: 324
-* Valid: 29 OCTOBER 2026 to 24 DECEMBER 2026
-* Created: Fri Oct 30 13:45:18 2026
+* Issue: 325
+* Valid: 24 DECEMBER 2026 to 18 FEBRUARY 2027
+* Created: Wed Dec 16 07:43:10 2026
 
 
 AC E
@@ -5509,7 +5509,6 @@ AH 18000MSL
 * Altitudes: 2200ft AGL to overlying airspace
 V X= 49:54:36.0N 99:56:44.0W
 DC 25
-*  (Brandon, MB - VOR)
 
 
 AC B
@@ -5522,7 +5521,6 @@ AH 18000MSL
 * Altitudes: 12500ft to overlying airspace
 V X= 49:54:36.0N 99:56:44.0W
 DC 60
-*  (Brandon, MB - VOR)
 
 
 AC E
@@ -5885,7 +5883,6 @@ AH 18000MSL
 * Altitudes: 12500ft to overlying airspace
 V X= 50:22:11.0N 104:34:23.0W
 DC 60
-*  (Regina, SK - NDB) 
 * Excluding the airspace within the Moose Jaw, SK MTCA.
 
 
@@ -5950,7 +5947,6 @@ AH 18000MSL
 * Altitudes: 2200ft AGL to overlying airspace
 V X= 50:17:49.0N 107:41:27.0W
 DC 25
-*  (Swift Current, SK - VOR) 
 * Excluding the airspace within the Moose Jaw, SK MTCA.
 
 
@@ -5964,7 +5960,6 @@ AH 18000MSL
 * Altitudes: 12500ft to overlying airspace
 V X= 50:17:49.0N 107:41:27.0W
 DC 60
-*  (Swift Current, SK - VOR) 
 * Excluding the airspace within the Moose Jaw, SK MTCA.
 
 
@@ -25380,7 +25375,7 @@ AL 7000MSL
 AH FL600
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to unlimited
-* Time of Designation - Cont 14Z Mon - 01Z Sat, O/T by NOTAM
+* Time of Designation - Cont 13Z Mon - 24Z Fri, O/T by NOTAM
 * User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
 * Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
@@ -25402,7 +25397,7 @@ AL 18000MSL
 AH FL600
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 18000ft to unlimited
-* Time of Designation - Cont 14Z Mon - 01Z Sat O/T by NOTAM
+* Time of Designation - Cont 13Z Mon - 24Z Fri O/T by NOTAM
 * User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
 * Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
@@ -25502,7 +25497,7 @@ AL SFC
 AH FL600
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to unlimited
-* Time of Designation - Cont 0000Z(DT2300Z) 1 Apr - 0700Z(DT0600Z) 1 Dec Designated Altitude - Surface to 15000ft or as specified by NOTAM Time of Designation - Cont 0701Z(DT0601Z) 1 Dec - 2359Z(DT2259Z) 31 Mar
+* Time of Designation - Cont 2300Z 31 Mar - 0600Z 1 Dec Designated Altitude - Surface to 15000ft or as specified by NOTAM Time of Designation - Cont 0701Z(DT0601Z) 1 Dec - 2359Z(DT2259Z) 31 Mar
 * User/Controlling Agency - Operations Officer, CFB Suffield (403) 544-4310/4313, (CSN) 520-4310/ 4313
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
 DP 50:20:15.0N 111:10:00.0W
@@ -25696,7 +25691,7 @@ AL 7000MSL
 AH FL260
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to FL260
-* Time of Designation - 15-01Z (DT 14-2359Z) Mon - Fri. O/T Ocsl by NOTAM
+* Time of Designation - 14-2359Z Mon - Fri. O/T Ocsl by NOTAM
 * User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
 * Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
@@ -25715,7 +25710,7 @@ AL 7000MSL
 AH FL260
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to FL260
-* Time of Designation - 15-01Z (DT 14-2359Z) Mon - Fri. O/T Ocsl by NOTAM
+* Time of Designation - 14-2359Z Mon - Fri. O/T Ocsl by NOTAM
 * User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
 * Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
@@ -25732,7 +25727,7 @@ AL 7000MSL
 AH FL260
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - 7000ft to FL260
-* Time of Designation - 15-01Z (DT 14-2359Z) Mon - Fri. O/T Ocsl by NOTAM
+* Time of Designation - 14-2359Z Mon - Fri. O/T Ocsl by NOTAM
 * User Agency - 4 Wing Operations, CFB Cold Lake (780) 840-8000 Ext 690-8595, (CSN) 690-8595
 * Controlling Agency - Cold Lake ATC (780) 840-8000 ext 690-8594, (CSN) 690-8594
 * Operating Procedures - No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
@@ -27964,7 +27959,7 @@ AH 11000MSL
 * Canadian airspace type: Advisory Area [CYA]
 * Special Use for: Training
 * Designated Altitude - Surface to 11000ft
-* Time of Designation - Cont 13-07Z (DT12-06Z)
+* Time of Designation - Cont 12-06Z
 * Operating Procedures - The rules for Class G airspace apply when the area is active. When not active, the rules for the applicable surrounding airspace apply.
 DP 51:25:00.0N 115:00:00.0W
 DP 51:25:00.0N 114:39:00.0W
@@ -27982,7 +27977,7 @@ AH 11000MSL
 * Canadian airspace type: Advisory Area [CYA]
 * Special Use for: Training
 * Designated Altitude - 7000ft to 11000ft
-* Time of Designation - Cont 13-07Z (DT12-06Z)
+* Time of Designation - Cont 12-06Z
 * Operating Procedures - The rules for Class G airspace apply when the area is active. When not active, the rules for the applicable surrounding airspace apply.
 DP 51:11:00.0N 114:50:00.0W
 DP 51:14:00.0N 114:50:00.0W
@@ -29251,9 +29246,9 @@ AH 1300MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1300ft
 * Time of Designation - Cont
-* User Agency - Duty Officer, DND (613) 945-5469
+* User Agency - Duty Officer, DND (613) 901-6004 or (613) 901-6005 / DNDNCRDroneControl-ControleDroneRCNMDN@forces.gc.ca
 V X= 45:20:10.8N 75:35:11.6W
-DC 0.5
+DC 0.75
 
 
 AC F
@@ -29264,9 +29259,9 @@ AH 1200MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
-* User Agency - Duty Officer, DND (613) 998-4816
+* User Agency - Duty Officer, DND (613) 901-6004 or (613) 901-6005 / DNDNCRDroneControl-ControleDroneRCNMDN@forces.gc.ca
 V X= 45:24:48.6N 75:36:56.4W
-DC 0.5
+DC 0.25
 
 
 AC F
@@ -29277,9 +29272,9 @@ AH 1200MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
-* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+* User Agency - Duty Officer, DND (613) 901-6004 or (613) 901-6005 / DNDNCRDroneControl-ControleDroneRCNMDN@forces.gc.ca
 V X= 45:21:03.0N 75:51:03.0W
-DC 1
+DC 0.5
 
 
 AC F
@@ -29290,9 +29285,9 @@ AH 1200MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
-* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+* User Agency - Duty Officer, DND (613) 901-6004 or (613) 901-6005 / DNDNCRDroneControl-ControleDroneRCNMDN@forces.gc.ca
 V X= 45:25:27.0N 75:41:23.4W
-DC 0.5
+DC 0.25
 
 
 AC F
@@ -29303,9 +29298,9 @@ AH 1200MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
-* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+* User Agency - Duty Officer, DND (613) 901-6004 or (613) 901-6005 / DNDNCRDroneControl-ControleDroneRCNMDN@forces.gc.ca
 V X= 45:25:19.4N 75:39:11.5W
-DC 0.5
+DC 0.25
 
 
 AC F
@@ -29316,7 +29311,7 @@ AH 1300MSL
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1300ft
 * Time of Designation - Cont
-* User Agency - Duty Officer, DND (613) 904-5188 or (613) 904-5460
+* User Agency - Duty Officer, DND (613) 901-6004 or (613) 901-6005 / DNDNCRDroneControl-ControleDroneRCNMDN@forces.gc.ca
 V X= 45:20:49.2N 75:53:09.0W
 DC 0.5
 
@@ -29400,10 +29395,83 @@ DC 0.5
 
 
 AC F
-AN CYR 6.4.0-7 HMC DOCKYARD, NS
+AN CYR 6.4.0-7 SAINT JOHN LNG, NB
+AL SFC
+AH 1100MSL
+* CDAH section: 6.4.0-7
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1100ft
+* Time of Designation - Cont
+* User Agency - Saint John LNG Security Office (506) 638-1300
+DP 45:13:21.7N 65:58:32.9W
+DP 45:12:42.7N 65:58:54.7W
+V D=-
+V X= 45:12:42.7N 65:58:54.7W
+DB 45:12:05.3N 65:59:22.0W, 45:13:21.7N 65:58:32.9W
+* Radius = 0.7
+
+
+AC F
+AN CYR 6.4.0-8 CANAPORT MISPEC TERMINAL, NB
+AL SFC
+AH 1100MSL
+* CDAH section: 6.4.0-8
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1100ft
+* Time of Designation - Cont
+* User Agency - Irving Oil Security Operations Center (506) 202-9000 / droneflight@irvingoil.com
+DP 45:13:21.7N 65:58:32.9W
+DP 45:12:42.7N 65:58:54.7W
+V D=+
+V X= 45:12:42.7N 65:58:54.7W
+DB 45:12:05.3N 65:59:22.0W, 45:13:21.7N 65:58:32.9W
+* Radius = 0.7
+
+
+AC F
+AN CYR 6.4.0-9 IRVING OIL REFINERY, NB
+AL SFC
+AH 1100MSL
+* CDAH section: 6.4.0-9
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1100ft
+* Time of Designation - Cont
+* User Agency - Irving Oil Security Operations Center (506) 202-9000 / droneflight@irvingoil.com
+V X= 45:16:59.3N 66:00:38.9W
+DC 0.6
+
+
+AC F
+AN CYR 6.4.0-10 EAST SAINT JOHN MARINE TERMINAL, NB
+AL SFC
+AH 1100MSL
+* CDAH section: 6.4.0-10
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1100ft
+* Time of Designation - Cont
+* User Agency - Irving Oil Security Operations Center (506) 202-9000 / droneflight@irvingoil.com
+V X= 45:16:35.8N 66:02:17.7W
+DC 0.3
+
+
+AC F
+AN CYR 6.4.0-11 CANAPORT MISPEC TERMINAL MOORAGE, NB
 AL SFC
 AH 1000MSL
-* CDAH section: 6.4.0-7
+* CDAH section: 6.4.0-11
+* Canadian airspace type: Restricted Area [CYR]
+* Designated Altitude - Surface to 1000ft
+* Time of Designation - Cont
+* User Agency - Irving Oil Security Operations Center (506) 202-9000 / droneflight@irvingoil.com
+V X= 45:11:48.3N 65:59:20.3W
+DC 0.25
+
+
+AC F
+AN CYR 6.4.0-12 HMC DOCKYARD, NS
+AL SFC
+AH 1000MSL
+* CDAH section: 6.4.0-12
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1000ft
 * Time of Designation - Cont
@@ -29413,10 +29481,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.4.0-8 CENTRAL NOVA SCOTIA CORRECTIONAL FACILITY, NS
+AN CYR 6.4.0-13 CENTRAL NOVA SCOTIA CORRECTIONAL FACILITY, NS
 AL SFC
 AH 1200MSL
-* CDAH section: 6.4.0-8
+* CDAH section: 6.4.0-13
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
@@ -29426,10 +29494,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.4.0-9 NORTHEAST NOVA SCOTIA CORRECTIONAL FACILITY, NS
+AN CYR 6.4.0-14 NORTHEAST NOVA SCOTIA CORRECTIONAL FACILITY, NS
 AL SFC
 AH 1300MSL
-* CDAH section: 6.4.0-9
+* CDAH section: 6.4.0-14
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1300ft
 * Time of Designation - Cont
@@ -29439,10 +29507,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.4.0-10 CAPE BRETON CORRECTIONAL FACILITY, NS
+AN CYR 6.4.0-15 CAPE BRETON CORRECTIONAL FACILITY, NS
 AL SFC
 AH 1200MSL
-* CDAH section: 6.4.0-10
+* CDAH section: 6.4.0-15
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
@@ -29452,10 +29520,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.4.0-11 SOUTHWEST NOVA SCOTIA CORRECTIONAL FACILITY, NS
+AN CYR 6.4.0-16 SOUTHWEST NOVA SCOTIA CORRECTIONAL FACILITY, NS
 AL SFC
 AH 1200MSL
-* CDAH section: 6.4.0-11
+* CDAH section: 6.4.0-16
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont
@@ -29465,10 +29533,10 @@ DC 0.5
 
 
 AC F
-AN CYR 6.4.0-12 NOVA SCOTIA YOUTH CENTRE, NS
+AN CYR 6.4.0-17 NOVA SCOTIA YOUTH CENTRE, NS
 AL SFC
 AH 1200MSL
-* CDAH section: 6.4.0-12
+* CDAH section: 6.4.0-17
 * Canadian airspace type: Restricted Area [CYR]
 * Designated Altitude - Surface to 1200ft
 * Time of Designation - Cont

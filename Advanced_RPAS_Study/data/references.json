@@ -193,14 +193,14 @@
     "title": "Designated Airspace Handbook (DAH) — current issue",
     "organization": "NAV CANADA",
     "url": "https://www.navcanada.ca/en/aeronautical-information/operational-guides.aspx",
-    "pdfUrl": "https://www.navcanada.ca/en/dah20260903.pdf",
-    "localCopy": "docs/NAVCANADA_DAH_current_20260709.pdf",
+    "pdfUrl": "https://www.navcanada.ca/en/dah20261224.pdf",
+    "localCopy": "docs/NAVCANADA_DAH_current.pdf",
     "category": "Navigation / Charts",
     "type": "Official reference (free PDF)",
     "authority": "Official",
     "use": "Authoritative boundaries, altitudes, times of use and controlling/using agency for every named Class F Restricted (CYR), Advisory (CYA) and Danger (CYD) area — the actual document CARs 601.02/601.04/900.07 point to.",
-    "notes": "Current online issue verified effective 2026-09-03. The retained local copy and derived index are from the prior issue.",
-    "lastVerified": "2026-10-25"
+    "notes": "Local copy and area index are from the issue effective 2026-12-24.",
+    "lastVerified": "2026-12-24"
   },
   {
     "id": "ref-navcanada-vfr-phraseology",

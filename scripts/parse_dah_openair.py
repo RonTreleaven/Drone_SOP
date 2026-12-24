@@ -8,7 +8,7 @@ Focus filters:
 - Restricted CYR designators
 
 Example:
-  "C:/Program Files/Python312/python.exe" scripts/parse_dah_openair.py \
+  .venv\\Scripts\\python.exe scripts/parse_dah_openair.py \
     --input data/airspace/canadian_airspace.air \
     --output data/airspace/dah_gold_airspace.geojson
 """
@@ -23,7 +23,7 @@ from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 EARTH_RADIUS_M = 6371008.8
@@ -83,7 +83,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--discover-latest-dah-url",
         action="store_true",
-        help="Discover latest Nav Canada DAH URL by testing AIRAC cadence URLs.",
+        help="Discover the currently effective DAH and any published next issue.",
     )
     parser.add_argument(
         "--dah-base-url",
@@ -290,7 +290,10 @@ def build_arc(
         if angles[-1] != end_b:
             angles.append(end_b)
 
-    return [destination_point(center, a, radius_m) for a in angles]
+    points = [destination_point(center, a, radius_m) for a in angles]
+    points[0] = start
+    points[-1] = end
+    return points
 
 
 def build_circle(center: tuple[float, float], radius_nm: float) -> list[tuple[float, float]]:
@@ -487,8 +490,10 @@ def probe_url_exists(url: str) -> bool:
         req = Request(url, method="HEAD")
         with urlopen(req, timeout=12) as resp:
             return 200 <= getattr(resp, "status", 200) < 400
-    except (HTTPError, URLError, TimeoutError, ValueError):
-        return False
+    except HTTPError as exc:
+        if exc.code == 404:
+            return False
+        raise
 
 
 def discover_latest_dah_url(
@@ -496,24 +501,32 @@ def discover_latest_dah_url(
     url_template: str,
     anchor_yyyymmdd: str,
     step_days: int,
-) -> tuple[str, str] | tuple[None, None]:
-    anchor = datetime.strptime(anchor_yyyymmdd, "%Y%m%d").replace(tzinfo=UTC)
-    now = datetime.now(UTC)
-    # Check cycles around current date with a small forward margin.
-    candidates: list[datetime] = []
+    now: datetime | None = None,
+) -> tuple[str, str, str, str]:
+    if step_days <= 0:
+        raise ValueError("DAH cycle length must be positive.")
+    anchor = datetime.strptime(anchor_yyyymmdd, "%Y%m%d").replace(
+        hour=9, minute=1, tzinfo=UTC
+    )
+    now = datetime.now(UTC) if now is None else now
+    if now.tzinfo is None:
+        raise ValueError("Current time must include a timezone.")
+    if now < anchor:
+        raise ValueError("Current time precedes the DAH cycle anchor.")
+    cycle = anchor + timedelta(days=((now - anchor).days // step_days) * step_days)
 
-    dt = anchor
-    while dt <= now + timedelta(days=step_days):
-        candidates.append(dt)
-        dt += timedelta(days=step_days)
+    def candidate(dt: datetime) -> tuple[str, str]:
+        token = dt.strftime("%Y%m%d")
+        filename = url_template.format(date=token)
+        return f"{base_url.rstrip('/')}/{filename.lstrip('/')}", token
 
-    for cycle_dt in reversed(candidates):
-        date_token = cycle_dt.strftime("%Y%m%d")
-        filename = url_template.format(date=date_token)
-        url = f"{base_url.rstrip('/')}/{filename.lstrip('/')}"
-        if probe_url_exists(url):
-            return url, date_token
-    return None, None
+    current_url, current_date = candidate(cycle)
+    if not probe_url_exists(current_url):
+        raise RuntimeError(f"Currently effective DAH is unavailable: {current_url}")
+    next_url, next_date = candidate(cycle + timedelta(days=step_days))
+    if not probe_url_exists(next_url):
+        next_url, next_date = "", ""
+    return current_url, current_date, next_url, next_date
 
 
 def build_diff(current: list[dict[str, Any]], previous: list[dict[str, Any]]) -> dict[str, Any]:
@@ -583,16 +596,25 @@ def main() -> None:
 
     dah_url = ""
     dah_publication_date = ""
+    next_dah_url = ""
+    next_dah_date = ""
     if args.discover_latest_dah_url:
-        found_url, found_date = discover_latest_dah_url(
+        dah_url, dah_publication_date, next_dah_url, next_dah_date = discover_latest_dah_url(
             args.dah_base_url,
             args.dah_url_template,
             args.airac_anchor,
             args.airac_step_days,
         )
-        if found_url:
-            dah_url = found_url
-            dah_publication_date = found_date
+        valid = header.get("valid", "")
+        start = valid.split(" to ", 1)[0].strip()
+        try:
+            openair_date = datetime.strptime(start, "%d %B %Y").strftime("%Y%m%d")
+        except ValueError as exc:
+            raise SystemExit(f"Cannot determine OpenAir effective date from {valid!r}") from exc
+        if openair_date != dah_publication_date:
+            raise SystemExit(
+                f"OpenAir cycle {openair_date} does not match effective DAH {dah_publication_date}."
+            )
 
     collection = {
         "type": "FeatureCollection",
@@ -601,6 +623,8 @@ def main() -> None:
             "source_file": str(input_path),
             "source_url": dah_url,
             "publication_date": dah_publication_date,
+            "next_published_source_url": next_dah_url,
+            "next_published_date": next_dah_date,
             "issue": header.get("issue", ""),
             "valid": header.get("valid", ""),
             "feature_count": len(features),

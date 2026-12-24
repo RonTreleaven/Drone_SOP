@@ -53,7 +53,8 @@ on:
       - "Advanced_RPAS_Study/docs/Aeronautics Act R.S.C._A-2.pdf"
       - "Advanced_RPAS_Study/docs/CARs_SOR-96-433_FullText.pdf"
       - "Advanced_RPAS_Study/docs/aim-2026-1_rpa_en_March 19_2026 .pdf"
-      - "Advanced_RPAS_Study/docs/NAVCANADA_DAH_current_20260709.pdf"
+      - "Advanced_RPAS_Study/docs/NAVCANADA_DAH_current.pdf"
+      - "Advanced_RPAS_Study/docs/DAH_area_index.json"
       - "Advanced_RPAS_Study/docs/NAVCANADA_VFR-Phraseology.pdf"
       - "Advanced_RPAS_Study/docs/TP15263_E_Knowledge-Requirements-Basic-Advanced.pdf"
       - ".github/workflows/deploy-pages.yml"
@@ -172,10 +173,11 @@ jobs:
            cp "Advanced_RPAS_Study/docs/Aeronautics Act R.S.C._A-2.pdf" \
              "Advanced_RPAS_Study/docs/CARs_SOR-96-433_FullText.pdf" \
              "Advanced_RPAS_Study/docs/aim-2026-1_rpa_en_March 19_2026 .pdf" \
-             "Advanced_RPAS_Study/docs/NAVCANADA_DAH_current_20260709.pdf" \
+             "Advanced_RPAS_Study/docs/NAVCANADA_DAH_current.pdf" \
              "Advanced_RPAS_Study/docs/NAVCANADA_VFR-Phraseology.pdf" \
              "Advanced_RPAS_Study/docs/TP15263_E_Knowledge-Requirements-Basic-Advanced.pdf" \
              _site/Advanced_RPAS_Study/docs/
+           cp Advanced_RPAS_Study/docs/DAH_area_index.json _site/Advanced_RPAS_Study/docs/
 
           # Canadian VNC Quick Key: publish the page, card data and all illustrations.
           cp -a vnc-key-preview _site/

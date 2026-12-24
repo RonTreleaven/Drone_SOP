@@ -18,7 +18,7 @@ import argparse
 import json
 import re
 from pathlib import Path
-from typing import Iterable
+from typing import Any, Iterable
 
 from pypdf import PdfReader
 
@@ -117,18 +117,22 @@ def extract_block(lines: list[str], start_marker: str) -> list[tuple[float, floa
 
     points: list[tuple[float, float]] = []
     pending_center_skip = False
+    found_end = False
     for line in lines[start_idx:]:
         line_points, pending_center_skip = coords_from_line(line, pending_center_skip)
         points.extend(line_points)
         if "POINT OF BEGINNING" in line.upper():
+            found_end = True
             break
 
+    if not found_end:
+        return []
     points = dedupe_consecutive(points)
     points = close_ring(points)
     return points
 
 
-def to_feature(fid: str, name: str, zone_type: str, points: list[tuple[float, float]]) -> dict:
+def to_feature(fid: str, name: str, zone_type: str, points: list[tuple[float, float]]) -> dict[str, Any]:
     if len(points) < 4:
         raise ValueError(f"Not enough points for polygon: {fid}")
 
@@ -164,35 +168,34 @@ def main() -> None:
 
     reader = PdfReader(str(pdf_path))
 
-    # ADIZ text spans M6 pages 210-211 in the current DAH layout.
-    adiz_lines = page_lines(reader, 210) + page_lines(reader, 211)
-
-    # MOA glossary text spans pages 15-17 in current DAH layout.
-    moa_lines = page_lines(reader, 15) + page_lines(reader, 16) + page_lines(reader, 17)
-
     blocks = [
-        ("ADIZ-NE", "Air Defence Identification Zone (North and East)", "ADIZ", adiz_lines, "a) North and East"),
-        ("ADIZ-W", "Air Defence Identification Zone (West)", "ADIZ", adiz_lines, "b) West"),
-        ("MOA-ALGONQUIN", "Algonquin Military Operational Area", "MOA", moa_lines, "a) ALGONQUIN MOA"),
-        ("MOA-ELK", "Elk Military Operational Area", "MOA", moa_lines, "b) ELK MOA"),
-        ("MOA-SHEARWATER-S1", "Shearwater MOA DIP Sector 1", "MOA", moa_lines, "i)  Shearwater DIP Sector 1"),
-        ("MOA-SHEARWATER-S2", "Shearwater MOA DIP Sector 2", "MOA", moa_lines, "ii) Shearwater DIP Sector 2"),
-        ("MOA-SHEARWATER-S3", "Shearwater MOA DIP Sector 3", "MOA", moa_lines, "iii) Shearwater DIP Sector 3"),
-        ("MOA-SHEARWATER-S4", "Shearwater MOA DIP Sector 4", "MOA", moa_lines, "iv) Shearwater DIP Sector 4"),
+        ("ADIZ-NE", "Air Defence Identification Zone (North and East)", "ADIZ", "a) North and East"),
+        ("ADIZ-W", "Air Defence Identification Zone (West)", "ADIZ", "b) West"),
+        ("MOA-ALGONQUIN", "Algonquin Military Operational Area", "MOA", "a) ALGONQUIN MOA"),
+        ("MOA-ELK", "Elk Military Operational Area", "MOA", "b) ELK MOA"),
+        ("MOA-SHEARWATER-S1", "Shearwater MOA DIP Sector 1", "MOA", "i)  Shearwater DIP Sector 1"),
+        ("MOA-SHEARWATER-S2", "Shearwater MOA DIP Sector 2", "MOA", "ii) Shearwater DIP Sector 2"),
+        ("MOA-SHEARWATER-S3", "Shearwater MOA DIP Sector 3", "MOA", "iii) Shearwater DIP Sector 3"),
+        ("MOA-SHEARWATER-S4", "Shearwater MOA DIP Sector 4", "MOA", "iv) Shearwater DIP Sector 4"),
     ]
 
-    features: list[dict] = []
-    for fid, name, zone_type, lines, marker in blocks:
+    pages = [page_lines(reader, page_no) for page_no in range(1, len(reader.pages) + 1)]
+    features: list[dict[str, Any]] = []
+    for fid, name, zone_type, marker in blocks:
+        matching_pages = [
+            i for i, lines in enumerate(pages)
+            if any(marker.upper() in line.upper() for line in lines)
+        ]
+        if len(matching_pages) != 1:
+            raise SystemExit(f"Expected one page for {fid}; found {len(matching_pages)}.")
+        page_index = matching_pages[0]
+        lines = pages[page_index] + (pages[page_index + 1] if page_index + 1 < len(pages) else [])
         pts = extract_block(lines, marker)
         if not pts:
-            print(f"Warning: no points extracted for {fid} ({marker})")
-            continue
-        try:
-            features.append(to_feature(fid, name, zone_type, pts))
-        except ValueError as exc:
-            print(f"Warning: {exc}")
+            raise SystemExit(f"No points extracted for {fid} ({marker}).")
+        features.append(to_feature(fid, name, zone_type, pts))
 
-    collection = {
+    collection: dict[str, Any] = {
         "type": "FeatureCollection",
         "name": "dah_special_zones",
         "metadata": {

@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "sourceFile": "NAVCANADA_DAH_current_20260709.pdf",
-    "sourceUrl": "https://www.navcanada.ca/en/dah20260709.pdf",
-    "effectiveDate": "2026-07-09",
-    "pageCount": 216,
+    "sourceFile": "NAVCANADA_DAH_current.pdf",
+    "sourceUrl": "https://www.navcanada.ca/en/dah20261224.pdf",
+    "effectiveDate": "2026-12-24",
+    "pageCount": 218,
     "uniqueAreaCodesFound": 241
   },
   "areas": {
@@ -20,7 +20,7 @@
     "CYD106": {
       "code": "CYD106",
       "firstPage": 129,
-      "snippet": "R 2026 DANGER AREAS CYD106 PACIFIC OCEAN (NEAR TOFINO, BC) 126 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N50°00'00.00\" W128°10'00.00"
+      "snippet": "Y 2027 DANGER AREAS CYD106 PACIFIC OCEAN (NEAR TOFINO, BC) 126 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N50°00'00.00\" W128°10'0"
     },
     "CYD111": {
       "code": "CYD111",
@@ -30,7 +30,7 @@
     "CYD703": {
       "code": "CYD703",
       "firstPage": 130,
-      "snippet": "R 2026 DANGER AREAS CYD703 HALIFAX, NS 127 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYD703 HALIFAX, NS The airspace within the area"
+      "snippet": "Y 2027 DANGER AREAS CYD703 HALIFAX, NS 127 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYD703 HALIFAX, NS The airspace within the"
     },
     "CYD734": {
       "code": "CYD734",
@@ -50,7 +50,7 @@
     "CYD737": {
       "code": "CYD737",
       "firstPage": 131,
-      "snippet": "R 2026 DANGER AREAS CYD737 HALIFAX, NS 128 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Controlling Agency – Moncton ACC (506) 867-7178"
+      "snippet": "Y 2027 DANGER AREAS CYD737 HALIFAX, NS 128 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Controlling Agency – Moncton ACC (506) 867-"
     },
     "CYD738": {
       "code": "CYD738",
@@ -70,7 +70,7 @@
     "CYD741": {
       "code": "CYD741",
       "firstPage": 132,
-      "snippet": "R 2026 DANGER AREAS CYD741 HALIFAX, NS 129 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to FL300, Ocsl hi"
+      "snippet": "Y 2027 DANGER AREAS CYD741 HALIFAX, NS 129 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to FL300, Ocs"
     },
     "CYD742": {
       "code": "CYD742",
@@ -90,7 +90,7 @@
     "CYD745": {
       "code": "CYD745",
       "firstPage": 133,
-      "snippet": "R 2026 DANGER AREAS CYD745 HALIFAX , NS 130 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N43°30'00.00\" W063°00'00.00\" to N43°00'00.00\""
+      "snippet": "Y 2027 DANGER AREAS CYD745 HALIFAX , NS 130 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N43°30'00.00\" W063°00'00.00\" to N43°00'00."
     },
     "CYD746": {
       "code": "CYD746",
@@ -105,7 +105,7 @@
     "CYD752": {
       "code": "CYD752",
       "firstPage": 134,
-      "snippet": "26 RESTRICTED AREAS CYD752 HALIFAX, NS 131 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYD752 HALIFAX, NS The airspace within the area"
+      "snippet": "27 RESTRICTED AREAS CYD752 HALIFAX, NS 131 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYD752 HALIFAX, NS The airspace within the"
     },
     "CYR103": {
       "code": "CYR103",
@@ -125,7 +125,7 @@
     "CYR108": {
       "code": "CYR108",
       "firstPage": 135,
-      "snippet": "26 RESTRICTED AREAS CYR108 MARY HILL, BC (NEAR VICTORIA, BC) 132 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°19'30.00\" W123°51'00."
+      "snippet": "27 RESTRICTED AREAS CYR108 MARY HILL, BC (NEAR VICTORIA, BC) 132 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°19'30.00\" W123°51"
     },
     "CYR109": {
       "code": "CYR109",
@@ -140,7 +140,7 @@
     "CYR115": {
       "code": "CYR115",
       "firstPage": 136,
-      "snippet": "26 RESTRICTED AREAS CYR115 WHITE LAKE, BC (NEAR PENTICTON) 133 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR115 WHITE LAKE, BC (Near"
+      "snippet": "27 RESTRICTED AREAS CYR115 WHITE LAKE, BC (NEAR PENTICTON) 133 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR115 WHITE LAKE, BC ("
     },
     "CYR130": {
       "code": "CYR130",
@@ -160,7 +160,7 @@
     "CYR140": {
       "code": "CYR140",
       "firstPage": 137,
-      "snippet": "26 RESTRICTED AREAS CYR140 MISSION, BC 134 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 1000´ Time of"
+      "snippet": "27 RESTRICTED AREAS CYR140 MISSION, BC 134 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 1000´ Time"
     },
     "CYR141": {
       "code": "CYR141",
@@ -180,7 +180,7 @@
     "CYR160": {
       "code": "CYR160",
       "firstPage": 138,
-      "snippet": "26 RESTRICTED AREAS CYR160 WILLIAMS LAKE, BC 135 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall op"
+      "snippet": "27 RESTRICTED AREAS CYR160 WILLIAMS LAKE, BC 135 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shal"
     },
     "CYR163": {
       "code": "CYR163",
@@ -200,7 +200,7 @@
     "CYR166": {
       "code": "CYR166",
       "firstPage": 139,
-      "snippet": "26 RESTRICTED AREAS CYR166 COMOX, BC 136 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°03'55.00\" W121°41'09.00\" to N49°04'08.00\" W12"
+      "snippet": "27 RESTRICTED AREAS CYR166 COMOX, BC 136 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°03'55.00\" W121°41'09.00\" to N49°04'08.00\""
     },
     "CYR172": {
       "code": "CYR172",
@@ -215,7 +215,7 @@
     "CYR204": {
       "code": "CYR204",
       "firstPage": 140,
-      "snippet": "26 RESTRICTED AREAS CYR204 COLD LAKE, AB 137 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N52°36'58.79\" W110°42'45.98\" to N52°37'24.44\""
+      "snippet": "27 RESTRICTED AREAS CYR204 COLD LAKE, AB 137 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N52°36'58.79\" W110°42'45.98\" to N52°37'24"
     },
     "CYR208": {
       "code": "CYR208",
@@ -225,7 +225,7 @@
     "CYR211": {
       "code": "CYR211",
       "firstPage": 141,
-      "snippet": "26 RESTRICTED AREAS CYR211 DRUMHELLER, AB 138 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR211 DRUMHELLER, AB The airspace within th"
+      "snippet": "27 RESTRICTED AREAS CYR211 DRUMHELLER, AB 138 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR211 DRUMHELLER, AB The airspace withi"
     },
     "CYR212": {
       "code": "CYR212",
@@ -250,7 +250,7 @@
     "CYR223": {
       "code": "CYR223",
       "firstPage": 142,
-      "snippet": "26 RESTRICTED AREAS CYR223 COLD LAKE, AB 139 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N56°30'00.00\" W110°18'00.00\" to N56°30'00.00\""
+      "snippet": "27 RESTRICTED AREAS CYR223 COLD LAKE, AB 139 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N56°30'00.00\" W110°18'00.00\" to N56°30'00"
     },
     "CYR224": {
       "code": "CYR224",
@@ -260,7 +260,7 @@
     "CYR225": {
       "code": "CYR225",
       "firstPage": 143,
-      "snippet": "26 RESTRICTED AREAS CYR225 COLD LAKE, AB 140 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N53°42'00.00\" W106°30'00.00\" to N53°42'00.00\""
+      "snippet": "27 RESTRICTED AREAS CYR225 COLD LAKE, AB 140 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N53°42'00.00\" W106°30'00.00\" to N53°42'00"
     },
     "CYR229": {
       "code": "CYR229",
@@ -275,7 +275,7 @@
     "CYR231": {
       "code": "CYR231",
       "firstPage": 144,
-      "snippet": "26 RESTRICTED AREAS CYR231 SUFFIELD, AB 141 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N50°20'15.00\" W111°10'00.00\" to N50°20'15.00\""
+      "snippet": "27 RESTRICTED AREAS CYR231 SUFFIELD, AB 141 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N50°20'15.00\" W111°10'00.00\" to N50°20'15."
     },
     "CYR232": {
       "code": "CYR232",
@@ -290,7 +290,7 @@
     "CYR234": {
       "code": "CYR234",
       "firstPage": 145,
-      "snippet": "26 RESTRICTED AREAS CYR234 FOREMOST, AB 142 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR234 FOREMOST, AB The airspace within the ar"
+      "snippet": "27 RESTRICTED AREAS CYR234 FOREMOST, AB 142 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR234 FOREMOST, AB The airspace within th"
     },
     "CYR235": {
       "code": "CYR235",
@@ -305,7 +305,7 @@
     "CYR251": {
       "code": "CYR251",
       "firstPage": 146,
-      "snippet": "26 RESTRICTED AREAS CYR251 LETHBRIDGE, AB 143 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°27'53.90\" W111°26'26.26\" to N49°27'53.90"
+      "snippet": "27 RESTRICTED AREAS CYR251 LETHBRIDGE, AB 143 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°27'53.90\" W111°26'26.26\" to N49°27'5"
     },
     "CYR252": {
       "code": "CYR252",
@@ -320,7 +320,7 @@
     "CYR269": {
       "code": "CYR269",
       "firstPage": 147,
-      "snippet": "26 RESTRICTED AREAS CYR269 COLD LAKE, AB 144 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – 15-01Z (DT 14-2359Z) Mo"
+      "snippet": "27 RESTRICTED AREAS CYR269 COLD LAKE, AB 144 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – 14-2359Z Mon - Fri."
     },
     "CYR270": {
       "code": "CYR270",
@@ -335,7 +335,7 @@
     "CYR302": {
       "code": "CYR302",
       "firstPage": 148,
-      "snippet": "26 RESTRICTED AREAS CYR302 REGIONAL PSYCHIATRIC CENTRE, SK (SASKATOON, SK) 145 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating P"
+      "snippet": "27 RESTRICTED AREAS CYR302 REGIONAL PSYCHIATRIC CENTRE, SK (SASKATOON, SK) 145 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operati"
     },
     "CYR303": {
       "code": "CYR303",
@@ -355,7 +355,7 @@
     "CYR401": {
       "code": "CYR401",
       "firstPage": 149,
-      "snippet": "26 RESTRICTED AREAS CYR401 PINAWA, MB 146 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR401 PINAWA, MB The airspace within the area b"
+      "snippet": "27 RESTRICTED AREAS CYR401 PINAWA, MB 146 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR401 PINAWA, MB The airspace within the ar"
     },
     "CYR402": {
       "code": "CYR402",
@@ -375,7 +375,7 @@
     "CYR409": {
       "code": "CYR409",
       "firstPage": 150,
-      "snippet": "26 RESTRICTED AREAS CYR409 STONY MOUNTAIN, MB 147 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR409 STONY MOUNTAIN, MB The airspace w"
+      "snippet": "27 RESTRICTED AREAS CYR409 STONY MOUNTAIN, MB 147 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR409 STONY MOUNTAIN, MB The airspa"
     },
     "CYR410": {
       "code": "CYR410",
@@ -395,7 +395,7 @@
     "CYR502": {
       "code": "CYR502",
       "firstPage": 151,
-      "snippet": "26 RESTRICTED AREAS CYR502 CFB BORDEN, ON 148 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N44°37'40.00\" W080°43'40.00\" to N44°42'48.00"
+      "snippet": "27 RESTRICTED AREAS CYR502 CFB BORDEN, ON 148 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N44°37'40.00\" W080°43'40.00\" to N44°42'4"
     },
     "CYR504": {
       "code": "CYR504",
@@ -415,7 +415,7 @@
     "CYR507": {
       "code": "CYR507",
       "firstPage": 152,
-      "snippet": "26 RESTRICTED AREAS CYR507 COLLINS BAY, ON (KINGSTON, ON) 149 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont U"
+      "snippet": "27 RESTRICTED AREAS CYR507 COLLINS BAY, ON (KINGSTON, ON) 149 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Co"
     },
     "CYR508": {
       "code": "CYR508",
@@ -435,7 +435,7 @@
     "CYR512": {
       "code": "CYR512",
       "firstPage": 153,
-      "snippet": "26 RESTRICTED AREAS CYR512 CFB PETAWAWA, ON 150 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N46°00'42.00\" W077°16'31.00\" to N45°58'28."
+      "snippet": "27 RESTRICTED AREAS CYR512 CFB PETAWAWA, ON 150 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N46°00'42.00\" W077°16'31.00\" to N45°58"
     },
     "CYR514": {
       "code": "CYR514",
@@ -450,7 +450,7 @@
     "CYR531": {
       "code": "CYR531",
       "firstPage": 154,
-      "snippet": "26 RESTRICTED AREAS CYR531 CONNAUGHT RANGE, ON 151 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User/Controlling Agency – Transport Can"
+      "snippet": "27 RESTRICTED AREAS CYR531 CONNAUGHT RANGE, ON 151 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User/Controlling Agency – Transport"
     },
     "CYR532": {
       "code": "CYR532",
@@ -470,7 +470,7 @@
     "CYR537": {
       "code": "CYR537",
       "firstPage": 155,
-      "snippet": "26 RESTRICTED AREAS CYR537 PARLIAMENT HILL, ON 152 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User/Controlling Agency – Dwyer Hill Tr"
+      "snippet": "27 RESTRICTED AREAS CYR537 PARLIAMENT HILL, ON 152 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User/Controlling Agency – Dwyer Hil"
     },
     "CYR538": {
       "code": "CYR538",
@@ -490,7 +490,7 @@
     "CYR542": {
       "code": "CYR542",
       "firstPage": 156,
-      "snippet": "26 RESTRICTED AREAS CYR542 CFB PETAWAWA, ON 153 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N46°00'40.00\" W077°30'10.00\" to N45°58'45."
+      "snippet": "27 RESTRICTED AREAS CYR542 CFB PETAWAWA, ON 153 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N46°00'40.00\" W077°30'10.00\" to N45°58"
     },
     "CYR543": {
       "code": "CYR543",
@@ -505,7 +505,7 @@
     "CYR601": {
       "code": "CYR601",
       "firstPage": 157,
-      "snippet": "26 RESTRICTED AREAS CYR601 MIRABEL, QC 154 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont User/Controlling Age"
+      "snippet": "27 RESTRICTED AREAS CYR601 MIRABEL, QC 154 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont User/Controlling"
     },
     "CYR602": {
       "code": "CYR602",
@@ -520,7 +520,7 @@
     "CYR604": {
       "code": "CYR604",
       "firstPage": 158,
-      "snippet": "26 RESTRICTED AREAS CYR604 ST FRÉDÉRIC, QC 155 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N47°01'23.00\" W071°29'22.00\" to N46°56'53.0"
+      "snippet": "27 RESTRICTED AREAS CYR604 ST FRÉDÉRIC, QC 155 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N47°01'23.00\" W071°29'22.00\" to N46°56'"
     },
     "CYR605": {
       "code": "CYR605",
@@ -535,7 +535,7 @@
     "CYR608": {
       "code": "CYR608",
       "firstPage": 159,
-      "snippet": "26 RESTRICTED AREAS CYR608 DONNACONA, QC 156 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N46°12'18.00\" W072°48'41.00\" to N46°10'54.00\""
+      "snippet": "27 RESTRICTED AREAS CYR608 DONNACONA, QC 156 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N46°12'18.00\" W072°48'41.00\" to N46°10'54"
     },
     "CYR610": {
       "code": "CYR610",
@@ -550,7 +550,7 @@
     "CYR613": {
       "code": "CYR613",
       "firstPage": 160,
-      "snippet": "26 RESTRICTED AREAS CYR613 ARCHAMBAULT (STE-ANNE-DES-PLAINES, QC) 157 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR613 ARCHAMBAULT ("
+      "snippet": "27 RESTRICTED AREAS CYR613 ARCHAMBAULT (STE-ANNE-DES-PLAINES, QC) 157 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR613 ARCHAMBAU"
     },
     "CYR614": {
       "code": "CYR614",
@@ -570,7 +570,7 @@
     "CYR618": {
       "code": "CYR618",
       "firstPage": 161,
-      "snippet": "26 RESTRICTED AREAS CYR618 DRUMMOND, QC 158 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall operate"
+      "snippet": "27 RESTRICTED AREAS CYR618 DRUMMOND, QC 158 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall ope"
     },
     "CYR620": {
       "code": "CYR620",
@@ -590,7 +590,7 @@
     "CYR626": {
       "code": "CYR626",
       "firstPage": 162,
-      "snippet": "26 RESTRICTED AREAS CYR626 CHUTE MONTMORENCY, QC 159 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR626 CHUTE MONTMORENCY, QC The airs"
+      "snippet": "27 RESTRICTED AREAS CYR626 CHUTE MONTMORENCY, QC 159 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR626 CHUTE MONTMORENCY, QC The"
     },
     "CYR628": {
       "code": "CYR628",
@@ -605,7 +605,7 @@
     "CYR630": {
       "code": "CYR630",
       "firstPage": 163,
-      "snippet": "26 RESTRICTED AREAS CYR630 BAGOTVILLE, QC 160 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR630 BAGOTVILLE, QC The airspace within th"
+      "snippet": "27 RESTRICTED AREAS CYR630 BAGOTVILLE, QC 160 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYR630 BAGOTVILLE, QC The airspace withi"
     },
     "CYR631": {
       "code": "CYR631",
@@ -620,7 +620,7 @@
     "CYR652": {
       "code": "CYR652",
       "firstPage": 164,
-      "snippet": "26 RESTRICTED AREAS CYR652 ALMA, QC 161 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Controlling Agency – Bagotville Military Terminal"
+      "snippet": "27 RESTRICTED AREAS CYR652 ALMA, QC 161 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Controlling Agency – Bagotville Military Termi"
     },
     "CYR653": {
       "code": "CYR653",
@@ -635,7 +635,7 @@
     "CYR655": {
       "code": "CYR655",
       "firstPage": 165,
-      "snippet": "26 RESTRICTED AREAS CYR655 ALMA, QC 162 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Controlling Agency – Bagotville Military Terminal"
+      "snippet": "27 RESTRICTED AREAS CYR655 ALMA, QC 162 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User Agency – UAS Centre of Excellence - (418)"
     },
     "CYR656": {
       "code": "CYR656",
@@ -650,7 +650,7 @@
     "CYR658": {
       "code": "CYR658",
       "firstPage": 166,
-      "snippet": "26 RESTRICTED AREAS CYR658 ALMA, QC 163 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Ocsl by NOTAM, 48 hrs prior"
+      "snippet": "27 RESTRICTED AREAS CYR658 ALMA, QC 163 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Above 4,000´ to below 18"
     },
     "CYR664": {
       "code": "CYR664",
@@ -665,7 +665,7 @@
     "CYR666": {
       "code": "CYR666",
       "firstPage": 167,
-      "snippet": "26 RESTRICTED AREAS CYR666 BAGOTVILLE, QC 164 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N50°44'02.11\" W072°00'00.00\" to N51°00'05.99"
+      "snippet": "27 RESTRICTED AREAS CYR666 BAGOTVILLE, QC 164 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N48°55'12.00\" W072°00'00.00\" to N50°44'0"
     },
     "CYR667": {
       "code": "CYR667",
@@ -680,7 +680,7 @@
     "CYR669": {
       "code": "CYR669",
       "firstPage": 168,
-      "snippet": "26 RESTRICTED AREAS CYR669 SHERBROOKE, QC 165 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N45°40'36.99\" W073°32'09.80\" point of beginn"
+      "snippet": "27 RESTRICTED AREAS CYR669 SHERBROOKE, QC 165 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N45°40'16.42\" W073°32'42.30\" to N45°40'3"
     },
     "CYR670": {
       "code": "CYR670",
@@ -700,7 +700,7 @@
     "CYR673": {
       "code": "CYR673",
       "firstPage": 169,
-      "snippet": "26 RESTRICTED AREAS CYR673 SAINT-JÉRÔME, QC 166 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User/Controlling Agency – Deputy Director"
+      "snippet": "27 RESTRICTED AREAS CYR673 SAINT-JÉRÔME, QC 166 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User/Controlling Agency – Deputy Direc"
     },
     "CYR674": {
       "code": "CYR674",
@@ -720,7 +720,7 @@
     "CYR701": {
       "code": "CYR701",
       "firstPage": 170,
-      "snippet": "26 RESTRICTED AREAS CYR701 GOOSE BAY, NL 167 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall operat"
+      "snippet": "27 RESTRICTED AREAS CYR701 GOOSE BAY, NL 167 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall op"
     },
     "CYR704": {
       "code": "CYR704",
@@ -740,7 +740,7 @@
     "CYR711": {
       "code": "CYR711",
       "firstPage": 171,
-      "snippet": "26 RESTRICTED AREAS CYR711 SPRINGHILL, NS 168 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall opera"
+      "snippet": "27 RESTRICTED AREAS CYR711 SPRINGHILL, NS 168 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall o"
     },
     "CYR717": {
       "code": "CYR717",
@@ -760,7 +760,7 @@
     "CYR722": {
       "code": "CYR722",
       "firstPage": 172,
-      "snippet": "26 RESTRICTED AREAS CYR722 FREDERICTON/GAGETOWN, NB 169 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person s"
+      "snippet": "27 RESTRICTED AREAS CYR722 FREDERICTON/GAGETOWN, NB 169 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No pers"
     },
     "CYR724": {
       "code": "CYR724",
@@ -780,7 +780,7 @@
     "CYR727": {
       "code": "CYR727",
       "firstPage": 173,
-      "snippet": "26 RESTRICTED AREAS CYR727 GOOSE BAY, NL 170 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N52°17'23.00\" W060°57'14.00\" Excluding CYR727"
+      "snippet": "27 RESTRICTED AREAS CYR727 GOOSE BAY, NL 170 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N52°17'23.00\" W060°57'14.00\" Excluding CY"
     },
     "CYR750": {
       "code": "CYR750",
@@ -800,7 +800,7 @@
     "CYR747": {
       "code": "CYR747",
       "firstPage": 174,
-      "snippet": "26 RESTRICTED AREAS CYR747 TRURO, NS 171 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall operate an"
+      "snippet": "27 RESTRICTED AREAS CYR747 TRURO, NS 171 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall operat"
     },
     "CYR748": {
       "code": "CYR748",
@@ -815,7 +815,7 @@
     "CYA102": {
       "code": "CYA102",
       "firstPage": 175,
-      "snippet": "2026 ADVISORY AREAS CYA102(M) BLACK ROCK, BC 172 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shall op"
+      "snippet": "2027 ADVISORY AREAS CYA102(M) BLACK ROCK, BC 172 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – No person shal"
     },
     "CYA105": {
       "code": "CYA105",
@@ -845,7 +845,7 @@
     "CYA119": {
       "code": "CYA119",
       "firstPage": 177,
-      "snippet": "2026 ADVISORY AREAS CYA119(A)(T) VANDERHOOF, BC 174 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 3000´"
+      "snippet": "2027 ADVISORY AREAS CYA119(A)(T) VANDERHOOF, BC 174 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 3"
     },
     "CYA120": {
       "code": "CYA120",
@@ -865,7 +865,7 @@
     "CYA124": {
       "code": "CYA124",
       "firstPage": 178,
-      "snippet": "2026 ADVISORY AREAS CYA124(M) TEXADA ISLAND, BC 175 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 6200´"
+      "snippet": "2027 ADVISORY AREAS CYA124(M) TEXADA ISLAND, BC 175 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 6"
     },
     "CYA131": {
       "code": "CYA131",
@@ -880,12 +880,12 @@
     "CYA135": {
       "code": "CYA135",
       "firstPage": 178,
-      "snippet": "ing airspace apply. CYA135(H) LAKE COWICHAN, BC The airspace within the area bounded by a line beginning at: N48°58'45.00\" W124°08'39.00\" to"
+      "snippet": "ing airspace apply. CYA135(H) LAKE COWICHAN, BC The airspace within the area bounded by a line beginning at: N48°58'45.00\" W124°08'42.79\" to"
     },
     "CYA145": {
       "code": "CYA145",
       "firstPage": 179,
-      "snippet": "2026 ADVISORY AREAS CYA145(H) VICTORIA/SALTSPRING ISLAND, BC 176 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N48°48'46.00\" W124°05'43."
+      "snippet": "2027 ADVISORY AREAS CYA145(H) VICTORIA/SALTSPRING ISLAND, BC 176 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N48°48'46.00\" W124°05"
     },
     "CYA158": {
       "code": "CYA158",
@@ -905,7 +905,7 @@
     "CYA168": {
       "code": "CYA168",
       "firstPage": 180,
-      "snippet": "2026 ADVISORY AREAS CYA168(H) TERRACE, BC 177 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N51°29'00.00\" W117°03'00.00\" point of beginn"
+      "snippet": "2027 ADVISORY AREAS CYA168(H) TERRACE, BC 177 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N51°29'00.00\" W117°03'00.00\" point of be"
     },
     "CYA184": {
       "code": "CYA184",
@@ -920,7 +920,7 @@
     "CYA186": {
       "code": "CYA186",
       "firstPage": 181,
-      "snippet": "2026 ADVISORY AREAS CYA186(A)(T)(H) DICKSON LAKE, BC 178 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont daylig"
+      "snippet": "2027 ADVISORY AREAS CYA186(A)(T)(H) DICKSON LAKE, BC 178 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont da"
     },
     "CYA188": {
       "code": "CYA188",
@@ -935,7 +935,7 @@
     "CYA202": {
       "code": "CYA202",
       "firstPage": 182,
-      "snippet": "2026 ADVISORY AREAS CYA202(S) CHIPMAN, AB 179 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – The rules for Class G"
+      "snippet": "2027 ADVISORY AREAS CYA202(S) CHIPMAN, AB 179 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – The rules for Cla"
     },
     "CYA209": {
       "code": "CYA209",
@@ -980,7 +980,7 @@
     "CYA263": {
       "code": "CYA263",
       "firstPage": 184,
-      "snippet": "2026 ADVISORY AREAS CYA263(S) BLACK DIAMOND, AB 181 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – The rules for C"
+      "snippet": "2027 ADVISORY AREAS CYA263(S) BLACK DIAMOND, AB 181 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – The rules f"
     },
     "CYA264": {
       "code": "CYA264",
@@ -995,7 +995,7 @@
     "CYA305": {
       "code": "CYA305",
       "firstPage": 185,
-      "snippet": "2026 ADVISORY AREAS CYA305(M) MOOSE JAW, SK 182 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYA305(M) MOOSE JAW, SK The airspace withi"
+      "snippet": "2027 ADVISORY AREAS CYA305(M) MOOSE JAW, SK 182 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYA305(M) MOOSE JAW, SK The airspace w"
     },
     "CYA306": {
       "code": "CYA306",
@@ -1010,7 +1010,7 @@
     "CYA308": {
       "code": "CYA308",
       "firstPage": 186,
-      "snippet": "2026 ADVISORY AREAS CYA308(S) STRAWBERRY LAKES, SK 183 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYA308(S) STRAWBERRY LAKES, SK The"
+      "snippet": "2027 ADVISORY AREAS CYA308(S) STRAWBERRY LAKES, SK 183 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYA308(S) STRAWBERRY LAKES, SK"
     },
     "CYA310": {
       "code": "CYA310",
@@ -1030,7 +1030,7 @@
     "CYA316": {
       "code": "CYA316",
       "firstPage": 187,
-      "snippet": "2026 ADVISORY AREAS CYA316(M) MOOSE JAW, SK 184 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada 40 miles radius centred on N50°19'52.00\" W"
+      "snippet": "2027 ADVISORY AREAS CYA316(M) MOOSE JAW, SK 184 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada 40 miles radius centred on N50°19'52.0"
     },
     "CYA317": {
       "code": "CYA317",
@@ -1045,7 +1045,7 @@
     "CYA404": {
       "code": "CYA404",
       "firstPage": 188,
-      "snippet": "2026 ADVISORY AREAS CYA404(T) WINNIPEG, MB 185 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont daylight Operati"
+      "snippet": "2027 ADVISORY AREAS CYA404(T) WINNIPEG, MB 185 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Cont daylight Ope"
     },
     "CYA407": {
       "code": "CYA407",
@@ -1060,7 +1060,7 @@
     "CYA411": {
       "code": "CYA411",
       "firstPage": 189,
-      "snippet": "2026 ADVISORY AREAS CYA411(F) STONY MOUNTAIN, MB 186 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°45'21.34\" W097°40'27.76\" to N49°4"
+      "snippet": "2027 ADVISORY AREAS CYA411(F) STONY MOUNTAIN, MB 186 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N49°45'21.34\" W097°40'27.76\" to N"
     },
     "CYA413": {
       "code": "CYA413",
@@ -1080,7 +1080,7 @@
     "CYA513": {
       "code": "CYA513",
       "firstPage": 190,
-      "snippet": "2026 ADVISORY AREAS CYA513(P) PORT COLBORNE, ON 187 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 4500´"
+      "snippet": "2027 ADVISORY AREAS CYA513(P) PORT COLBORNE, ON 187 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 4"
     },
     "CYA515": {
       "code": "CYA515",
@@ -1100,7 +1100,7 @@
     "CYA524": {
       "code": "CYA524",
       "firstPage": 191,
-      "snippet": "2026 ADVISORY AREAS CYA524(S) HAWKESBURY, ON 188 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N47°22'08.00\" W080°51'54.00\" to N47°47'17"
+      "snippet": "2027 ADVISORY AREAS CYA524(S) HAWKESBURY, ON 188 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N47°22'08.00\" W080°51'54.00\" to N47°4"
     },
     "CYA528": {
       "code": "CYA528",
@@ -1110,7 +1110,7 @@
     "CYA529": {
       "code": "CYA529",
       "firstPage": 192,
-      "snippet": "2026 ADVISORY AREAS CYA529(P) GRAND BEND, ON 189 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYA529(P) GRAND BEND, ON The airspace wit"
+      "snippet": "2027 ADVISORY AREAS CYA529(P) GRAND BEND, ON 189 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada CYA529(P) GRAND BEND, ON The airspace"
     },
     "CYA530": {
       "code": "CYA530",
@@ -1130,7 +1130,7 @@
     "CYA619": {
       "code": "CYA619",
       "firstPage": 193,
-      "snippet": "2026 ADVISORY AREAS CYA619 (H) MONT GRAND MORNE, QC 190 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface to 4"
+      "snippet": "2027 ADVISORY AREAS CYA619 (H) MONT GRAND MORNE, QC 190 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Designated Altitude – Surface"
     },
     "CYA621": {
       "code": "CYA621",
@@ -1150,7 +1150,7 @@
     "CYA632": {
       "code": "CYA632",
       "firstPage": 194,
-      "snippet": "2026 ADVISORY AREAS CYA632(P) JOLIETTE, QC 191 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N45°31'00.00\" W072°52'10.00\" to N45°31'00.0"
+      "snippet": "2027 ADVISORY AREAS CYA632(P) JOLIETTE, QC 191 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N45°31'00.00\" W072°52'10.00\" to N45°31'"
     },
     "CYA633": {
       "code": "CYA633",
@@ -1165,7 +1165,7 @@
     "CYA641": {
       "code": "CYA641",
       "firstPage": 195,
-      "snippet": "2026 ADVISORY AREAS CYA641(M) BAGOTVILLE, QC 192 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User Agency – 3 Wing Operations, CFB Bago"
+      "snippet": "2027 ADVISORY AREAS CYA641(M) BAGOTVILLE, QC 192 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada User Agency – 3 Wing Operations, CFB"
     },
     "CYA642": {
       "code": "CYA642",
@@ -1180,7 +1180,7 @@
     "CYA644": {
       "code": "CYA644",
       "firstPage": 196,
-      "snippet": "2026 ADVISORY AREAS CYA644(P) ST-ESPRIT, QC 193 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N48°19'50.00\" W070°59'47.00\" (Bagotville,"
+      "snippet": "2027 ADVISORY AREAS CYA644(P) ST-ESPRIT, QC 193 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada N48°19'50.00\" W070°59'47.00\" (Bagotvil"
     },
     "CYA645": {
       "code": "CYA645",
@@ -1195,7 +1195,7 @@
     "CYA731": {
       "code": "CYA731",
       "firstPage": 197,
-      "snippet": "2026 ADVISORY AREAS CYA731(M) GOOSE BAY, NL 194 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – The rules for Class"
+      "snippet": "2027 ADVISORY AREAS CYA731(M) GOOSE BAY, NL 194 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Operating Procedures – The rules for C"
     },
     "CYA732": {
       "code": "CYA732",
@@ -1205,7 +1205,7 @@
     "CYA733": {
       "code": "CYA733",
       "firstPage": 198,
-      "snippet": "2026 ADVISORY AREAS CYA733(M) GOOSE BAY, NL 195 DAH June 2, 2026 10:58 am © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Ocsl by NOTAM User/C"
+      "snippet": "2027 ADVISORY AREAS CYA733(M) GOOSE BAY, NL 195 DAH November 17, 2026 1:48 pm © 2026 His Majesty the King in Right of CanadaSource of Canadian Airspace Data © 2026 Transport Canada Time of Designation – Ocsl by NOTAM Us"
     },
     "CYA755": {
       "code": "CYA755",

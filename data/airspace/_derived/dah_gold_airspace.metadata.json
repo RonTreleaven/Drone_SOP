@@ -1,10 +1,12 @@
 {
-  "source_file": "C:\\Users\\Ron Treleaven\\Drone_SOP\\data\\airspace\\_sources\\canadian_airspace.air",
-  "source_url": "https://www.navcanada.ca/en/dah20261029.pdf",
-  "publication_date": "20261029",
-  "issue": "324",
-  "valid": "29 OCTOBER 2026 to 24 DECEMBER 2026",
-  "feature_count": 715,
+  "source_file": "C:\\Users\\rontr\\Documents\\GitHub\\Drone_SOP\\data\\airspace\\_sources\\canadian_airspace.air",
+  "source_url": "https://www.navcanada.ca/en/dah20261224.pdf",
+  "publication_date": "20261224",
+  "next_published_source_url": "",
+  "next_published_date": "",
+  "issue": "325",
+  "valid": "24 DECEMBER 2026 to 18 FEBRUARY 2027",
+  "feature_count": 728,
   "filters": {
     "classes": [
       "D",
@@ -22,5 +24,8 @@
       "TERMINAL_CONTROL_AREA",
       "TRANSITION_AREA"
     ]
-  }
+  },
+  "border_approximation_count": 3,
+  "border_approximation_note": "Three reviewed approximations combine OpenAir with 2023 OpenAIP geometry; they may overstate or omit actual airspace.",
+  "special_zone_feature_count": 8
 }
