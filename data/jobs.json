@@ -51,7 +51,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, rpas; drone terms: drone, lidar, rpas; job terms: operator, pilot; source=talent; query_family=operations; drone context phrase; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "Technical Specialist - Remotely Piloted Aircraft Systems & Asset Compliance",
@@ -69,7 +69,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, rpas; drone terms: drone, lidar, rpas; job terms: hiring, job, operator, pilot; source=talent; query_family=operations; drone context phrase; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "UAS Specialist",
@@ -195,7 +195,7 @@
     "matched_query": "uas operator",
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot, rpas, uas; drone terms: drone, rpas, uas; job terms: apply, career, hiring, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "RPAS Pilot & Flight Operations Specialist",
@@ -249,7 +249,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, rpas, uav; drone terms: rpas, uav; job terms: apply, career, hiring, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "Business Development Manager, Remotely Piloted Aircraft Systems (RPAS)",
@@ -267,7 +267,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, rpas, uav; drone terms: rpas, uav; job terms: apply, career, hiring, job, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "RPAS Pilot & Flight Operations Specialist",
@@ -397,24 +397,6 @@
   },
   {
     "title": "Remote Operations UAV Pilot",
-    "company": "Remote Robotic Systems Inc.",
-    "location": "Ottawa, Ontario, ca",
-    "link": "https://ca.talent.com/view?id=648997753894934203",
-    "description": "About Remote Robotic Systems Help deploy and support advanced uncrewed aircraft systems across defence, public safety, industrial, and government environments. Remote Robotic Systems (RRS) is a Canadian robotics and defence-tech company delivering drones, robotic platforms, sensors, payloads, and remote-operations technologies for mission-critical applications. We're a fast-moving team that values ownership, practical problem solving, careful follow-through, and people who can bring structure to evolving work. The Role RRS is building a pipeline of qualified ROC Pilots to support anticipated growth in our Remote Operations Centre (ROC). In this role, youll support overnight remotely piloted aircraft operations, monitoring missions and helping ensure flights are conducted safely, efficiently and in accordance with operational procedures. This position is available as part-time, full-time or contract, with variable overnight hours. Hiring timing, shift availability and hours will depend on confirmed customer projects and operational requirements. What You Will Work On Conduct and monitor remote RPAS flight operations, including dock-based missions. Complete pre-flight readiness checks, including weather, NOTAMs, airspace, aircraft and dock status. Monitor telemetry, live sensor feeds and active missions. Respond to operational issues, anomalies and emergency situations in accordance with established procedures. Maintain accurate flight records, shift logs and handover notes. Escalate operational or safety concerns as required. Contribute to continuous improvement of ROC procedures, checklists and SOPs. Core Requirements Transport Canada Pilot Certificate - Advanced Operations, with current recency requirements. Hands-on experience operating RPAS in a commercial or industrial environment. Strong knowledge of Canadian RPAS regulations, including CARs Part IX. Experience working independently in a safety-critical, operational or shift-based environment. Strong situational awareness, judgment and decision-making skills. Comfortable working overnight and variable shifts. Comfortable using digital flight-planning, monitoring and fleet-management systems. Nice to Have Transport Canada Level 1 Complex Operations certification. BVLOS or complex RPAS operations experience. Experience with dock-based operations, including DJI Dock systems. Familiarity with DJI FlightHub 2 or similar platforms. Previous night RPAS operations experience. Experience in aviation or another mission-critical operating environment. What Will Make You Successful You exercise sound judgment and stay calm when operational issues arise. You follow procedures carefully and elevate concerns early. You keep accurate records and clear handovers so the next shift has what it needs. You are comfortable working independently during overnight hours. You look for ways to improve checklists, SOPs and ROC processes. What We Offer The opportunity to support a growing Canadian robotics and defence-technology company. Hands-on experience in remote and dock-based RPAS operations. The opportunity to help shape ROC procedures, checklists and SOPs as operations grow. Initial training and competency sign-off to support your success in the role. Employment Details Type: Part-time, full-time and contract, with variable overnight hours based on confirmed customer projects and operational requirements. Location: Canada. Candidates should be able to travel to an RRS office as required for training, equipment and operational needs. Reporting To: ROC Operations Manager. Compensation: $40-$50 per hour. Actual compensation will be determined based on the successful candidate's relevant experience, qualifications, certifications and the scope of the role at the time of hire. Vacancy Status: RRS is currently building a pipeline of qualified candidates to support anticipated upcoming ROC operational requirements. Hiring timing will depend on confirmed project and operational demand. Use of AI in hiring: We may use AI tools to assist with reviewing applications, screening resumes, and evaluating candidate responses. People make all hiring decisions. AI supports, rather than replaces, human judgment. Remote Robotic Systems is an equal opportunity employer. If you require accommodation during the recruitment process, please let us know. #J-18808-Ljbffr FULL_TIME PART_TIME",
-    "summary": "About Remote Robotic Systems Help deploy and support advanced uncrewed aircraft systems across defence, public safety, industrial, and government environments. Remote Robotic Systems (RRS) is a Canadian robotics and defence-tech company delivering drones, robotic platforms, sensors, payloads, and remote-operations technologies for mission-critical applications. We're a fast-moving team that values ownership, practical problem solving, careful follow-through, and people who can bring structure to evolving work. The Role RRS is building a",
-    "date_posted": "12/04/2026",
-    "date_expires": "",
-    "category": "general",
-    "type": "contract",
-    "source": "talent",
-    "query_family": "operations",
-    "matched_query": "uav operator",
-    "confidence": 0.95,
-    "match_reason": "family terms: flight, pilot, rpas, uav; drone terms: drone, rpas, uav; job terms: hiring, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/14/2026"
-  },
-  {
-    "title": "Remote Operations UAV Pilot",
     "company": "Remote Robotic",
     "location": "Calgary, Alberta, ca",
     "link": "https://ca.talent.com/view?id=648997735846319803",
@@ -537,7 +519,7 @@
     "matched_query": "uav operator",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, uav; drone terms: drone, uav; job terms: operator, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "Reality Capture / Drone Pilot",
@@ -555,7 +537,7 @@
     "matched_query": "drone pilot",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, uav; drone terms: drone, lidar, uav; job terms: apply, career, job, pilot, survey; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "UAV Flight Controls Engineer (ArduPilot)",
@@ -771,7 +753,7 @@
     "matched_query": "remote pilot",
     "confidence": 0.95,
     "match_reason": "job-like URL; family terms: flight, operator, pilot, uas; drone terms: drone, uas; job terms: apply, career, hiring, operator, pilot; source=greenhouse; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "MQ-9B RPAS Aircraft Maintenance Engineer (Evergreen)",
@@ -789,7 +771,7 @@
     "matched_query": "rpas pilot",
     "confidence": 0.8,
     "match_reason": "family terms: flight, pilot, rpas; drone terms: rpas; job terms: career, job, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/27/2026"
+    "last_seen": "12/29/2026"
   },
   {
     "title": "Lead UAV Technician",
