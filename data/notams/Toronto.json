@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(V1795/26 NOTAMN\nQ) CZUL/QOLAS/IV/M/AE/000/005/4507N07434W005\nA) CYCC B) 2612302204 C) 2702281647EST\nE) OBST LGT U/S TOWER 450705N 0743347W (APRX 1.54NM NNE AD) 262FT \nAGL, 482FT AMSL.\n\nFR:\nOBST LGT U/S TOUR 450705N 0743347W (APRX 1.54NM NNE AD) 262FT \nAGL, 482FT AMSL.)",
+    "startValidity": "2026-12-30T22:04:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.118056, -74.563056"
+    ]
+  },
+  {
     "raw": "(J9264/26 NOTAMR J6982/26\nQ) CZYZ/QOBCE/IV/M/AE/000/015/4418N08039W005\nA) CXXX B) 2612301917 C) 2703312000EST\nE) CPD9 MARKDALE (CENTRE GREY GEN HOSPITAL) (HELI)\nTOWER 441800N 0803900W (APRX 5645FT S AD (CPD9)). 33FT AGL 1415FT \nAMSL. NOT LGTD.)",
     "startValidity": "2026-12-30T19:17:00",
     "endValidity": null,
@@ -1062,21 +1071,21 @@
     ]
   },
   {
-    "raw": "(U1869/26 NOTAMR U1355/26\nQ) CZYZ/QOLAS/IV/M/AE/000/015/4454N07844W005\nA) CXXX B) 2611021534 C) 2702011600EST\nE) CMI2 MINDEN (HOSPITAL) (HELI)\nOBST LGT U/S TOWER 445424N 0784353W (APRX 1.09NM SSW AD) 362FT \nAGL, 1425FT AMSL.)",
-    "startValidity": "2026-11-02T15:34:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "44.906667, -78.731389"
-    ]
-  },
-  {
     "raw": "(U1870/26 NOTAMR U1356/26\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4454N07922W005\nA) CXXX B) 2611021534 C) 2702011600EST\nE) CYN6 MUSKOKA BAY/GRAVENHURST (WATER)\nOBST LGT U/S TOWER 445426N 0792217W (APRX 2.6NM SSE AD) 230FT \nAGL, 1093FT AMSL.)",
     "startValidity": "2026-11-02T15:34:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "44.907222, -79.371389"
+    ]
+  },
+  {
+    "raw": "(U1869/26 NOTAMR U1355/26\nQ) CZYZ/QOLAS/IV/M/AE/000/015/4454N07844W005\nA) CXXX B) 2611021534 C) 2702011600EST\nE) CMI2 MINDEN (HOSPITAL) (HELI)\nOBST LGT U/S TOWER 445424N 0784353W (APRX 1.09NM SSW AD) 362FT \nAGL, 1425FT AMSL.)",
+    "startValidity": "2026-11-02T15:34:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "44.906667, -78.731389"
     ]
   },
   {
@@ -1140,15 +1149,6 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "43.953333, -78.900556"
-    ]
-  },
-  {
-    "raw": "(U1851/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/015/4256N08108W005\nA) CXXX B) 2610300512 C) 2612302359\nE) CPW2 LONDON (VICTORIA HOSPITAL) (HELI)\nOBST LGT U/S TOWER 425627N 0810802W (APRX 4.2NM ESE AD) 499FT \nAGL, 1418FT AMSL.)",
-    "startValidity": "2026-10-30T05:12:00",
-    "endValidity": "2026-12-30T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "42.940833, -81.133889"
     ]
   },
   {
@@ -1458,21 +1458,21 @@
     ]
   },
   {
-    "raw": "(U1689/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4537N08023W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CPB6 POINTE AU BARIL STATION (WATER)\nOBST LGT U/S TOWER 453655N 0802315W (APRX 4.5NM N AD) 361FT AGL, \n1017FT AMSL.)",
-    "startValidity": "2026-10-02T17:18:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.615278, -80.387500"
-    ]
-  },
-  {
     "raw": "(U1690/26 NOTAMR U1190/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4259N07943W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CAF2 CAYUGA EAST \nOBST LGT U/S TOWER 425841N 0794259W (APRX 3.3NM E AD) 295FT AGL, \n906FT AMSL.)",
     "startValidity": "2026-10-02T17:18:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "42.978056, -79.716389"
+    ]
+  },
+  {
+    "raw": "(U1689/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4537N08023W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CPB6 POINTE AU BARIL STATION (WATER)\nOBST LGT U/S TOWER 453655N 0802315W (APRX 4.5NM N AD) 361FT AGL, \n1017FT AMSL.)",
+    "startValidity": "2026-10-02T17:18:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.615278, -80.387500"
     ]
   },
   {

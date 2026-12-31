@@ -1,14 +1,5 @@
 [
   {
-    "raw": "(V1783/26 NOTAMN\nQ) CZQM/QOLAS/IV/M/AE/000/006/4347N06518W005\nA) CXXX B) 2612290530 C) 2612312100\nE) CCZ9 SHELBURNE (ROSEWAY HOSPITAL) (HELI)\nOBST LGT U/S TOWER 434635N 0651829W (APRX 1.57NM NNE AD) 273FT \nAGL, 542FT AMSL.)",
-    "startValidity": "2026-12-29T05:30:00",
-    "endValidity": "2026-12-31T21:00:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "43.776389, -65.308056"
-    ]
-  },
-  {
     "raw": "(V1781/26 NOTAMR V1780/26\nQ) CZQM/QOLAS/IV/M/AE/000/007/4557N06634W005\nA) CXXX B) 2612280805 C) 2703251700EST\nE) CRC2 FREDERICTON (RCMP) (HELI)\nOBST LGT U/S TOWER 455726N 0663339W (APRX 4.7NM E AD) 311FT AGL, \n636FT AMSL.)",
     "startValidity": "2026-12-28T08:05:00",
     "endValidity": null,
@@ -180,21 +171,21 @@
     ]
   },
   {
-    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
-    "startValidity": "2026-11-24T13:56:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.647222, -61.455000"
-    ]
-  },
-  {
     "raw": "(V1559/26 NOTAMR V1047/26\nQ) CZQM/QOLAS/IV/M/AE/000/005/4540N06125W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453935N 0612515W (APRX 2.2NM WNW AD) 391FT \nAGL, 426FT AMSL.)",
     "startValidity": "2026-11-24T13:56:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.659722, -61.420833"
+    ]
+  },
+  {
+    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
+    "startValidity": "2026-11-24T13:56:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.647222, -61.455000"
     ]
   },
   {
