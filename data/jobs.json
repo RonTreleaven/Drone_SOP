@@ -69,7 +69,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, rpas; drone terms: drone, lidar, rpas; job terms: operator, pilot; source=talent; query_family=operations; drone context phrase; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "Technical Specialist - Remotely Piloted Aircraft Systems & Asset Compliance",
@@ -87,7 +87,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, rpas; drone terms: drone, lidar, rpas; job terms: hiring, job, operator, pilot; source=talent; query_family=operations; drone context phrase; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "UAS Specialist",
@@ -213,7 +213,7 @@
     "matched_query": "uas operator",
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot, rpas, uas; drone terms: drone, rpas, uas; job terms: apply, career, hiring, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "RPAS Pilot & Flight Operations Specialist",
@@ -267,7 +267,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, rpas, uav; drone terms: rpas, uav; job terms: apply, career, hiring, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "Business Development Manager, Remotely Piloted Aircraft Systems (RPAS)",
@@ -285,7 +285,7 @@
     "matched_query": "rpas",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, rpas, uav; drone terms: rpas, uav; job terms: apply, career, hiring, job, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "RPAS Pilot & Flight Operations Specialist",
@@ -322,24 +322,6 @@
     "confidence": 0.95,
     "match_reason": "family terms: flight, pilot, uas; drone terms: uas; job terms: ground crew, pilot, visual observer; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
     "last_seen": "12/20/2026"
-  },
-  {
-    "title": "Contract - UAS Pilot",
-    "company": "Candrone",
-    "location": "Edmonton, Alberta, ca",
-    "link": "https://ca.talent.com/view?id=649941860752887017",
-    "description": "Join us at Candrone, North America's largest and fastest-growing robotics consultancy specializing in UAV solutions for Enterprise drone sales, consulting, rentals, and training. As part of our dynamic team, you'll primarily focus on contributing to Candrone's innovative projects and initiatives, shaping the future of UAV technology and services. We value unique perspectives, ideas, and creativity that support a diverse, inclusive, respectful, collaborative, and fun work environment. We care about fostering an environment where personal and professional growth is just as important as business growth. Join Candrones Contract Pilot Directory in Alberta This is not a full-time position or a guarantee of any work. Are you an experienced pilot with a passion for innovation and a knack for navigating the skies? If so, we invite you to join Candrones Contract Pilot Directory. As a leading pioneer in the drone industry, Candrone is constantly seeking skilled pilots to collaborate with on a contract basis. Our service projects span a wide range of sectors, from agriculture and infrastructure to environmental and industrial inspections. Requirements for the opportunity: Advanced RPAS Operators Certificate Certified Level 1 Thermography or ability to acquire before being placed on deployments Ability to pass the GRID test for hotspot detection Minimum 1 year drone piloting experience Ability to drive a rental vehicle with no restrictions. This includes being 25+ years in age and having a valid drivers license. Resident of Alberta, preferably Edmonton or northern area. Basic computer / GIS knowledge - Microsoft Suite, QGIS, Google Earth. Ability to lift up to 50lb. Flexible schedule to meet the ongoing needs of our contracts. The nice to haves for the opportunity: Military background. First aid training. Why Join Candrones Contract Pilot Directory? Flexibility: As a contract pilot, youll have the opportunity to work on an as-needed, project-by-project basis. This allows you to maintain your freedom while still being part of an exciting, cutting-edge team of experts. Innovation: Candrone is renowned for its innovative approach to drone technology. By joining our team, youll have the chance to work with some of the most advanced drones in the industry. Collaboration: Our pilots are integral members of our project teams, working closely with our project managers, data analysts, and other professionals. Youll be part of a collaborative environment where your expertise is valued, and your voice is heard. Impact: The work you do at Candrone has real-world impact. From aiding in disaster relief efforts, supporting sustainable farming practices, and ensuring infrastructure is safe and functional, youll be contributing to projects that make a difference. As part of our hiring process, all candidates must successfully complete reference checks and a criminal background check. #J-18808-Ljbffr FULL_TIME",
-    "summary": "Join us at Candrone, North America's largest and fastest-growing robotics consultancy specializing in UAV solutions for Enterprise drone sales, consulting, rentals, and training. As part of our dynamic team, you'll primarily focus on contributing to Candrone's innovative projects and initiatives, shaping the future of UAV technology and services. We value unique perspectives, ideas, and creativity that support a diverse, inclusive, respectful, collaborative, and fun work environment. We care about fostering an environment where personal and",
-    "date_posted": "12/13/2026",
-    "date_expires": "",
-    "category": "mapping",
-    "type": "contract",
-    "source": "talent",
-    "query_family": "operations",
-    "matched_query": "uas operator",
-    "confidence": 0.95,
-    "match_reason": "family terms: operator, pilot, rpas, uas, uav; drone terms: drone, rpas, uas, uav; job terms: hiring, operator, pilot; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/16/2026"
   },
   {
     "title": "Advanced RPAS Pilot",
@@ -537,7 +519,7 @@
     "matched_query": "uav operator",
     "confidence": 0.95,
     "match_reason": "family terms: flight, operator, pilot, uav; drone terms: drone, uav; job terms: operator, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "Reality Capture / Drone Pilot",
@@ -555,7 +537,7 @@
     "matched_query": "drone pilot",
     "confidence": 0.95,
     "match_reason": "family terms: pilot, uav; drone terms: drone, lidar, uav; job terms: apply, career, job, pilot, survey; source=talent; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "UAV Flight Controls Engineer (ArduPilot)",
@@ -771,7 +753,7 @@
     "matched_query": "remote pilot",
     "confidence": 0.95,
     "match_reason": "job-like URL; family terms: flight, operator, pilot, uas; drone terms: drone, uas; job terms: apply, career, hiring, operator, pilot; source=greenhouse; query_family=operations; drone context phrase; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "MQ-9B RPAS Aircraft Maintenance Engineer (Evergreen)",
@@ -789,7 +771,7 @@
     "matched_query": "rpas pilot",
     "confidence": 0.8,
     "match_reason": "family terms: flight, pilot, rpas; drone terms: rpas; job terms: career, job, pilot; source=talent; query_family=operations; drone term in title/company; core term in title; core drone/uav signal; required role term in title",
-    "last_seen": "12/30/2026"
+    "last_seen": "12/31/2026"
   },
   {
     "title": "Lead UAV Technician",
