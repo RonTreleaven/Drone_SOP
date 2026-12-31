@@ -1,5 +1,32 @@
 [
   {
+    "raw": "(U2169/26 NOTAMR U1706/26\nQ) CZWG/QOLAS/IV/M/AE/000/015/4839N09318W005\nA) CXXX B) 2612311448 C) 2703111430EST\nE) CJM8 FORT FRANCES (WATER)\nOBST LGT U/S TOWER 483912N 0931744W (APRX 2.9NM ENE AD) 350FT \nAGL, 1471FT AMSL.)",
+    "startValidity": "2026-12-31T14:48:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "48.653333, -93.295556"
+    ]
+  },
+  {
+    "raw": "(U2168/26 NOTAMR U2116/26\nQ) CZWG/QOLAS/IV/M/E/000/021/4848N08849W002\nA) CZWG B) 2612311336 C) 2701072359EST\nE) OBST LGT U/S WIND TURBINE 484744N 0884850W (APRX 13NM N THUNDER \nBAY/ELDORADO AD (CED8)) 428FT AGL, 2041FT AMSL.)",
+    "startValidity": "2026-12-31T13:36:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "48.795556, -88.813889"
+    ]
+  },
+  {
+    "raw": "(U2167/26 NOTAMR U1732/26\nQ) CZWG/QOLAS/IV/M/E/000/023/5301N10700W002\nA) CZWG B) 2612311316 C) 2703251800EST\nE) OBST LGT U/S TOWER 530107N 1065932W (APRX 9NM W LEASK AD (CJH8)) \n455FT AGL, 2249FT AMSL.)",
+    "startValidity": "2026-12-31T13:16:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.018611, -106.992222"
+    ]
+  },
+  {
     "raw": "(U2166/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/037/4949N10241W002\nA) CZWG B) 2612302328 C) 2703302100\nE) OBST LGT U/S TOWER 494837N 1024114W (APRX 12NM N KISBEY/BRIGDEN \nFIELD AD (CBR3)) 1000FT AGL, 3628FT AMSL.)",
     "startValidity": "2026-12-30T23:28:00",
     "endValidity": "2027-03-30T21:00:00",
@@ -105,15 +132,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "56.361111, -94.600000"
-    ]
-  },
-  {
-    "raw": "(U2116/26 NOTAMR U2063/26\nQ) CZWG/QOLAS/IV/M/E/000/021/4848N08849W002\nA) CZWG B) 2612181321 C) 2612312359EST\nE) OBST LGT U/S WIND TURBINE 484744N 0884850W (APRX 13NM N THUNDER \nBAY/ELDORADO AD (CED8)) 428FT AGL, 2041FT AMSL.)",
-    "startValidity": "2026-12-18T13:21:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "48.795556, -88.813889"
     ]
   },
   {
@@ -288,21 +306,21 @@
     ]
   },
   {
-    "raw": "(U1992/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/014/5048N09929W005\nA) CXXX B) 2611252001 C) 2702251945\nE) CJR8 MCCREARY \nOBST LGT U/S TOWER 504741N 0992904W (APRX 1.88NM N AD) 338FT AGL, \n1315FT AMSL.)",
-    "startValidity": "2026-11-25T20:01:00",
-    "endValidity": "2027-02-25T19:45:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.794722, -99.484444"
-    ]
-  },
-  {
     "raw": "(U1991/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/022/5031N10102W002\nA) CZWG B) 2611252001 C) 2702251945\nE) OBST LGT U/S TOWER 503118N 1010214W (APRX 17NM W SHOAL LAKE AD \n(CKL5)) 377FT AGL, 2170FT AMSL.)",
     "startValidity": "2026-11-25T20:01:00",
     "endValidity": "2027-02-25T19:45:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "50.521667, -101.037222"
+    ]
+  },
+  {
+    "raw": "(U1992/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/014/5048N09929W005\nA) CXXX B) 2611252001 C) 2702251945\nE) CJR8 MCCREARY \nOBST LGT U/S TOWER 504741N 0992904W (APRX 1.88NM N AD) 338FT AGL, \n1315FT AMSL.)",
+    "startValidity": "2026-11-25T20:01:00",
+    "endValidity": "2027-02-25T19:45:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.794722, -99.484444"
     ]
   },
   {
@@ -648,15 +666,6 @@
     ]
   },
   {
-    "raw": "(J7109/26 NOTAMR J7092/26\nQ) CZWG/QOBCE/IV/M/AE/000/013/5228N09258W005\nA) CXXX B) 2610131317 C) 2701101400EST\nE) CKQ3 NORTH SPIRIT LAKE \nTOWER 522802N 0925739W APRX 5260FT BFR THR 31 AND 5000FT SW \nEXTENDED RCL. 117FT AGL 1230FT AMSL. NOT LGTD, NOT PAINTED.)",
-    "startValidity": "2026-10-13T13:17:00",
-    "endValidity": null,
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "52.467222, -92.960833"
-    ]
-  },
-  {
     "raw": "(U1754/26 NOTAMR U1747/26\nQ) CZWG/QOLAS/IV/M/AE/000/015/5126N09015W005\nA) CYPL B) 2610131317 C) 2701101400EST\nE) OBST LGT U/S TOWER 512531N 0901500W (APRX 1.87NM SW AD) 104FT \nAGL, 1410FT AMSL.)",
     "startValidity": "2026-10-13T13:17:00",
     "endValidity": null,
@@ -675,21 +684,21 @@
     ]
   },
   {
+    "raw": "(J7109/26 NOTAMR J7092/26\nQ) CZWG/QOBCE/IV/M/AE/000/013/5228N09258W005\nA) CXXX B) 2610131317 C) 2701101400EST\nE) CKQ3 NORTH SPIRIT LAKE \nTOWER 522802N 0925739W APRX 5260FT BFR THR 31 AND 5000FT SW \nEXTENDED RCL. 117FT AGL 1230FT AMSL. NOT LGTD, NOT PAINTED.)",
+    "startValidity": "2026-10-13T13:17:00",
+    "endValidity": null,
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "52.467222, -92.960833"
+    ]
+  },
+  {
     "raw": "(U1739/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/023/5049N10119W005\nA) CXXX B) 2610101401 C) 2701081800\nE) CJW5 RUSSELL \nOBST LGT U/S TOWER 504854N 1011845W (APRX 3.1NM NNW AD) 368FT \nAGL, 2215FT AMSL.)",
     "startValidity": "2026-10-10T14:01:00",
     "endValidity": "2027-01-08T18:00:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "50.815000, -101.312500"
-    ]
-  },
-  {
-    "raw": "(U1732/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/023/5301N10700W002\nA) CZWG B) 2610091209 C) 2701050100EST\nE) OBST LGT U/S TOWER 530107N 1065932W (APRX 9NM W LEASK AD (CJH8)) \n455FT AGL, 2249FT AMSL.)",
-    "startValidity": "2026-10-09T12:09:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.018611, -106.992222"
     ]
   },
   {
@@ -717,15 +726,6 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "49.738056, -96.683611"
-    ]
-  },
-  {
-    "raw": "(U1706/26 NOTAMR U1184/26\nQ) CZWG/QOLAS/IV/M/AE/000/015/4839N09318W005\nA) CXXX B) 2610051347 C) 2612311430EST\nE) CJM8 FORT FRANCES (WATER)\nOBST LGT U/S TOWER 483912N 0931744W (APRX 2.9NM ENE AD) 350FT \nAGL, 1471FT AMSL.)",
-    "startValidity": "2026-10-05T13:47:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "48.653333, -93.295556"
     ]
   },
   {
