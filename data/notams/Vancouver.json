@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(R1274/26 NOTAMR R0955/26\nQ) CZVR/QOLAS/IV/M/E/000/052/5046N11922W002\nA) CZVR B) 2612311919 C) 2703312000EST\nE) OBST LGT U/S TOWER 504531N 1192200W (APRX 7NM WNW SALMON ARM AD \n(CZAM)) 250FT AGL, 5188FT AMSL.)",
+    "startValidity": "2026-12-31T19:19:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.758611, -119.366667"
+    ]
+  },
+  {
     "raw": "(R1273/26 NOTAMN\nQ) CZVR/QOLAS/IV/M/E/000/035/4939N11651W002\nA) CZVR B) 2612311245 C) 2701022100\nE) OBST LGT U/S TOWER 493854N 1165057W (APRX 16NM SSE KASLO AD \n(CBR2)) 183FT AGL, 3404FT AMSL.)",
     "startValidity": "2026-12-31T12:45:00",
     "endValidity": "2027-01-02T21:00:00",
@@ -735,15 +744,6 @@
     "q_code": "QOLAS",
     "coordinates_dd": [
       "53.393333, -122.588611"
-    ]
-  },
-  {
-    "raw": "(R0955/26 NOTAMR R0721/26\nQ) CZVR/QOLAS/IV/M/E/000/052/5046N11922W002\nA) CZVR B) 2610030549 C) 2612312000EST\nE) OBST LGT U/S TOWER 504531N 1192200W (APRX 7NM WNW SALMON ARM AD \n(CZAM)) 250FT AGL, 5188FT AMSL.)",
-    "startValidity": "2026-10-03T05:49:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.758611, -119.366667"
     ]
   },
   {
