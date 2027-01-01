@@ -1,5 +1,14 @@
 [
   {
+    "raw": "(I0007/27 NOTAMN\nQ) CZEG/QOBCE/IV/M/AE/000/025/5340N11329W005\nA) CYED B) 2701031400 C) 2701152359\nE) CRANE 534026N 1132914W (APRX 3056FT WNW AD (CYED)). 230FT AGL \n2494FT AMSL.)",
+    "startValidity": "2027-01-01T14:07:40.897",
+    "endValidity": "2027-01-15T23:59:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "53.673889, -113.487222"
+    ]
+  },
+  {
     "raw": "(R1271/26 NOTAMN\nQ) CZEG/QOLAS/IV/M/AE/000/031/5213N11349W005\nA) CYQF B) 2612301842 C) 2703292359\nE) OBST LGT U/S TOWER 521310N 1134857W (APRX 3.6NM NE AD) 180FT AGL, \n3090FT AMSL.)",
     "startValidity": "2026-12-30T18:42:00",
     "endValidity": "2027-03-29T23:59:00",
@@ -711,21 +720,21 @@
     ]
   },
   {
-    "raw": "(U1791/26 NOTAMR U1273/26\nQ) CZWG/QOLAS/IV/M/AE/000/026/5129N10912W005\nA) CYKY B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 512851N 1091139W (APRX 2.1NM S AD) 351FT AGL, \n2575FT AMSL.)",
-    "startValidity": "2026-10-20T14:51:00",
-    "endValidity": "2027-01-18T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "51.480833, -109.194167"
-    ]
-  },
-  {
     "raw": "(R1000/26 NOTAMR R0695/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5623N11116W002\nA) CZEG B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 562310N 1111622W (APRX 11NM WSW ANZAC (LONG \nLAKE) (HELI) AD (CNZ2)) 415FT AGL, 2902FT AMSL.)",
     "startValidity": "2026-10-20T14:51:00",
     "endValidity": "2027-01-18T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "56.386111, -111.272778"
+    ]
+  },
+  {
+    "raw": "(U1791/26 NOTAMR U1273/26\nQ) CZWG/QOLAS/IV/M/AE/000/026/5129N10912W005\nA) CYKY B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 512851N 1091139W (APRX 2.1NM S AD) 351FT AGL, \n2575FT AMSL.)",
+    "startValidity": "2026-10-20T14:51:00",
+    "endValidity": "2027-01-18T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "51.480833, -109.194167"
     ]
   },
   {
