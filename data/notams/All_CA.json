@@ -306,21 +306,21 @@
     ]
   },
   {
-    "raw": "(R1180/26 NOTAMR R0881/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5335N11425W002\nA) CZEG B) 2612111351 C) 2703112359\nE) OBST LGT U/S TOWER 533503N 1142516W (APRX 13NM W STONY PLAIN \n(STONY FIELD) AD (CSP3)) 404FT AGL, 2926FT AMSL.)",
-    "startValidity": "2026-12-11T13:51:00",
-    "endValidity": "2027-03-11T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "53.584167, -114.421111"
-    ]
-  },
-  {
     "raw": "(R1181/26 NOTAMR R0880/26\nQ) CZEG/QOLAS/IV/M/E/000/024/5512N11226W002\nA) CZEG B) 2612111351 C) 2703112359\nE) OBST LGT U/S TOWER 551153N 1122551W (APRX 29NM E CALLING LAKE AD \n(CFK4)) 400FT AGL, 2367FT AMSL.)",
     "startValidity": "2026-12-11T13:51:00",
     "endValidity": "2027-03-11T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "55.198056, -112.430833"
+    ]
+  },
+  {
+    "raw": "(R1180/26 NOTAMR R0881/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5335N11425W002\nA) CZEG B) 2612111351 C) 2703112359\nE) OBST LGT U/S TOWER 533503N 1142516W (APRX 13NM W STONY PLAIN \n(STONY FIELD) AD (CSP3)) 404FT AGL, 2926FT AMSL.)",
+    "startValidity": "2026-12-11T13:51:00",
+    "endValidity": "2027-03-11T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "53.584167, -114.421111"
     ]
   },
   {
@@ -720,21 +720,21 @@
     ]
   },
   {
-    "raw": "(R1000/26 NOTAMR R0695/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5623N11116W002\nA) CZEG B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 562310N 1111622W (APRX 11NM WSW ANZAC (LONG \nLAKE) (HELI) AD (CNZ2)) 415FT AGL, 2902FT AMSL.)",
-    "startValidity": "2026-10-20T14:51:00",
-    "endValidity": "2027-01-18T23:59:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "56.386111, -111.272778"
-    ]
-  },
-  {
     "raw": "(U1791/26 NOTAMR U1273/26\nQ) CZWG/QOLAS/IV/M/AE/000/026/5129N10912W005\nA) CYKY B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 512851N 1091139W (APRX 2.1NM S AD) 351FT AGL, \n2575FT AMSL.)",
     "startValidity": "2026-10-20T14:51:00",
     "endValidity": "2027-01-18T23:59:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "51.480833, -109.194167"
+    ]
+  },
+  {
+    "raw": "(R1000/26 NOTAMR R0695/26\nQ) CZEG/QOLAS/IV/M/E/000/030/5623N11116W002\nA) CZEG B) 2610201451 C) 2701182359\nE) OBST LGT U/S TOWER 562310N 1111622W (APRX 11NM WSW ANZAC (LONG \nLAKE) (HELI) AD (CNZ2)) 415FT AGL, 2902FT AMSL.)",
+    "startValidity": "2026-10-20T14:51:00",
+    "endValidity": "2027-01-18T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "56.386111, -111.272778"
     ]
   },
   {
@@ -1152,21 +1152,21 @@
     ]
   },
   {
-    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
-    "startValidity": "2026-11-24T13:56:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.647222, -61.455000"
-    ]
-  },
-  {
     "raw": "(V1559/26 NOTAMR V1047/26\nQ) CZQM/QOLAS/IV/M/AE/000/005/4540N06125W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453935N 0612515W (APRX 2.2NM WNW AD) 391FT \nAGL, 426FT AMSL.)",
     "startValidity": "2026-11-24T13:56:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "45.659722, -61.420833"
+    ]
+  },
+  {
+    "raw": "(V1560/26 NOTAMR V1049/26\nQ) CZQM/QOLAS/IV/M/AE/000/006/4539N06127W005\nA) CYPD B) 2611241356 C) 2702221400EST\nE) OBST LGT U/S TOWER 453850N 0612718W (APRX 3.7NM W AD) 86FT AGL, \n562FT AMSL.)",
+    "startValidity": "2026-11-24T13:56:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.647222, -61.455000"
     ]
   },
   {
@@ -1356,6 +1356,15 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "48.299722, -66.790833"
+    ]
+  },
+  {
+    "raw": "(V0001/27 NOTAMN\nQ) CZUL/QOLAS/IV/M/E/000/004/4541N07347W002\nA) CZUL B) 2701021124 C) 2704012359\nE) OBST LGT U/S TOWER 454058N 0734651W (APRX 6NM ESE MONTREAL (BELL) \n(HELI) AD (CSW5)) 160FT AGL, 373FT AMSL.\n\nFR:\nOBST LGT U/S TOUR 454058N 0734651W (APRX 6NM ESE AD MONTREAL \n(BELL) (CSW5) (HELI)) 160FT AGL, 373FT AMSL.)",
+    "startValidity": "2027-01-02T11:24:00",
+    "endValidity": "2027-04-01T23:59:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.682778, -73.780833"
     ]
   },
   {
@@ -3051,6 +3060,15 @@
     ]
   },
   {
+    "raw": "(D0004/27 NOTAMN\nQ) CZYZ/QOBCE/IV/M/AE/000/010/4301N08110W005\nA) CYXU B) 2701041145 C) 2701062115\nD) DAILY 1145-2115\nE) CRANE 430116N 0810947W APRX 950FT BFR THR 09 AND 1NM SOUTH \nEXTENDED RCL. 100FT AGL 980FT AMSL. NOT LGTD, NOT PAINTED.)",
+    "startValidity": "2027-01-02T12:16:38.887",
+    "endValidity": "2027-01-06T21:15:00",
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "43.021111, -81.163056"
+    ]
+  },
+  {
     "raw": "(U2170/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/012/4640N08045W005\nA) CYSB B) 2612311612 C) 2703301600EST\nE) OBST LGT U/S TOWER 463942N 0804513W (APRX 2.8NM NE AD) 279FT AGL, \n1199FT AMSL.)",
     "startValidity": "2026-12-31T16:12:00",
     "endValidity": null,
@@ -4509,21 +4527,21 @@
     ]
   },
   {
-    "raw": "(U1689/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4537N08023W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CPB6 POINTE AU BARIL STATION (WATER)\nOBST LGT U/S TOWER 453655N 0802315W (APRX 4.5NM N AD) 361FT AGL, \n1017FT AMSL.)",
-    "startValidity": "2026-10-02T17:18:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "45.615278, -80.387500"
-    ]
-  },
-  {
     "raw": "(U1690/26 NOTAMR U1190/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4259N07943W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CAF2 CAYUGA EAST \nOBST LGT U/S TOWER 425841N 0794259W (APRX 3.3NM E AD) 295FT AGL, \n906FT AMSL.)",
     "startValidity": "2026-10-02T17:18:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "42.978056, -79.716389"
+    ]
+  },
+  {
+    "raw": "(U1689/26 NOTAMN\nQ) CZYZ/QOLAS/IV/M/AE/000/011/4537N08023W005\nA) CXXX B) 2610021718 C) 2701021700EST\nE) CPB6 POINTE AU BARIL STATION (WATER)\nOBST LGT U/S TOWER 453655N 0802315W (APRX 4.5NM N AD) 361FT AGL, \n1017FT AMSL.)",
+    "startValidity": "2026-10-02T17:18:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "45.615278, -80.387500"
     ]
   },
   {
@@ -4650,6 +4668,15 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "45.374722, -75.778611"
+    ]
+  },
+  {
+    "raw": "(R0002/27 NOTAMN\nQ) CZVR/QOLAS/IV/M/AE/000/005/4829N12328W005\nA) CXXX B) 2701041500 C) 2701150100EST\nE) CBW7 VICTORIA (GEN HOSPITAL) (HELI)\nOBST LGT U/S TOWER 482928N 1232731W (APRX 1.74NM NW AD) 190FT \nAGL, 455FT AMSL.)",
+    "startValidity": "2027-01-02T10:30:17.420",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "48.491111, -123.458611"
     ]
   },
   {
@@ -5229,21 +5256,21 @@
     ]
   },
   {
-    "raw": "(I6503/26 NOTAMR I4445/26\nQ) CZVR/QOBCE/IV/M/AE/000/002/4915N12244W005\nA) CYPK B) 2611161509 C) 2702142000EST\nE) CABLE CROSSING WITHIN RADIUS 2400FT CENTRE 491450N 1224351W APRX \n4720FT BFR THR 08L AND 1.6NM NORTH EXTENDED RCL. 190FT AGL 193FT \nAMSL. NOT LGTD, NON-STANDARD MARKING (MARKER BALLS MISSING).)",
-    "startValidity": "2026-11-16T15:09:00",
-    "endValidity": null,
-    "q_code": "QOBCE",
-    "coordinates_dd": [
-      "49.247222, -122.730833"
-    ]
-  },
-  {
     "raw": "(I6502/26 NOTAMR I4444/26\nQ) CZVR/QOBCE/IV/M/AE/000/026/5050N12115W005\nA) CXXX B) 2611161509 C) 2702142000EST\nE) CAZ5 CACHE CREEK \nCABLE CROSSING WITHIN RADIUS 2400FT CENTRE 504940N 1211510W (APRX \n4.1NM NNE AD (CAZ5)). 330FT AGL 2541FT AMSL. NON-STANDARD MARKING \n(MARKER BALLS MISSING).)",
     "startValidity": "2026-11-16T15:09:00",
     "endValidity": null,
     "q_code": "QOBCE",
     "coordinates_dd": [
       "50.827778, -121.252778"
+    ]
+  },
+  {
+    "raw": "(I6503/26 NOTAMR I4445/26\nQ) CZVR/QOBCE/IV/M/AE/000/002/4915N12244W005\nA) CYPK B) 2611161509 C) 2702142000EST\nE) CABLE CROSSING WITHIN RADIUS 2400FT CENTRE 491450N 1224351W APRX \n4720FT BFR THR 08L AND 1.6NM NORTH EXTENDED RCL. 190FT AGL 193FT \nAMSL. NOT LGTD, NON-STANDARD MARKING (MARKER BALLS MISSING).)",
+    "startValidity": "2026-11-16T15:09:00",
+    "endValidity": null,
+    "q_code": "QOBCE",
+    "coordinates_dd": [
+      "49.247222, -122.730833"
     ]
   },
   {
@@ -5460,6 +5487,15 @@
     "q_code": "QOBCE",
     "coordinates_dd": [
       "49.183889, -122.837500"
+    ]
+  },
+  {
+    "raw": "(U0001/27 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/029/4935N10442W005\nA) CXXX B) 2701021412 C) 2704022300\nE) CKC9 PANGMAN \nOBST LGT U/S TOWER 493446N 1044221W (APRX 4.4NM SSW AD) 365FT \nAGL, 2840FT AMSL.)",
+    "startValidity": "2027-01-02T14:12:00",
+    "endValidity": "2027-04-02T23:00:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "49.579444, -104.705833"
     ]
   },
   {
@@ -6066,21 +6102,21 @@
     ]
   },
   {
-    "raw": "(U1788/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/011/5011N09657W005\nA) CXXX B) 2610191652 C) 2701191640\nE) CKL2 SELKIRK \nOBST LGT U/S TOWER 501124N 0965729W (APRX 3.5NM WNW AD) 351FT \nAGL, 1099FT AMSL.)",
-    "startValidity": "2026-10-19T16:52:00",
-    "endValidity": "2027-01-19T16:40:00",
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "50.190000, -96.958056"
-    ]
-  },
-  {
     "raw": "(U1787/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/E/000/012/4959N09719W002\nA) CZWG B) 2610191652 C) 2701191640\nE) OBST LGT U/S TOWER 495910N 0971911W (APRX 6NM NW WINNIPEG/JAMES \nARMSTRONG RICHARDSON INTL AD (CYWG)) 352FT AGL, 1139FT AMSL.)",
     "startValidity": "2026-10-19T16:52:00",
     "endValidity": "2027-01-19T16:40:00",
     "q_code": "QOLAS",
     "coordinates_dd": [
       "49.986111, -97.319722"
+    ]
+  },
+  {
+    "raw": "(U1788/26 NOTAMN\nQ) CZWG/QOLAS/IV/M/AE/000/011/5011N09657W005\nA) CXXX B) 2610191652 C) 2701191640\nE) CKL2 SELKIRK \nOBST LGT U/S TOWER 501124N 0965729W (APRX 3.5NM WNW AD) 351FT \nAGL, 1099FT AMSL.)",
+    "startValidity": "2026-10-19T16:52:00",
+    "endValidity": "2027-01-19T16:40:00",
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "50.190000, -96.958056"
     ]
   },
   {
