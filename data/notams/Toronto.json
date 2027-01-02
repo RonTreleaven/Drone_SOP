@@ -666,21 +666,21 @@
     ]
   },
   {
-    "raw": "(U2015/26 NOTAMR U1653/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4358N07913W005\nA) CXXX B) 2611272349 C) 2701312359EST\nE) CNU8 TORONTO/MARKHAM \nOBST LGT U/S TOWER 435745N 0791253W (APRX 2.6NM ENE AD) 122FT \nAGL, 983FT AMSL.)",
-    "startValidity": "2026-11-27T23:49:00",
-    "endValidity": null,
-    "q_code": "QOLAS",
-    "coordinates_dd": [
-      "43.962500, -79.214722"
-    ]
-  },
-  {
     "raw": "(U2016/26 NOTAMR U1652/26\nQ) CZYZ/QOLAS/IV/M/E/000/014/4828N08127W002\nA) CZYZ B) 2611272349 C) 2701312359EST\nE) OBST LGT U/S TOWER 482756N 0812653W (APRX 6NM W TIMMINS (TIMMINS \nAND  DISTRICT HOSP) (HELI) AD (CTM6)) 355FT AGL, 1331FT AMSL.)",
     "startValidity": "2026-11-27T23:49:00",
     "endValidity": null,
     "q_code": "QOLAS",
     "coordinates_dd": [
       "48.465556, -81.448056"
+    ]
+  },
+  {
+    "raw": "(U2015/26 NOTAMR U1653/26\nQ) CZYZ/QOLAS/IV/M/AE/000/010/4358N07913W005\nA) CXXX B) 2611272349 C) 2701312359EST\nE) CNU8 TORONTO/MARKHAM \nOBST LGT U/S TOWER 435745N 0791253W (APRX 2.6NM ENE AD) 122FT \nAGL, 983FT AMSL.)",
+    "startValidity": "2026-11-27T23:49:00",
+    "endValidity": null,
+    "q_code": "QOLAS",
+    "coordinates_dd": [
+      "43.962500, -79.214722"
     ]
   },
   {
